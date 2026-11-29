@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "THEMES": [
   {
    "k": "eco",
@@ -1801,6 +1801,16 @@ window.DATA={
      "PolitiqueMatin, « Gabriel Attal sur France 2 voit une place pour Hollande dans une coalition » (agrégateur, à vérifier)",
      "https://www.politiquematin.fr/attal-coalition-hollande-primaire-2027",
      "2026-11-20"
+    ],
+    "bf28": [
+     "BFMTV, « Gabriel Attal veut que les \"modalités de départage\" soient fixées avant Noël » (titre seul, article non lu : accès bloqué)",
+     "https://www.bfmtv.com/politique/elections/presidentielle/primaire-de-la-droite-et-du-centre-gabriel-attal-veut-que-les-modalites-de-departage-soient-fixees-avant-noel_AD-202611280446.html",
+     "2026-11-28"
+    ],
+    "vm29": [
+     "20 Minutes, « Gabriel Attal accuse Édouard Philippe de \"torpiller\" la primaire » (titre seul, article non lu : accès bloqué)",
+     "https://www.20minutes.fr/politique/4266540-20261129-presidentielle-2027-gabriel-attal-accuse-edouard-philippe-torpiller-primaire",
+     "2026-11-29"
     ]
    },
    "src": {
@@ -1851,7 +1861,9 @@ window.DATA={
      "sh11",
      "sr17",
      "pm19",
-     "ti24"
+     "ti24",
+     "bf28",
+     "vm29"
     ],
     "num": [
      "ia"
@@ -1905,7 +1917,9 @@ window.DATA={
      "[D] juge la primaire de la droite et du centre « inéluctable » ; son équipe doit réunir le 17 novembre les directeurs de campagne de Bruno Retailleau et de David Lisnard (BFMTV, 11 novembre)",
      "[D] souhaite un vote avant la fin janvier et s'oppose à la participation d'Éric Zemmour à la primaire (réunion des équipes du 17 novembre)",
      "[D] dans « L'Heure de vérité » (France 2, 19 novembre), dit qu'il retirerait sa candidature si David Lisnard était désigné par la primaire, présentée comme une première étape ; envisage pour gouverner une coalition de la droite républicaine, du centre et de la gauche sociale-démocrate, où il situe François Hollande ; demande à Édouard Philippe d'envoyer un représentant à la prochaine réunion sur la primaire",
-     "[D] le 24 novembre, souhaite au moins deux débats avant Noël avec Bruno Retailleau, David Lisnard et Édouard Philippe, puis une primaire entre le 15 janvier et le 15 février ; estime que Philippe, s'il refuse la primaire, doit proposer une autre modalité de départage"
+     "[D] le 24 novembre, souhaite au moins deux débats avant Noël avec Bruno Retailleau, David Lisnard et Édouard Philippe, puis une primaire entre le 15 janvier et le 15 février ; estime que Philippe, s'il refuse la primaire, doit proposer une autre modalité de départage",
+     "[D] selon les titres de BFMTV et d'Ouest-France (28 novembre), veut que les « modalités de départage » des candidats de la droite et du centre soient fixées avant Noël, à défaut d'une primaire",
+     "[D] selon le titre d'un article de 20 Minutes (29 novembre), accuse Édouard Philippe de « torpiller » la primaire"
     ],
     "num": [
      "[P] maîtrise de la chaîne de valeur de l'IA ; formation à l'IA obligatoire"
@@ -2473,6 +2487,11 @@ window.DATA={
      "Projet de B. Retailleau, page des thèmes",
      "https://www.avecretailleau.fr/projet",
      "non daté"
+    ],
+    "ps28n": [
+     "Public Sénat, amendement de B. Retailleau sur le prix des titres de séjour et de la naturalisation",
+     "https://www.publicsenat.fr/actualites/politique/budget-un-amendement-de-bruno-retailleau-double-le-prix-des-demandes-de-titres-de-sejour-et-de-naturalisation",
+     "2026-11-28"
     ]
    },
    "src": {
@@ -2515,7 +2534,8 @@ window.DATA={
     ],
     "imm": [
      "pj",
-     "p12"
+     "p12",
+     "ps28n"
     ],
     "sec": [
      "ref",
@@ -2585,7 +2605,8 @@ window.DATA={
     ],
     "imm": [
      "[P] fin du droit du sol par référendum ; quotas ; prestations après 5 ans",
-     "[D] asile traité hors de France"
+     "[D] asile traité hors de France",
+     "[D] sénateur, fait adopter au Sénat le 28 novembre, contre l'avis du gouvernement, un amendement au budget portant la première demande de titre de séjour de 300 à 600 € et le droit de timbre de naturalisation de 255 à 1 000 € (recette estimée par ses soutiens à 350 M€ par an)"
     ],
     "sec": [
      "[D] réforme pénale par référendum",
@@ -3682,6 +3703,11 @@ window.DATA={
      "LCP, Marine Le Pen et le secret de l'instruction",
      "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-de-l",
      "2026-11-27"
+    ],
+    "bf28p": [
+     "BFMTV, « \"Il va falloir changer Parcoursup\", soutient Marine Le Pen » (titre seul, vidéo non consultée : accès bloqué)",
+     "https://www.bfmtv.com/politique/elections/presidentielle/video-il-va-falloir-changer-parcoursup-soutient-marine-le-pen_VN-202611280352.html",
+     "2026-11-28"
     ]
    },
    "src": {
@@ -3706,7 +3732,8 @@ window.DATA={
     ],
     "edu": [
      "sr13",
-     "psr16"
+     "psr16",
+     "bf28p"
     ],
     "san": [
      "cb"
@@ -3763,7 +3790,8 @@ window.DATA={
     ],
     "edu": [
      "[D] priorité des Français en résidence étudiante",
-     "[D] hausse de la rémunération des apprentis et prime d'activité étudiante (débat des Restos du Cœur, 16 novembre)"
+     "[D] hausse de la rémunération des apprentis et prime d'activité étudiante (débat des Restos du Cœur, 16 novembre)",
+     "[D] selon le titre d'une vidéo BFMTV (28 novembre), lors du lancement du mouvement des jeunes de sa campagne, estime qu'« il va falloir changer Parcoursup » ; modalités non précisées"
     ],
     "san": [
      "[P] AME remplacée par une aide d'urgence (2025)"
@@ -6314,6 +6342,26 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-11-29",
+   "c": "Candidats",
+   "t": "Bruno Retailleau : entrée ajoutée en immigration (amendement adopté au Sénat le 28 novembre, contre l'avis du gouvernement, portant la première demande de titre de séjour de 300 à 600 € et la naturalisation de 255 à 1 000 € ; Public Sénat). Gabriel Attal : deux entrées en institutions d'après des titres (modalités de départage à fixer avant Noël, BFMTV et Ouest-France ; accuse Édouard Philippe de « torpiller » la primaire, 20 Minutes). Marine Le Pen : entrée en éducation d'après un titre de BFMTV (« il va falloir changer Parcoursup », lancement du mouvement jeunes le 28 novembre). David Lisnard : aucune proposition programmatique nouvelle relevée ; article du Monde sur sa communication culturelle et soutien de Mario Barravecchia (BFMTV), non lus. Selon Le JDD (titre), Gérard Larcher réunit Philippe, Attal, Retailleau et Lisnard pour un dîner sur le mode de départage (30 novembre). Selon le titre d'un article d'Ouest-France, un porte-parole du PS affirme que Raphaël Glucksmann soutiendrait François Hollande s'il se présentait : non intégré (propos d'un tiers, article non lu). Notes d'axes inchangées. Aucune nouvelle candidature, aucun retrait, désistement ni ralliement de candidat suivi."
+  },
+  {
+   "d": "2026-11-29",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis OpinionWay pour CNews (25-26 novembre). Enquête d'opinion relevée, non intégrée aux intentions de vote : Odoxa pour Le Figaro et Backbone (25-26 novembre, 1 005 personnes de 18 ans et plus, publiée le 26 novembre ; notice 10401 de la Commission des sondages). Bonnes opinions : Lisnard 41 %, Philippe 33 % ; chez les sympathisants de la droite modérée et du centre, 72 % et 63 %, et 56 % jugent Lisnard le meilleur candidat pour représenter la droite et le centre, contre 43 % pour Philippe (site d'Odoxa). Baromètre de confiance politique Toluna Harris Interactive (27 novembre) non intégré."
+  },
+  {
+   "d": "2026-11-29",
+   "c": "Opinion",
+   "t": "Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix, de la composition de l'électorat de Lisnard ou des motifs de changement d'avis : blocs inchangés."
+  },
+  {
+   "d": "2026-11-29",
+   "c": "Communication",
+   "t": "Aucune modification : pas de changement de position de Lisnard ni des candidats ayant une fiche de ralliement (Platret, Bertrand, Retailleau, Dupont-Aignan, Becht) au-delà de l'amendement de Retailleau sur les tarifs des titres de séjour, sans effet sur la fiche ; aucune nouvelle hypothèse testant Retailleau et Lisnard. Argumentaire, segments, champ « réalité » et vulnérabilités inchangés."
+  },
   {
    "d": "2026-11-28",
    "c": "Communication",
