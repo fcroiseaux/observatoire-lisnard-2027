@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "THEMES": [
   {
    "k": "eco",
@@ -3891,6 +3891,11 @@ window.DATA={
      "Capital via Yahoo Finance, meeting de Toulon",
      "https://fr.finance.yahoo.com/actualites/enfants-h%C3%A9riteront-payer-euro-eric-225243177.html",
      "2026-11-21"
+    ],
+    "va29": [
+     "Valeurs actuelles (titre seul, article non lu)",
+     "https://www.valeursactuelles.com/politique/eric-zemmour-je-veux-400-000-a-500-000-expulsions-par-an",
+     "2026-11-29"
     ]
    },
    "src": {
@@ -3922,7 +3927,8 @@ window.DATA={
     ],
     "imm": [
      "la",
-     "21n"
+     "21n",
+     "va29"
     ],
     "sec": [
      "la",
@@ -3968,7 +3974,8 @@ window.DATA={
     ],
     "imm": [
      "[D] « remigration » ; référendum",
-     "[D] objectif de réduire de deux millions le nombre d'immigrés au cours du quinquennat ; renvoi des étrangers au chômage depuis plus de six mois, y compris en situation régulière ; politique migratoire soumise à référendum (TF1, 10 novembre)"
+     "[D] objectif de réduire de deux millions le nombre d'immigrés au cours du quinquennat ; renvoi des étrangers au chômage depuis plus de six mois, y compris en situation régulière ; politique migratoire soumise à référendum (TF1, 10 novembre)",
+     "[D] dit vouloir 400 000 à 500 000 expulsions par an (d'après le titre d'un article de Valeurs actuelles du 29 novembre, article non lu)"
     ],
     "sec": [
      "[D] renvoi des détenus et délinquants étrangers",
@@ -4206,7 +4213,7 @@ window.DATA={
    "n": "Teddy Riner",
    "p": "Sans étiquette",
    "b": "div",
-   "st": "Déclaré le 09/11/2026 (vidéo sur les réseaux sociaux et entretien au Parisien)",
+   "st": "Déclaré le 09/11/2026 (vidéo sur les réseaux sociaux et entretien au Parisien) ; assure le 29/11/2026 au 20 h de France 2 qu'il ira « au bout » de sa candidature et dit disposer d'une centaine de parrainages (titres de BFMTV et 20 Minutes, articles non lus)",
    "pr": "Pas de programme ; son conseiller Philippe Veran annonce un programme de 585 propositions, non publié (LCP, 13/11/2026)",
    "S": {
     "yh13": [
@@ -6342,6 +6349,26 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-11-30",
+   "c": "Communication",
+   "t": "Aucune modification : pas de changement de position de David Lisnard ni des candidats ayant une fiche de ralliement (Platret, Bertrand, Retailleau, Dupont-Aignan, Becht) ; aucune nouvelle hypothèse testant Retailleau et Lisnard. Argumentaire, segments, champ « réalité » et vulnérabilités inchangés."
+  },
+  {
+   "d": "2026-11-30",
+   "c": "Opinion",
+   "t": "Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix, de la composition de l'électorat de Lisnard ou des motifs de changement d'avis : blocs inchangés."
+  },
+  {
+   "d": "2026-11-30",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis OpinionWay pour CNews (25-26 novembre) ; la dernière notice de la Commission des sondages (10403, 27 novembre) porte sur le baromètre de confiance politique Toluna Harris Interactive, non intégré."
+  },
+  {
+   "d": "2026-11-30",
+   "c": "Candidats",
+   "t": "David Lisnard : aucune proposition programmatique nouvelle relevée ; course « LisnaRun » de Nouvelle Énergie annoncée à Paris le 29 novembre (CNews, repris par titrespresse.com) ; selon des titres non lus, Hervé Morin assure qu'il souhaite encore une primaire (Ouest-France) et Sébastien Chenu (RN) critique son projet de primaire avec des macronistes (BFMTV). Le dîner organisé par Gérard Larcher avec Philippe, Attal, Retailleau et Lisnard sur le mode de départage a lieu le soir du 30 novembre (titre du direct de BFMTV) : résultat non connu à cette heure. Éric Zemmour : entrée ajoutée en immigration (400 000 à 500 000 expulsions par an, d'après un titre de Valeurs actuelles). Teddy Riner : statut complété (maintien de sa candidature, une centaine de parrainages revendiqués). Notes d'axes inchangées. Aucune nouvelle candidature, aucun retrait, désistement ni ralliement de candidat suivi."
+  },
   {
    "d": "2026-11-29",
    "c": "Candidats",
