@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "THEMES": [
   {
    "k": "eco",
@@ -510,6 +510,11 @@ window.DATA={
      "BFMTV, Mélenchon et la révocation (titre seul)",
      "https://www.bfmtv.com/politique/elections/presidentielle/video-jean-luc-melenchon-si-les-francais-m-elisent-je-leur-donnerai-le-moyen-de-me-revoquer_VN-202611270888.html",
      "2026-11-27"
+    ],
+    "fi30": [
+     "franceinfo, direct du 30 novembre : Mélenchon salue l'accord entre les Écologistes et LFI (titre seul, article non lu : accès bloqué)",
+     "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html",
+     "2026-11-30"
     ]
    },
    "src": {
@@ -567,7 +572,8 @@ window.DATA={
      "lcp",
      "lcp",
      "lib19",
-     "bf27r"
+     "bf27r",
+     "fi30"
     ],
     "num": [
      "fw",
@@ -632,7 +638,8 @@ window.DATA={
      "[P] VIe République par une Constituante convoquée par référendum (article 11), proportionnelle, suppression du 49.3 (RIC non mentionné dans les comptes rendus consultés)",
      "[P] accession de la Kanaky-Nouvelle-Calédonie à l'indépendance au 1er janvier 2028, par référendum national",
      "[D] le 19 novembre, estime que l'alliance proposée par Marine Tondelier « devrait pouvoir se faire » (titre de Libération)",
-     "[D] selon le titre d'un sujet de BFMTV (27 novembre, non lu), promet aux Français, s'il est élu, un moyen de le révoquer"
+     "[D] selon le titre d'un sujet de BFMTV (27 novembre, non lu), promet aux Français, s'il est élu, un moyen de le révoquer",
+     "[D] salue le 30 novembre l'annonce d'un accord entre Les Écologistes et La France insoumise : « une très bonne nouvelle pour notre pays et notre peuple » (titre de franceinfo)"
     ],
     "num": [
      "[D] cloud public français ; gouvernance de l'IA confiée à l'ONU (2025)",
@@ -817,7 +824,7 @@ window.DATA={
    "n": "Marine Tondelier",
    "p": "Les Écologistes",
    "b": "g",
-   "st": "Investie ; propose le 18/11/2026 (France 2) une coalition autour de la candidature de Mélenchon et se dit toujours candidate ; vote militant du 10 au 13/12/2026, options fixées le 26/11 (candidature autonome, soutien à Mélenchon ou rapprochement avec Glucksmann)",
+   "st": "Investie ; annonce le 30/11/2026 (France 2) un accord de coalition avec La France insoumise en vue de la présidentielle, soumis au vote des adhérents des Écologistes d'ici le 13/12/2026 ; avait proposé le 18/11 une coalition autour de la candidature de Mélenchon",
    "pr": "Programme du parti (juillet 2026, 208 pages)",
    "s": [
     -3.5,
@@ -861,6 +868,11 @@ window.DATA={
      "Public Sénat, « La main tendue de Marine Tondelier à Mélenchon… »",
      "https://www.publicsenat.fr/actualites/politique/la-main-tendue-de-marine-tondelier-a-melenchon-peut-elle-faire-imploser-les-ecologistes",
      "2026-11-19"
+    ],
+    "hp30": [
+     "HuffPost (repris par Yahoo Actualités), « Marine Tondelier annonce qu'un accord a été trouvé avec La France insoumise pour la présidentielle »",
+     "https://fr.news.yahoo.com/sport/marine-tondelier-annonce-qu-accord-201256388.html",
+     "2026-11-30"
     ]
    },
    "src": {
@@ -906,7 +918,8 @@ window.DATA={
     ],
     "inst": [
      "lc",
-     "ps19t"
+     "ps19t",
+     "hp30"
     ],
     "num": [
      "pdf"
@@ -955,7 +968,8 @@ window.DATA={
     ],
     "inst": [
      "[P] fin du présidentialisme ; septennat unique, RIC, proportionnelle, vote à 16 ans (à vérifier)",
-     "[D] au journal de France 2 le 18 novembre, se dit prête à travailler à une coalition autour de la candidature de Jean-Luc Mélenchon : accord programmatique, gouvernemental et législatif, et dispositif commun de campagne, sans changer son programme, notamment sur l'Ukraine ; se dit toujours candidate ; le conseil fédéral du 26 novembre fixera les options du vote militant des 10-13 décembre (candidature autonome, soutien à Mélenchon ou rapprochement avec Glucksmann)"
+     "[D] au journal de France 2 le 18 novembre, se dit prête à travailler à une coalition autour de la candidature de Jean-Luc Mélenchon : accord programmatique, gouvernemental et législatif, et dispositif commun de campagne, sans changer son programme, notamment sur l'Ukraine ; se dit toujours candidate ; le conseil fédéral du 26 novembre fixera les options du vote militant des 10-13 décembre (candidature autonome, soutien à Mélenchon ou rapprochement avec Glucksmann)",
+     "[D] annonce le 30 novembre sur France 2 un accord entre Les Écologistes et La France insoumise pour la présidentielle, présenté comme une coalition gouvernementale, programmatique et législative ; l'accord doit être soumis aux adhérents d'ici le 13 décembre, et elle appelle à l'approuver"
     ],
     "num": [
      "[P] technologies sobres et ouvertes, « techno-diversités numériques »"
@@ -1811,6 +1825,11 @@ window.DATA={
      "20 Minutes, « Gabriel Attal accuse Édouard Philippe de \"torpiller\" la primaire » (titre seul, article non lu : accès bloqué)",
      "https://www.20minutes.fr/politique/4266540-20261129-presidentielle-2027-gabriel-attal-accuse-edouard-philippe-torpiller-primaire",
      "2026-11-29"
+    ],
+    "lar30": [
+     "France Mag, « Philippe, Attal, Retailleau et Lisnard quittent le dîner de Gérard Larcher sans accord sur une primaire »",
+     "https://www.francemag.fr/article/4276/philippe-attal-retailleau-et-lisnard-quittent-le-diner-de-gerard-larcher-sans-accord-sur-une-primaire",
+     "2026-12-01"
     ]
    },
    "src": {
@@ -1863,7 +1882,8 @@ window.DATA={
      "pm19",
      "ti24",
      "bf28",
-     "vm29"
+     "vm29",
+     "lar30"
     ],
     "num": [
      "ia"
@@ -1919,7 +1939,8 @@ window.DATA={
      "[D] dans « L'Heure de vérité » (France 2, 19 novembre), dit qu'il retirerait sa candidature si David Lisnard était désigné par la primaire, présentée comme une première étape ; envisage pour gouverner une coalition de la droite républicaine, du centre et de la gauche sociale-démocrate, où il situe François Hollande ; demande à Édouard Philippe d'envoyer un représentant à la prochaine réunion sur la primaire",
      "[D] le 24 novembre, souhaite au moins deux débats avant Noël avec Bruno Retailleau, David Lisnard et Édouard Philippe, puis une primaire entre le 15 janvier et le 15 février ; estime que Philippe, s'il refuse la primaire, doit proposer une autre modalité de départage",
      "[D] selon les titres de BFMTV et d'Ouest-France (28 novembre), veut que les « modalités de départage » des candidats de la droite et du centre soient fixées avant Noël, à défaut d'une primaire",
-     "[D] selon le titre d'un article de 20 Minutes (29 novembre), accuse Édouard Philippe de « torpiller » la primaire"
+     "[D] selon le titre d'un article de 20 Minutes (29 novembre), accuse Édouard Philippe de « torpiller » la primaire",
+     "[D] au dîner du 30 novembre chez Gérard Larcher, reste favorable à une primaire ; la rencontre s'achève sans accord sur un mode de départage"
     ],
     "num": [
      "[P] maîtrise de la chaîne de valeur de l'IA ; formation à l'IA obligatoire"
@@ -2150,6 +2171,11 @@ window.DATA={
      "É. Philippe, programme, volet « Santé » (page mise à jour le 26 novembre)",
      "https://www.edouardphilippe.fr/programme/sante",
      "2026-11-26"
+    ],
+    "lar30": [
+     "France Mag, « Philippe, Attal, Retailleau et Lisnard quittent le dîner de Gérard Larcher sans accord sur une primaire »",
+     "https://www.francemag.fr/article/4276/philippe-attal-retailleau-et-lisnard-quittent-le-diner-de-gerard-larcher-sans-accord-sur-une-primaire",
+     "2026-12-01"
     ]
    },
    "src": {
@@ -2220,7 +2246,8 @@ window.DATA={
      "eu15",
      "or18",
      "ps24",
-     "fi24"
+     "fi24",
+     "lar30"
     ],
     "num": [
      "co",
@@ -2295,7 +2322,8 @@ window.DATA={
      "[D] accepte de participer à la réunion des candidats de la droite et du centre proposée le 14 novembre par Gérard Larcher, à condition qu'elle porte sur leur rassemblement pour la présidentielle et les législatives et non sur une primaire, à laquelle il confirme qu'il ne participera pas (Le Parisien, 15 novembre)",
      "[D] le 18 novembre, maintient son refus de participer à la primaire de la droite et du centre et dit qu'il ne changera pas d'avis",
      "[D] le 24 novembre, au Congrès des maires, réaffirme son refus d'une primaire, conteste que le choix du candidat dépende des sondages et juge que personne ne pourrait soutenir son vainqueur ; accepte la réunion proposée par Gérard Larcher ; reproche à David Lisnard de ne pas « trancher » face à l'extrême droite, tout en disant avoir voté pour sa réélection à l'AMF",
-     "[D] selon le titre d'un direct de franceinfo (24 novembre, article non lu), voterait blanc en cas de second tour entre Jean-Luc Mélenchon et Marine Le Pen"
+     "[D] selon le titre d'un direct de franceinfo (24 novembre, article non lu), voterait blanc en cas de second tour entre Jean-Luc Mélenchon et Marine Le Pen",
+     "[D] au dîner du 30 novembre chez Gérard Larcher, maintient son rejet d'une primaire ; selon Le Parisien, reproche à David Lisnard de refuser de s'engager à soutenir le vainqueur ; aucun accord conclu"
     ],
     "num": [
      "[P] IA souveraine européenne ; « Buy European Tech Act » ; 100 000 ingénieurs par an",
@@ -2492,6 +2520,11 @@ window.DATA={
      "Public Sénat, amendement de B. Retailleau sur le prix des titres de séjour et de la naturalisation",
      "https://www.publicsenat.fr/actualites/politique/budget-un-amendement-de-bruno-retailleau-double-le-prix-des-demandes-de-titres-de-sejour-et-de-naturalisation",
      "2026-11-28"
+    ],
+    "lar30": [
+     "France Mag, « Philippe, Attal, Retailleau et Lisnard quittent le dîner de Gérard Larcher sans accord sur une primaire »",
+     "https://www.francemag.fr/article/4276/philippe-attal-retailleau-et-lisnard-quittent-le-diner-de-gerard-larcher-sans-accord-sur-une-primaire",
+     "2026-12-01"
     ]
    },
    "src": {
@@ -2558,7 +2591,8 @@ window.DATA={
      "ev13",
      "lx14",
      "ev18",
-     "ps18"
+     "ps18",
+     "lar30"
     ],
     "num": [
      "ia",
@@ -2629,7 +2663,8 @@ window.DATA={
      "[D] le 13 novembre sur France 2, souhaite une primaire ouverte aux règles communes, avec une participation de quelques euros, premier tour le 31 janvier et second le 7 février 2027, dates jugées négociables ; demande aux participants une « forme de loyauté » envers le résultat, sans obligation de défendre ensuite le programme du vainqueur ; ne promet pas de soutenir publiquement Gabriel Attal s'il gagnait, invoquant des convictions différentes ; périmètre (Éric Zemmour, centre gauche) encore à discuter",
      "[D] après l'invitation de Gérard Larcher (14 novembre) à une réunion des candidats sur une « méthode de départage », juge que la primaire doit avoir lieu même sans Édouard Philippe et appelle ses concurrents à se rassembler",
      "[D] réunion du 17 novembre avec les équipes d'Attal et de Lisnard : principe d'une primaire ouverte à deux tours en janvier (17 et 24 ou 24 et 31 janvier envisagés), participation d'environ 2 €, vote surtout électronique, parrainages d'élus et charte commune (respect du résultat, refus d'alliance avec les extrêmes) ; périmètre et seuils non tranchés",
-     "[D] le 18 novembre, estime que la participation d'Éric Zemmour ferait échouer la primaire et réserve celle-ci à des candidats « sérieux » ; met en doute la volonté de David Lisnard de la faire aboutir ; refuse de laisser à Édouard Philippe un pouvoir de décision sur la primaire ; précise que les perdants s'engageraient à se retirer, sans obligation de soutenir le vainqueur ; nouvelle réunion des équipes prévue la semaine suivante"
+     "[D] le 18 novembre, estime que la participation d'Éric Zemmour ferait échouer la primaire et réserve celle-ci à des candidats « sérieux » ; met en doute la volonté de David Lisnard de la faire aboutir ; refuse de laisser à Édouard Philippe un pouvoir de décision sur la primaire ; précise que les perdants s'engageraient à se retirer, sans obligation de soutenir le vainqueur ; nouvelle réunion des équipes prévue la semaine suivante",
+     "[D] au dîner du 30 novembre chez Gérard Larcher, reste favorable à une primaire, mais en désaccord sur son périmètre ; la rencontre s'achève sans accord sur un mode de départage"
     ],
     "num": [
      "[P] assistant IA « Marianne »",
@@ -2896,6 +2931,11 @@ window.DATA={
      "Public Sénat, soutiens de Lisnard au Sénat",
      "https://www.publicsenat.fr/actualites/politique/de-15-a-20-senateurs-derriere-david-lisnard-qui-sont-les-soutiens-du-candidat-nouvelle-energie-au-senat",
      "2026-11-27"
+    ],
+    "lar30": [
+     "France Mag, « Philippe, Attal, Retailleau et Lisnard quittent le dîner de Gérard Larcher sans accord sur une primaire »",
+     "https://www.francemag.fr/article/4276/philippe-attal-retailleau-et-lisnard-quittent-le-diner-de-gerard-larcher-sans-accord-sur-une-primaire",
+     "2026-12-01"
     ]
    },
    "src": {
@@ -2986,7 +3026,8 @@ window.DATA={
      "sr22",
      "of22",
      "ps24",
-     "sr25"
+     "sr25",
+     "lar30"
     ],
     "num": [
      "ba",
@@ -3083,7 +3124,8 @@ window.DATA={
      "[D] le 22 novembre, en réponse à Marine Le Pen, déclare qu'il ne gouvernera pas avec le RN et conteste avoir demandé à être ministre d'Emmanuel Macron",
      "[D] selon le titre d'un article d'Ouest-France (22 novembre), ne participerait pas à une primaire de la droite et du centre sans Édouard Philippe, jugeant qu'elle n'aurait « aucun sens »",
      "[D] selon Public Sénat (24 novembre), a déclaré le 22 novembre qu'une primaire pourrait servir à « éliminer les macronistes » et qu'il ne soutiendrait pas son vainqueur s'il était battu",
-     "[D] candidat à un nouveau mandat à la présidence de l'AMF (résultat attendu le 25 novembre), annonce qu'il se mettrait en retrait de l'association pendant la campagne, au profit d'une direction collégiale, et s'engage à défendre les mairies s'il est élu"
+     "[D] candidat à un nouveau mandat à la présidence de l'AMF (résultat attendu le 25 novembre), annonce qu'il se mettrait en retrait de l'association pendant la campagne, au profit d'une direction collégiale, et s'engage à défendre les mairies s'il est élu",
+     "[D] au dîner organisé le 30 novembre par Gérard Larcher avec Édouard Philippe, Gabriel Attal et Bruno Retailleau, défend une primaire dont le périmètre irait d'Éric Zemmour à Gabriel Attal ; la rencontre s'achève sans accord sur un mode de départage ni sur l'organisation de débats"
     ],
     "num": [
      "[D] IA centrale pour la performance publique ; « produire l'IA avant de la réguler »",
@@ -6060,7 +6102,7 @@ window.DATA={
   },
   "ralliements": {
    "intro": "Un désistement se négocie avec des arguments de fond (ce que le candidat retrouve chez Lisnard), une offre (ce qu'il obtient en se ralliant) et une réponse à son principal risque (perdre la face devant ses soutiens). Les convergences et divergences ci-dessous reprennent uniquement des positions recensées dans le comparatif. La proximité et les scores de sondage sont recalculés à chaque mise à jour.",
-   "realite": "Dans les hypothèses publiées depuis la mi-octobre qui testent les deux, Bruno Retailleau devance David Lisnard dans quatre cas sur trente-sept ; Lisnard le devance dans trente cas (OpinionWay pour CNews, 25-26 novembre, 12 % contre 4 % ; Toluna Harris Interactive pour M6, RTL et L'Express, 18-19 novembre, 11 % contre 4 % dans deux hypothèses et 12 % contre 5 % sans Philippe ; Ifop-Fiducial pour TF1, LCI, Le Figaro et Sud Radio, 13-16 novembre, 8 % contre 4 % dans la liste élargie, 9 % contre 4 % dans le scénario de référence, 10 % contre 4 % sans Attal et 11 % contre 5 % sans Philippe ; YouGov pour Le HuffPost, 12-17 novembre, 9 % contre 6 % dans le scénario principal, 10 % contre 8 % sans Philippe, 10 % contre 7 % sans Attal et 9 % contre 6 % dans la liste complète ; Elabe pour BFMTV et La Tribune Dimanche, 12-13 novembre, 10,5 % contre 6 % avec Attal, 9 % contre 4 % avec Philippe et 8 % contre 4 % dans la liste large ; OpinionWay pour Les Échos et Radio Classique, 9-10 novembre, 10 % contre 4 %, 12 % contre 6 % et 11 % contre 4 %, scores relevés dans la presse ; Cluster17 pour Politico, 9-10 novembre, 10 % contre 5 % dans deux hypothèses et 8 % contre 5 % dans la liste large, listes en partie connues par la presse seulement ; Toluna Harris Interactive, 3-5 novembre, 9 % contre 5 % et 9 % contre 6 % ; Ifop pour LCI, 27-29 octobre, 7 % contre 4 % et 7,5 % contre 5 % ; Ifop, 12-14 octobre ; Toluna Harris Interactive, 19-21 octobre, 7 % contre 4 % et 8 % contre 5 % ; Ipsos bva, 21-22 octobre, 6,5 % contre 5,5 % ; Cluster17 pour Politico, 19-22 octobre, 8 % contre 7 %) et les deux sont à égalité dans trois autres (Cluster17, 14-15 octobre, 7 % chacun ; Ifop, 17-19 octobre, 5,5 % chacun ; OpinionWay, 21-22 octobre, 6 % chacun). Le rapport de force reste donc partagé. Les deux hommes ont déjeuné le 21 octobre et évoqué une candidature commune et une primaire, sans accord conclu ; selon Robert Ménard (Le JDD, 25 octobre), ils se sont engagés à ne pas être candidats tous les deux, un seul devant rester d'ici avril 2027, mais divergent sur le périmètre de la primaire et l'obligation de soutenir le vainqueur. Le 3 novembre sur BFMTV, chacun se dit le plus proche de l'autre ; Retailleau juge une primaire probable en début d'année 2027 et dit qu'à défaut de vote il ira « jusqu'au bout ». Le 8 novembre, Laurent Wauquiez (LR) demande à Philippe, Retailleau et Lisnard de se rencontrer sous quinze jours pour convenir d'une méthode de désignation d'un candidat commun avant Noël, de préférence une primaire. Le 10 novembre, Retailleau propose par courrier à Philippe, Attal et Lisnard une primaire les dimanches 31 janvier et 7 février 2027 ; le même jour, Gabriel Attal dit qu'il pourrait voter pour Retailleau ou Lisnard si l'un d'eux est le seul à pouvoir éviter un second tour Mélenchon-Le Pen. Les directeurs de campagne d'Attal, Retailleau et Lisnard doivent se réunir le 17 novembre sur les modalités et les dates de cette primaire (BFMTV, 11 novembre) ; l'entourage d'Édouard Philippe réitère le 12 novembre son refus d'y participer (Le Figaro). Le 13 novembre sur France 2, Retailleau souhaite une primaire ouverte, avec une participation de quelques euros, et demande aux participants une « forme de loyauté » envers le résultat sans obligation de défendre le programme du vainqueur (Entrevue). Le 17 novembre, les équipes d'Attal, Retailleau et Lisnard actent le principe d'une primaire ouverte à deux tours en janvier, avec une participation d'environ 2 € ; les dates, les parrainages et le périmètre restent à fixer, l'équipe de Lisnard refusant d'exclure Éric Zemmour à ce stade et celle d'Attal s'y opposant ; Édouard Philippe refuse toujours d'y participer (Entrevue, 18 novembre). Le 18 novembre, Lisnard juge la présence de Philippe « indispensable » et accepte Zemmour et Dupont-Aignan s'ils respectent les critères ; Retailleau estime qu'une participation de Zemmour ferait échouer la primaire et met en doute la volonté de Lisnard de la faire aboutir ; Philippe maintient son refus ; une nouvelle réunion des équipes est prévue la semaine suivante (AFP, Public Sénat). Un sondage Ifop pour Le Figaro sur la primaire (13-18 novembre, 996 personnes envisageant d'y participer parmi 2 542 inscrits) donne Attal 38 %, Lisnard 33 % et Retailleau 29 % sans Philippe, et Lisnard 29 %, Philippe 28 %, Attal 25 % et Retailleau 18 % avec lui ; chez les sympathisants LR, Retailleau 39 % et Lisnard 34 % (scénario avec Philippe). Ces intentions de vote à une primaire ne se comparent pas aux intentions de premier tour. Dans l'enquête Ifop-Fiducial des 13-16 novembre, sans Retailleau, 39 % de ses électeurs déclarent qu'ils se reporteraient sur Lisnard (33 % sur Le Pen, 28 % sur Philippe) ; sans Lisnard, 30 % des siens iraient à Retailleau. Le 19 novembre sur France 2, Gabriel Attal dit qu'il retirerait sa candidature si Lisnard était désigné par la primaire (PolitiqueMatin, à vérifier). Le 22 novembre, Lisnard déclare qu'il ne gouvernera pas avec le RN (Sud Radio, AFP) ; selon le titre d'un article d'Ouest-France du même jour, il ne participerait pas à une primaire sans Édouard Philippe. Le 25 novembre, selon le titre d'un article de BFMTV, Lisnard rejette un débat avec Philippe proposé à la place de la primaire. Le 26 novembre, huit députés LR, dont les vice-présidents du groupe Ian Boucard et Justine Gruet, appellent dans une tribune à Paris Match à soutenir Lisnard plutôt que Retailleau ; Lisnard, Retailleau, Attal et Philippe doivent se réunir le 30 novembre autour de Gérard Larcher (L'Express, via Orange Actualités). Additionner deux scores ne prédit pas le report réel des électeurs.",
+   "realite": "Dans les hypothèses publiées depuis la mi-octobre qui testent les deux, Bruno Retailleau devance David Lisnard dans quatre cas sur trente-sept ; Lisnard le devance dans trente cas (OpinionWay pour CNews, 25-26 novembre, 12 % contre 4 % ; Toluna Harris Interactive pour M6, RTL et L'Express, 18-19 novembre, 11 % contre 4 % dans deux hypothèses et 12 % contre 5 % sans Philippe ; Ifop-Fiducial pour TF1, LCI, Le Figaro et Sud Radio, 13-16 novembre, 8 % contre 4 % dans la liste élargie, 9 % contre 4 % dans le scénario de référence, 10 % contre 4 % sans Attal et 11 % contre 5 % sans Philippe ; YouGov pour Le HuffPost, 12-17 novembre, 9 % contre 6 % dans le scénario principal, 10 % contre 8 % sans Philippe, 10 % contre 7 % sans Attal et 9 % contre 6 % dans la liste complète ; Elabe pour BFMTV et La Tribune Dimanche, 12-13 novembre, 10,5 % contre 6 % avec Attal, 9 % contre 4 % avec Philippe et 8 % contre 4 % dans la liste large ; OpinionWay pour Les Échos et Radio Classique, 9-10 novembre, 10 % contre 4 %, 12 % contre 6 % et 11 % contre 4 %, scores relevés dans la presse ; Cluster17 pour Politico, 9-10 novembre, 10 % contre 5 % dans deux hypothèses et 8 % contre 5 % dans la liste large, listes en partie connues par la presse seulement ; Toluna Harris Interactive, 3-5 novembre, 9 % contre 5 % et 9 % contre 6 % ; Ifop pour LCI, 27-29 octobre, 7 % contre 4 % et 7,5 % contre 5 % ; Ifop, 12-14 octobre ; Toluna Harris Interactive, 19-21 octobre, 7 % contre 4 % et 8 % contre 5 % ; Ipsos bva, 21-22 octobre, 6,5 % contre 5,5 % ; Cluster17 pour Politico, 19-22 octobre, 8 % contre 7 %) et les deux sont à égalité dans trois autres (Cluster17, 14-15 octobre, 7 % chacun ; Ifop, 17-19 octobre, 5,5 % chacun ; OpinionWay, 21-22 octobre, 6 % chacun). Le rapport de force reste donc partagé. Les deux hommes ont déjeuné le 21 octobre et évoqué une candidature commune et une primaire, sans accord conclu ; selon Robert Ménard (Le JDD, 25 octobre), ils se sont engagés à ne pas être candidats tous les deux, un seul devant rester d'ici avril 2027, mais divergent sur le périmètre de la primaire et l'obligation de soutenir le vainqueur. Le 3 novembre sur BFMTV, chacun se dit le plus proche de l'autre ; Retailleau juge une primaire probable en début d'année 2027 et dit qu'à défaut de vote il ira « jusqu'au bout ». Le 8 novembre, Laurent Wauquiez (LR) demande à Philippe, Retailleau et Lisnard de se rencontrer sous quinze jours pour convenir d'une méthode de désignation d'un candidat commun avant Noël, de préférence une primaire. Le 10 novembre, Retailleau propose par courrier à Philippe, Attal et Lisnard une primaire les dimanches 31 janvier et 7 février 2027 ; le même jour, Gabriel Attal dit qu'il pourrait voter pour Retailleau ou Lisnard si l'un d'eux est le seul à pouvoir éviter un second tour Mélenchon-Le Pen. Les directeurs de campagne d'Attal, Retailleau et Lisnard doivent se réunir le 17 novembre sur les modalités et les dates de cette primaire (BFMTV, 11 novembre) ; l'entourage d'Édouard Philippe réitère le 12 novembre son refus d'y participer (Le Figaro). Le 13 novembre sur France 2, Retailleau souhaite une primaire ouverte, avec une participation de quelques euros, et demande aux participants une « forme de loyauté » envers le résultat sans obligation de défendre le programme du vainqueur (Entrevue). Le 17 novembre, les équipes d'Attal, Retailleau et Lisnard actent le principe d'une primaire ouverte à deux tours en janvier, avec une participation d'environ 2 € ; les dates, les parrainages et le périmètre restent à fixer, l'équipe de Lisnard refusant d'exclure Éric Zemmour à ce stade et celle d'Attal s'y opposant ; Édouard Philippe refuse toujours d'y participer (Entrevue, 18 novembre). Le 18 novembre, Lisnard juge la présence de Philippe « indispensable » et accepte Zemmour et Dupont-Aignan s'ils respectent les critères ; Retailleau estime qu'une participation de Zemmour ferait échouer la primaire et met en doute la volonté de Lisnard de la faire aboutir ; Philippe maintient son refus ; une nouvelle réunion des équipes est prévue la semaine suivante (AFP, Public Sénat). Un sondage Ifop pour Le Figaro sur la primaire (13-18 novembre, 996 personnes envisageant d'y participer parmi 2 542 inscrits) donne Attal 38 %, Lisnard 33 % et Retailleau 29 % sans Philippe, et Lisnard 29 %, Philippe 28 %, Attal 25 % et Retailleau 18 % avec lui ; chez les sympathisants LR, Retailleau 39 % et Lisnard 34 % (scénario avec Philippe). Ces intentions de vote à une primaire ne se comparent pas aux intentions de premier tour. Dans l'enquête Ifop-Fiducial des 13-16 novembre, sans Retailleau, 39 % de ses électeurs déclarent qu'ils se reporteraient sur Lisnard (33 % sur Le Pen, 28 % sur Philippe) ; sans Lisnard, 30 % des siens iraient à Retailleau. Le 19 novembre sur France 2, Gabriel Attal dit qu'il retirerait sa candidature si Lisnard était désigné par la primaire (PolitiqueMatin, à vérifier). Le 22 novembre, Lisnard déclare qu'il ne gouvernera pas avec le RN (Sud Radio, AFP) ; selon le titre d'un article d'Ouest-France du même jour, il ne participerait pas à une primaire sans Édouard Philippe. Le 25 novembre, selon le titre d'un article de BFMTV, Lisnard rejette un débat avec Philippe proposé à la place de la primaire. Le 26 novembre, huit députés LR, dont les vice-présidents du groupe Ian Boucard et Justine Gruet, appellent dans une tribune à Paris Match à soutenir Lisnard plutôt que Retailleau ; Le 30 novembre, le dîner réunissant Lisnard, Retailleau, Attal et Philippe autour de Gérard Larcher s'achève sans accord sur un mode de départage ni sur des débats : Attal, Retailleau et Lisnard restent favorables à une primaire mais divergent sur son périmètre, Lisnard proposant d'aller d'Éric Zemmour à Gabriel Attal, et Philippe maintient son refus (France Mag, 1er décembre). Additionner deux scores ne prédit pas le report réel des électeurs.",
    "fiches": [
     {
      "c": "platret",
@@ -6349,6 +6391,26 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-01",
+   "c": "Communication",
+   "t": "Champ « réalité » des ralliements mis à jour : le dîner du 30 novembre autour de Gérard Larcher s'est achevé sans accord sur la primaire ni sur des débats. Aucune nouvelle hypothèse testant Retailleau et Lisnard : décompte inchangé. Fiches de ralliement, argumentaire, segments et vulnérabilités inchangés (pas de changement de position de fond de Lisnard)."
+  },
+  {
+   "d": "2026-12-01",
+   "c": "Opinion",
+   "t": "Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix, de la composition de l'électorat de Lisnard ou des motifs de changement d'avis : blocs inchangés."
+  },
+  {
+   "d": "2026-12-01",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis OpinionWay pour CNews (25-26 novembre). Notice 10402 de la Commission des sondages (CSA, 28 novembre) : popularité de l'exécutif, non intégrée."
+  },
+  {
+   "d": "2026-12-01",
+   "c": "Candidats",
+   "t": "Dîner du 30 novembre organisé par Gérard Larcher : Lisnard, Retailleau et Attal restent favorables à une primaire, Lisnard proposant un périmètre allant d'Éric Zemmour à Gabriel Attal ; Édouard Philippe maintient son refus et, selon Le Parisien, reproche à Lisnard de ne pas s'engager à soutenir le vainqueur ; aucun accord sur un mode de départage ni sur des débats (entrées ajoutées en institutions pour les quatre). Marine Tondelier annonce le 30 novembre un accord de coalition entre Les Écologistes et La France insoumise, soumis aux adhérents d'ici le 13 décembre (statut et institutions mis à jour) ; Jean-Luc Mélenchon le salue (titre de franceinfo). David Lisnard : aucune proposition programmatique nouvelle relevée. Notes d'axes inchangées. Aucune nouvelle candidature ni aucun retrait."
+  },
   {
    "d": "2026-11-30",
    "c": "Communication",
