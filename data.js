@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "THEMES": [
   {
    "k": "eco",
@@ -2752,7 +2752,7 @@ window.DATA={
    "n": "David Lisnard",
    "p": "Nouvelle Énergie",
    "b": "d",
-   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; meeting à Lyon annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026",
+   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026",
    "pr": "Programme en ligne par thèmes ; discours de Bayeux (17/06/2026)",
    "s": [
     5,
@@ -3021,6 +3021,11 @@ window.DATA={
      "21News, « David Lisnard : \"Je ne cherche pas à faire carrière…\" » (interview sur CNews)",
      "https://www.21news.be/david-lisnard-je-ne-cherche-pas-a-faire-carriere-je-cherche-a-faire-le-menage-au-sommet-de-letat/",
      "2026-12-02"
+    ],
+    "ne03s": [
+     "Nouvelle Énergie, « À Salon-de-Provence, David Lisnard ouvre une nouvelle étape de sa campagne présidentielle »",
+     "https://www.unenouvelleenergie.fr/a-salon-de-provence-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne-presidentielle/",
+     "2026-12-04"
     ]
    },
    "src": {
@@ -3114,7 +3119,8 @@ window.DATA={
      "ps24",
      "sr25",
      "lar30",
-     "21n02"
+     "21n02",
+     "ne03s"
     ],
     "num": [
      "ba",
@@ -3214,7 +3220,8 @@ window.DATA={
      "[D] selon Public Sénat (24 novembre), a déclaré le 22 novembre qu'une primaire pourrait servir à « éliminer les macronistes » et qu'il ne soutiendrait pas son vainqueur s'il était battu",
      "[D] candidat à un nouveau mandat à la présidence de l'AMF (résultat attendu le 25 novembre), annonce qu'il se mettrait en retrait de l'association pendant la campagne, au profit d'une direction collégiale, et s'engage à défendre les mairies s'il est élu",
      "[D] au dîner organisé le 30 novembre par Gérard Larcher avec Édouard Philippe, Gabriel Attal et Bruno Retailleau, défend une primaire dont le périmètre irait d'Éric Zemmour à Gabriel Attal ; la rencontre s'achève sans accord sur un mode de départage ni sur l'organisation de débats",
-     "[D] sur CNews le 2 décembre, exclut de gouverner avec Édouard Philippe et dit vouloir l'« affronter » ; qualifie son programme de « très raisonnable et très radical », centré sur la réduction de l'inflation normative et administrative"
+     "[D] sur CNews le 2 décembre, exclut de gouverner avec Édouard Philippe et dit vouloir l'« affronter » ; qualifie son programme de « très raisonnable et très radical », centré sur la réduction de l'inflation normative et administrative",
+     "[D] à Salon-de-Provence le 3 décembre, dit vouloir « remplacer la technocratie par de la démocratie » ; annonce qu'il présentera à partir de janvier les mécanismes, le calendrier et les conditions de mise en œuvre de ses réformes"
     ],
     "num": [
      "[D] IA centrale pour la performance publique ; « produire l'IA avant de la réguler »",
@@ -6477,6 +6484,26 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-05",
+   "c": "Communication",
+   "t": "Aucune modification : pas de changement de position de fond de Lisnard ni de nouvelle intention de vote ; champ « réalité », argumentaire, segments, fiches et vulnérabilités inchangés."
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Opinion",
+   "t": "Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix, de la composition de l'électorat de Lisnard ou des motifs de changement d'avis : blocs inchangés. Le baromètre de popularité Elabe pour Les Échos (publié le 4 décembre, image positive, sans intentions de vote) place Lisnard 3e, en hausse de 5 points sur un mois (Yahoo Actualités) ; non intégré, faute de bloc correspondant."
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote relevée depuis OpinionWay pour RCF-La Vie (publiée le 2 décembre) ; enquêtes inchangées."
+  },
+  {
+   "d": "2026-12-05",
+   "c": "Candidats",
+   "t": "David Lisnard (Salon-de-Provence, 3 décembre, site de Nouvelle Énergie) : veut « remplacer la technocratie par de la démocratie » et annonce la présentation, à partir de janvier, des mécanismes et du calendrier de ses réformes ; aucune mesure chiffrée nouvelle ; meeting à Lyon (Eurexpo) le 13 décembre. Valérie Pécresse renouvelle son soutien à Bruno Retailleau (Public Sénat, 3 décembre). Aucune candidature, retrait ou ralliement nouveau ; notes d'axes inchangées."
+  },
   {
    "d": "2026-12-04",
    "c": "Candidats",
