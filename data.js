@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "THEMES": [
   {
    "k": "eco",
@@ -2142,7 +2142,7 @@ window.DATA={
    "p": "Horizons",
    "b": "c",
    "st": "Déclaré en septembre 2024",
-   "pr": "Programme, volume 1 (18/11/2026), en ligne en 15 thèmes ; autres volumes annoncés",
+   "pr": "Programme, volume 1 (18/11/2026), en ligne en 15 thèmes ; autres volumes annoncés ; livre « Le Pari de la vérité » (JC Lattès, 192 p.) annoncé pour le 09/12/2026 (Sud Radio, 02/12/2026), propositions non encore relevées",
    "s": [
     3.5,
     -2,
@@ -2815,7 +2815,7 @@ window.DATA={
    "n": "David Lisnard",
    "p": "Nouvelle Énergie",
    "b": "d",
-   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026 ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat)",
+   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026 ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026)",
    "pr": "Programme en ligne par thèmes ; discours de Bayeux (17/06/2026)",
    "s": [
     5,
@@ -3941,11 +3941,17 @@ window.DATA={
      "Public Sénat, « Ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer »",
      "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
      "2026-12-07"
+    ],
+    "mv08": [
+     "MoneyVox (AFP), propositions bancaires",
+     "https://www.moneyvox.fr/tarif-bancaire/actualites/111615/banques-marine-le-pen-veut-interdire-les-frais-abusifs-et-remunerer-les-comptes-courants",
+     "2026-12-08"
     ]
    },
    "src": {
     "eco": [
-     "or"
+     "or",
+     "mv08"
     ],
     "ent": [
      "sr27",
@@ -4005,7 +4011,8 @@ window.DATA={
    },
    "t": {
     "eco": [
-     "[D] TVA sur carburants, électricité et gaz à 5,5 % ; logement social et APL réservés aux Français"
+     "[D] TVA sur carburants, électricité et gaz à 5,5 % ; logement social et APL réservés aux Français",
+     "[D] gratuité des services bancaires essentiels, interdiction des frais sur incidents mineurs, encadrement annuel des tarifs, obligation de rémunérer les comptes courants, retour du petit découvert de 200 € (vidéo du 08/12/2026)"
     ],
     "ent": [
      "[D] fin des cotisations retraite et chômage après l'âge de départ",
@@ -4650,6 +4657,42 @@ window.DATA={
    "t": {
     "inst": [
      "[D] conventions citoyennes tirées au sort"
+    ]
+   }
+  },
+  {
+   "id": "dupuy",
+   "n": "Martin Dupuy",
+   "p": "Répop2027",
+   "b": "div",
+   "st": "Déclaré ; candidature recensée le 08/12/2026 (PresiTracker2027, agrégateur, à vérifier) ; portrait dans La Provence du 24/11/2026 (article non lu)",
+   "pr": "« Programme politique simplifié » Répop2027 (PDF non daté)",
+   "S": {
+    "a": [
+     "Répop2027, programme politique simplifié (PDF)",
+     "https://repop2027.fr/documents/programme-repop2027.pdf",
+     "non daté"
+    ]
+   },
+   "src": {},
+   "t": {
+    "inst": [
+     "[P] suppression de l'Assemblée nationale et du Sénat dans leur forme actuelle, lois votées par référendum sur une plateforme numérique",
+     "[P] ministres élus pour cinq ans et révocables par référendum ; 21 ministères",
+     "[P] Constitution transitoire soumise à référendum, puis VIe République ; fusion HATVP, AFA et CADA en une Haute Autorité"
+    ],
+    "fin": [
+     "[P] interdiction constitutionnelle du déficit de fonctionnement de l'État dès le budget 2028",
+     "[P] budget soumis chaque année au choix des citoyens entre trois propositions"
+    ],
+    "eur": [
+     "[P] maintien dans l'UE avec renégociation pour faire primer les lois votées par référendum ; actes législatifs européens soumis aux citoyens"
+    ],
+    "def": [
+     "[P] maintien dans l'OTAN ; dissuasion confiée à un « Triumvirat stratégique » (Intérieur, Diplomatie, Défense) ; référendum pour toute intervention extérieure de plus de 15 jours hors traité"
+    ],
+    "num": [
+     "[P] « Plateforme numérique citoyenne » intégrée à FranceConnect, au code ouvert, pour voter aux référendums"
     ]
    }
   },
@@ -6697,6 +6740,31 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-09",
+   "c": "Lisnard",
+   "t": "Aucune mesure nouvelle. Réunion le 8 décembre à Paris d'un « cercle parlementaire » d'environ 30 parlementaires selon des participants, avec une nouvelle coordinatrice des porte-voix ; Lisnard y redit son souhait d'une primaire (Public Sénat, témoignages non vérifiés). Inscriptions rouvertes pour le meeting de Lyon du 13 décembre (LyonMag). Guillaume Kasbarian explique son ralliement sur BFMTV le 8 décembre (déjà noté). Une décision municipale à Cannes rapportée par L'Humanité n'est pas une position de campagne : non intégrée. Statut mis à jour."
+  },
+  {
+   "d": "2026-12-09",
+   "c": "Candidats",
+   "t": "Marine Le Pen présente le 8 décembre des propositions bancaires (gratuité des services essentiels, interdiction des frais sur incidents mineurs, rémunération obligatoire des comptes courants) : entrée ajoutée en économie (MoneyVox, AFP). Édouard Philippe : livre « Le Pari de la vérité » (JC Lattès) annoncé pour le 9 décembre, propositions non encore relevées. Raphaël Glucksmann veut « sortir de l'hypocrisie » sur l'immigration (titre franceinfo, article non lisible) : rien ajouté. Nouvelle candidature recensée : Martin Dupuy (Répop2027, bloc divers), positions issues de son programme en ligne, sans notes d'axes. Notes d'axes inchangées."
+  },
+  {
+   "d": "2026-12-09",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote relevée depuis Odoxa (publiée le 8 décembre) ; enquêtes inchangées."
+  },
+  {
+   "d": "2026-12-09",
+   "c": "Opinion",
+   "t": "Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix, de la composition de l'électorat de Lisnard ou des motifs de changement d'avis : blocs inchangés."
+  },
+  {
+   "d": "2026-12-09",
+   "c": "Communication",
+   "t": "Inchangée : pas de changement de position de Lisnard ni des candidats ayant une fiche, ordre Retailleau/Lisnard inchangé (aucune nouvelle enquête)."
+  },
   {
    "d": "2026-12-08",
    "c": "Sondages",
