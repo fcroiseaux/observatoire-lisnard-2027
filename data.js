@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "THEMES": [
   {
    "k": "eco",
@@ -2285,6 +2285,16 @@ window.DATA={
      "Stéphane Larue, « Philippe, Attal et Retailleau disent oui au débat, Lisnard reste muet » (d'après franceinfo et BFMTV)",
      "https://stephanelarue.com/presidentielle-philippe-attal-et-retailleau-disent-oui-au-debat-lisnard-reste-muet/",
      "2026-12-06"
+    ],
+    "sr09": [
+     "Sud Radio, « Présidentielle : Édouard Philippe détaille son plan pour les 180 jours » (livre « Le Pari de la vérité », JC Lattès)",
+     "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-pour-rebondir",
+     "2026-12-09"
+    ],
+    "fm09": [
+     "France Mag, « Édouard Philippe met son livre de campagne en librairie à 9,90 euros »",
+     "https://www.francemag.fr/article/4364/edouard-philippe-met-son-livre-de-campagne-en-librairie-a-9-90-euros",
+     "2026-12-09"
     ]
    },
    "src": {
@@ -2296,7 +2306,8 @@ window.DATA={
     "ent": [
      "pp",
      "go",
-     "sl18"
+     "sl18",
+     "fm09"
     ],
     "fis": [
      "pp",
@@ -2360,7 +2371,8 @@ window.DATA={
      "vx02",
      "fi03r",
      "go07",
-     "sl06"
+     "sl06",
+     "sr09"
     ],
     "num": [
      "co",
@@ -2376,7 +2388,8 @@ window.DATA={
     "ent": [
      "[P] sortie des 35 h, zéro cotisation patronale au-delà de 37 h ; chômage limité à 12 mois avant 50 ans ; 3 jours de carence",
      "[D] travailler deux heures de plus par semaine pour gagner en pouvoir d'achat ; juge que les 35 heures ont été une erreur",
-     "[P] programme du 18 novembre : durée du travail fixée par accord d'entreprise ; heures au-delà de la 35e exonérées d'impôt sur le revenu et de cotisations salariales, cotisations patronales supprimées à partir de la 38e heure ; indemnisation du chômage limitée à 12 mois avant 50 ans ; trois jours de carence pour tous les actifs ; fin des arrêts maladie illimités ; apprentissage étendu ; droit à la reconversion pour les métiers exposés à l'IA"
+     "[P] programme du 18 novembre : durée du travail fixée par accord d'entreprise ; heures au-delà de la 35e exonérées d'impôt sur le revenu et de cotisations salariales, cotisations patronales supprimées à partir de la 38e heure ; indemnisation du chômage limitée à 12 mois avant 50 ans ; trois jours de carence pour tous les actifs ; fin des arrêts maladie illimités ; apprentissage étendu ; droit à la reconversion pour les métiers exposés à l'IA",
+     "[P] livre « Le Pari de la vérité » (9 décembre) : durée d'indemnisation du chômage raccourcie, trois jours de carence pour les arrêts maladie dans le public et le privé ; temps de travail ouvert à la négociation collective par ordonnances"
     ],
     "fis": [
      "[P] −50 Md€/an d'impôts de production contre −50 Md€ d'aides ; moratoire fiscal",
@@ -2440,7 +2453,8 @@ window.DATA={
      "[D] son porte-parole Maël de Calan pose trois conditions à un rassemblement : aucun compromis avec l'extrême droite, un projet et une majorité communs, et le soutien au vainqueur",
      "[D] selon les titres de franceinfo et d'ICI (3 décembre, articles non lus), écarte l'hypothèse d'un retrait de sa candidature malgré la progression de David Lisnard dans les sondages",
      "[D] au grand oral de l'Association de la presse présidentielle (7 décembre), se dit favorable à des conférences de presse régulières à l'Élysée et juge légitime un service public de l'information « exigeant » ; propose un porte-parole pour l'international et le gouvernement, pas à l'Élysée",
-     "[D] accepte le débat du 12 janvier proposé par 187 parlementaires (« Débattons, c'est très bien ») ; refuse toujours une primaire mais se dit ouvert à un « système de départage » sous conditions (France Inter et France 2, 6 décembre)"
+     "[D] accepte le débat du 12 janvier proposé par 187 parlementaires (« Débattons, c'est très bien ») ; refuse toujours une primaire mais se dit ouvert à un « système de départage » sous conditions (France Inter et France 2, 6 décembre)",
+     "[P] livre « Le Pari de la vérité » (9 décembre) : rétablir le référendum et organiser des « votations annuelles » sur de grandes orientations ; recentrer le président sur ses prérogatives propres ; habilitation à légiférer par ordonnances, groupes de travail dès janvier pour préparer une vingtaine de textes"
     ],
     "num": [
      "[P] IA souveraine européenne ; « Buy European Tech Act » ; 100 000 ingénieurs par an",
@@ -3109,6 +3123,11 @@ window.DATA={
      "Public Sénat, « Ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer »",
      "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
      "2026-12-07"
+    ],
+    "te10": [
+     "Toute l'Europe, « Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard »",
+     "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+     "2026-12-10"
     ]
    },
    "src": {
@@ -3157,7 +3176,9 @@ window.DATA={
     "eur": [
      "ba",
      "vt",
-     "cap23"
+     "cap23",
+     "te10",
+     "te10"
     ],
     "etr": [
      "im",
@@ -3259,7 +3280,9 @@ window.DATA={
     "eur": [
      "[D] dérogation asile et immigration sur le modèle danois, pas de sortie de l'UE",
      "[P] traité de démocratisation de l'Europe",
-     "[D] le 23 novembre sur Public Sénat, refuse d'appartenir à un groupe européen partageant les positions de l'AfD, qu'il juge « contre les intérêts de la France » ; dit son discours économique proche de celui de Sarah Knafo, tout en écartant ses choix politiques et tout rapprochement avec Marine Le Pen"
+     "[D] le 23 novembre sur Public Sénat, refuse d'appartenir à un groupe européen partageant les positions de l'AfD, qu'il juge « contre les intérêts de la France » ; dit son discours économique proche de celui de Sarah Knafo, tout en écartant ses choix politiques et tout rapprochement avec Marine Le Pen",
+     "[P] selon la synthèse de Toute l'Europe (programme « Être maître de notre destin ») : référendum pour arbitrer les blocages liés à des règles supranationales ; restitution de certaines compétences aux États ; fonds de cohésion conditionnés au respect de l'état de droit et de règles anti-corruption ; clauses miroirs obligatoires sur les produits importés ; nouvelles techniques génomiques autorisées ; fin des surtranspositions",
+     "[D] selon la même synthèse : devant France Industrie (2 décembre), accords commerciaux sectoriels, équivalent européen du Buy American Act et nucléaire sorti de la réglementation européenne ; défense européenne renforcée pour réduire la dépendance aux États-Unis, maintien de l'OTAN à court terme"
     ],
     "etr": [
      "[P] révision de l'accord de 1968, rétorsions contre les pays non coopératifs",
@@ -6432,7 +6455,7 @@ window.DATA={
     "edu": "Le chèque-éducation et la fin de la carte scolaire donnent aux familles modestes la liberté de choix que les familles aisées ont déjà, tandis que les notes chiffrées, les évaluations en CM2, en sixième et en troisième et le certificat de fin de primaire vérifient les fondamentaux. Des enseignants mieux payés sous conditions, des établissements de proximité dans les anciens cantons et des établissements disciplinaires de haut niveau avec internats portent la même exigence partout sur le territoire.",
     "san": "Supprimer les ARS et ouvrir l'accès direct aux infirmiers, kinés et pharmaciens rapproche le soin des patients, et doubler les étudiants en médecine traite la pénurie à la racine. Mettre les organismes d'assurance maladie en concurrence sur un panier de soins obligatoire, choisi librement par chacun, vise à mieux couvrir sans supprimer la Sécurité sociale.",
     "def": "Réarmer tout de suite, et non à l'horizon d'une loi de programmation, répond à la réalité des menaces. La doctrine de puissance autonome garde la France maîtresse de ses choix tout en restant un allié fiable.",
-    "eur": "Obtenir des dérogations sur l'asile et l'immigration, comme le Danemark, permet de reprendre la main sans le risque économique d'une sortie de l'UE. Le traité de démocratisation répond au déficit démocratique européen au lieu de le subir.",
+    "eur": "Rester dans l'UE en obtenant des dérogations sur l'asile et l'immigration, comme le Danemark, et en rendant aux peuples l'arbitrage des blocages par référendum, permet de reprendre la main sans le risque d'une sortie. Clauses miroirs, préférence européenne pour l'industrie et fonds conditionnés à l'état de droit font de l'Europe un outil de puissance plutôt qu'une source de normes.",
     "etr": "Réviser l'accord de 1968 et sanctionner les pays qui refusent de reprendre leurs ressortissants transforme la diplomatie en levier concret sur l'immigration. Le soutien à l'Ukraine reste ferme : la fermeté ne s'arrête pas aux frontières.",
     "imm": "Un plafond vérifiable, moins de 100 000 titres de séjour par an avec une « green card » à la française, remplace l'automaticité par le choix. Remplacer l'AME par une aide d'urgence, conditionner visas et aide au développement aux réadmissions et ne sortir de la CEDH qu'en dernier recours tient l'objectif dans le cadre de l'État de droit.",
     "sec": "Un code pénal des mineurs, l'excuse de minorité plafonnée, la majorité pénale à 16 ans et les peines planchers apportent une sanction rapide et visible à la délinquance telle qu'elle est aujourd'hui. Le délit de pillage, l'isolement des casseurs, des enquêteurs revalorisés et de nouvelles places de détention, y compris par accords avec des pays voisins, donnent à la justice les moyens d'appliquer ses peines.",
@@ -6740,6 +6763,31 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-10",
+   "c": "Lisnard",
+   "t": "Toute l'Europe publie le 10 décembre une synthèse de ses propositions européennes : deux entrées ajoutées en Europe (référendum en cas de blocage supranational, fonds de cohésion conditionnés à l'état de droit, clauses miroirs, équivalent européen du Buy American Act, nucléaire hors réglementation européenne). Hervé Morin, présenté comme son soutien, défend son programme sur franceinfo le 9 décembre (PolitiqueMatin) ; entretien au podcast « Legend » le 9 décembre (AFP via Head Topics), sans mesure nouvelle. Invité de « L'Heure de vérité » (France 2) ce 10 décembre : à suivre. Notes d'axes inchangées."
+  },
+  {
+   "d": "2026-12-10",
+   "c": "Candidats",
+   "t": "Édouard Philippe publie le 9 décembre « Le Pari de la vérité » (JC Lattès) : l'essentiel reprend son programme du 18 novembre ; ajoutés en institutions (votations annuelles, recentrage présidentiel, une vingtaine de textes préparés dès janvier) et en entreprise et travail (chômage raccourci, trois jours de carence) (Sud Radio, France Mag). Vote des adhérents des Écologistes sur l'accord avec LFI du 10 au 13 décembre : résultat attendu. Notes d'axes inchangées."
+  },
+  {
+   "d": "2026-12-10",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote relevée depuis Odoxa (publiée le 8 décembre) ; enquêtes inchangées. Un sondage sur la confiance pour la défense du pays (titre du JDD, article non lisible) n'est pas intégré."
+  },
+  {
+   "d": "2026-12-10",
+   "c": "Opinion",
+   "t": "Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix, de la composition de l'électorat de Lisnard ou des motifs de changement d'avis : blocs inchangés."
+  },
+  {
+   "d": "2026-12-10",
+   "c": "Communication",
+   "t": "Argument Europe de l'argumentaire « Pourquoi Nouvelle Énergie est mieux » réécrit à partir des propositions européennes ajoutées (référendum, clauses miroirs, préférence européenne, conditionnalité des fonds). Fiches de ralliement, segments et champ « réalité » inchangés (aucune nouvelle enquête, pas de changement de position des candidats ayant une fiche)."
+  },
   {
    "d": "2026-12-09",
    "c": "Lisnard",
