@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "THEMES": [
   {
    "k": "eco",
@@ -2829,7 +2829,7 @@ window.DATA={
    "n": "David Lisnard",
    "p": "Nouvelle Énergie",
    "b": "d",
-   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026 ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026)",
+   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026)",
    "pr": "Programme en ligne par thèmes ; discours de Bayeux (17/06/2026)",
    "s": [
     5,
@@ -3128,6 +3128,16 @@ window.DATA={
      "Toute l'Europe, « Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard »",
      "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
      "2026-12-10"
+    ],
+    "sr10": [
+     "Sud Radio (AFP), « Lisnard se pose en antidote aux extrêmes » (L'Heure de vérité, France 2)",
+     "https://www.sudradio.fr/societe/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes",
+     "2026-12-10"
+    ],
+    "bo10": [
+     "Boursorama (Reuters), « Lisnard brigue l'Élysée en antidote aux extrêmes » (L'Heure de vérité, France 2)",
+     "https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1",
+     "2026-12-10"
     ]
    },
    "src": {
@@ -3137,7 +3147,8 @@ window.DATA={
     ],
     "ent": [
      "vt",
-     "ev23"
+     "ev23",
+     "sr10"
     ],
     "fis": [
      "vt",
@@ -3149,7 +3160,8 @@ window.DATA={
      "vt",
      "cn27",
      "dl13",
-     "tf18n"
+     "tf18n",
+     "bo10"
     ],
     "ret": [
      "vt",
@@ -3158,17 +3170,20 @@ window.DATA={
      "dl13",
      "cp06",
      "fg17",
-     "tf18n"
+     "tf18n",
+     "bo10"
     ],
     "edu": [
      "ed",
      "cn27",
      "bf06",
-     "ds13"
+     "ds13",
+     "bo10"
     ],
     "san": [
      "sa",
-     "nesecu"
+     "nesecu",
+     "bo10"
     ],
     "def": [
      "jd"
@@ -3182,12 +3197,15 @@ window.DATA={
     ],
     "etr": [
      "im",
-     "uk"
+     "uk",
+     "bo10"
     ],
     "imm": [
      "im",
      "ne28",
-     "fm27"
+     "fm27",
+     "sr10",
+     "bo10"
     ],
     "sec": [
      "se",
@@ -3196,7 +3214,8 @@ window.DATA={
      "ic",
      "ne28",
      "fm27",
-     "bf27p"
+     "bf27p",
+     "bo10"
     ],
     "ecol": [
      "vt",
@@ -3225,7 +3244,8 @@ window.DATA={
      "lar30",
      "21n02",
      "ne03s",
-     "sl06"
+     "sl06",
+     "sr10"
     ],
     "num": [
      "ba",
@@ -3241,7 +3261,8 @@ window.DATA={
     ],
     "ent": [
      "[P] contrat de travail unique ; dérégulation large ; charges négatives pour l'embauche d'allocataires du RSA",
-     "[D] répondant le 22 novembre à Marine Le Pen, qui critique son projet de « broyer » le Code du travail, veut réécrire ce code, qu'il juge « le plus lourd du monde », en donnant plus de poids aux accords d'entreprise sur le temps de travail ; oppose la négociation et la liberté économique au « social-étatisme » qu'il prête au RN"
+     "[D] répondant le 22 novembre à Marine Le Pen, qui critique son projet de « broyer » le Code du travail, veut réécrire ce code, qu'il juge « le plus lourd du monde », en donnant plus de poids aux accords d'entreprise sur le temps de travail ; oppose la négociation et la liberté économique au « social-étatisme » qu'il prête au RN",
+     "[D] veut une réduction « drastique » de l'administration et du Code du travail (L'Heure de vérité, France 2, 10 décembre)"
     ],
     "fis": [
      "[P] suppression de la C3S et de la CVAE, impôts de production divisés par deux ; plafond du quotient familial levé",
@@ -3253,7 +3274,8 @@ window.DATA={
      "[P] règle d'or sur les dépenses de fonctionnement",
      "[D] non-remplacement des départs dans la fonction publique, en commençant par les fonctions administratives (CNews, 27 octobre)",
      "[D] réduire la masse salariale publique d'au moins 12 %, avec un objectif de 20 %, en automatisant des tâches administratives par l'IA et la robotique et en réaffectant des agents vers le terrain (DLive, 10 novembre)",
-     "[D] baisse d'au moins 12 % des effectifs publics, soit 400 000 fonctionnaires en moins, par une réorganisation des administrations, avec redéploiement d'agents vers la justice, la police et les soins et une direction des ressources humaines de l'État clairement identifiée (TF1, 18 novembre)"
+     "[D] baisse d'au moins 12 % des effectifs publics, soit 400 000 fonctionnaires en moins, par une réorganisation des administrations, avec redéploiement d'agents vers la justice, la police et les soins et une direction des ressources humaines de l'État clairement identifiée (TF1, 18 novembre)",
+     "[D] redit vouloir réduire de 400 000 le nombre de fonctionnaires, par un plan de « management participatif » associant les agents de terrain, supprimer des agences de l'État et réduire la dépense publique de 200 Md€ sur le quinquennat ; s'est dit opposé à la censure du gouvernement sur le budget de la Sécurité sociale, préférant un budget même mauvais à l'absence de budget (L'Heure de vérité, France 2, 10 décembre)"
     ],
     "ret": [
      "[P] socle par répartition dès 65 ans, minimum vieillesse à 1 000 € ; bascule vers la capitalisation",
@@ -3262,17 +3284,20 @@ window.DATA={
      "[D] veut un échelon obligatoire de retraite par capitalisation, complémentaire au système actuel, et annonce un plan de réforme des retraites avant la fin de l'année (DLive, 10 novembre)",
      "[D] veut transférer environ 40 % des cotisations vers des comptes individuels d'épargne retraite obligatoires, pouvant être gérés par des fonds d'investissement privés, avec un fonds souverain par défaut ; propose aussi de supprimer l'abattement de 10 % pour frais professionnels des retraités (Capital, 6 novembre)",
      "[D] tribune au Figaro : étage de capitalisation collective obligatoire, complétant une répartition réformée et une capitalisation individuelle libre, pour orienter l'épargne longue vers l'économie ; fin des régimes spéciaux et convergence des règles du public et du privé, pénibilité reconnue sur des critères communs ; désindexation certaines années des pensions les plus élevées ; refuse d'aligner la CSG des retraités sur celle des actifs ; financement de la transition à préciser « bientôt »",
-     "[D] annonce pour les prochaines semaines son projet de retraites, avec une part de capitalisation obligatoire plus importante que dans le projet du RN, financée par des économies structurelles (TF1, 18 novembre)"
+     "[D] annonce pour les prochaines semaines son projet de retraites, avec une part de capitalisation obligatoire plus importante que dans le projet du RN, financée par des économies structurelles (TF1, 18 novembre)",
+     "[D] propose une désindexation « partielle et provisoire » des pensions supérieures à 2 200 € par mois, présentée comme « la mesure la moins douloureuse » (le 27 octobre, il parlait de non-revalorisation de ces pensions) ; droits proportionnels aux cotisations versées sur la part par répartition, complétée par une part de capitalisation (L'Heure de vérité, France 2, 10 décembre)"
     ],
     "edu": [
      "[P] abrogation de la carte scolaire, chèque-éducation, certificat de fin de primaire, enseignants +20 % sous conditions ; suppression de Parcoursup",
      "[D] recrutement des nouveaux enseignants comme contractuels et non plus comme fonctionnaires ; liberté pour les enseignants de choisir leur statut (CNews, 27 octobre)",
      "[D] veut créer « un grand ministère du savoir », sans détail publié à ce stade (BFMTV, Rencontres de l'avenir de Saint-Raphaël, 6 novembre)",
-     "[D] rétablir les notes chiffrées et instaurer des évaluations en CM2, en sixième et en troisième ; enseigner la philosophie dès l'école primaire ; publier des évaluations des établissements ; garantir un réseau d'établissements de proximité à l'échelle des anciens cantons ; créer des établissements publics disciplinaires de haut niveau avec internats ; développer les dispositifs ULIS (podcast « Destinée », 13 novembre)"
+     "[D] rétablir les notes chiffrées et instaurer des évaluations en CM2, en sixième et en troisième ; enseigner la philosophie dès l'école primaire ; publier des évaluations des établissements ; garantir un réseau d'établissements de proximité à l'échelle des anciens cantons ; créer des établissements publics disciplinaires de haut niveau avec internats ; développer les dispositifs ULIS (podcast « Destinée », 13 novembre)",
+     "[D] libre choix de l'école par les parents et possibilité pour les enseignants de ne pas être fonctionnaires (L'Heure de vérité, France 2, 10 décembre)"
     ],
     "san": [
      "[P] suppression des ARS ; accès direct aux infirmiers, kinés et pharmaciens ; doublement des étudiants en médecine",
-     "[D] cite le modèle néerlandais : mise en concurrence des organismes d'assurance maladie, avec un panier de soins obligatoire, sans refus de soin ni de remboursement, et libre choix de l'organisme par l'assuré ; répond qu'il ne s'agit pas de supprimer la Sécurité sociale (discours de rentrée à Cannes, 29 août ; thème repris par L'Opinion le 1er décembre)"
+     "[D] cite le modèle néerlandais : mise en concurrence des organismes d'assurance maladie, avec un panier de soins obligatoire, sans refus de soin ni de remboursement, et libre choix de l'organisme par l'assuré ; répond qu'il ne s'agit pas de supprimer la Sécurité sociale (discours de rentrée à Cannes, 29 août ; thème repris par L'Opinion le 1er décembre)",
+     "[D] n'exclut pas un référendum pour revenir sur la loi sur la fin de vie votée en juillet 2026 ; redit vouloir le libre choix de l'organisme d'assurance maladie, sur le modèle néerlandais, avec un panier de soins remboursé (L'Heure de vérité, France 2, 10 décembre)"
     ],
     "def": [
      "[D] réarmement immédiat, doctrine de puissance autonome"
@@ -3286,12 +3311,15 @@ window.DATA={
     ],
     "etr": [
      "[P] révision de l'accord de 1968, rétorsions contre les pays non coopératifs",
-     "[D] soutien à l'Ukraine"
+     "[D] soutien à l'Ukraine",
+     "[D] hostile à l'envoi de troupes combattantes françaises en Ukraine : refuse que la France devienne belligérante ; estime qu'un accord mettant fin au conflit ne peut pas être une victoire de la Russie (L'Heure de vérité, France 2, 10 décembre)"
     ],
     "imm": [
      "[P] titres de séjour divisés par huit ; AME remplacée par une aide d'urgence ; fin de l'automaticité du droit du sol ; sortie de la CEDH en dernier recours",
      "[D] réduire les prestations non contributives versées aux étrangers, avec un objectif de 2 à 3 Md€ d'économies la 1re année (CNews-Europe 1, 27 octobre)",
-     "[D] moins de 100 000 titres de séjour par an et « green card » à la française ; délivrance des titres et acquisition de la nationalité rendues non automatiques ; déchéance de nationalité réexaminée pour les binationaux délinquants ; traitement de l'asile et rétention testés dans des « hubs » à l'étranger ; visas et aide au développement conditionnés à la reprise des ressortissants délinquants, notamment par l'Algérie ; référendum sur l'immigration (Le Figaro Magazine, 27 novembre)"
+     "[D] moins de 100 000 titres de séjour par an et « green card » à la française ; délivrance des titres et acquisition de la nationalité rendues non automatiques ; déchéance de nationalité réexaminée pour les binationaux délinquants ; traitement de l'asile et rétention testés dans des « hubs » à l'étranger ; visas et aide au développement conditionnés à la reprise des ressortissants délinquants, notamment par l'Algérie ; référendum sur l'immigration (Le Figaro Magazine, 27 novembre)",
+     "[D] limiter les titres de séjour à 100 000 par an ; déchéance de nationalité pour les binationaux récemment naturalisés auteurs de délits « graves et répétés », sans exclure une « période d'essai » pour les naturalisés ; rejette la « remigration » défendue par Éric Zemmour (L'Heure de vérité, France 2, 10 décembre)",
+     "[D] cite le « modèle danois » et veut mettre fin au caractère automatique du regroupement familial (L'Heure de vérité, France 2, 10 décembre)"
     ],
     "sec": [
      "[P] majorité pénale à 16 ans ; peines planchers pour les récidivistes ; interdiction des Frères musulmans",
@@ -3300,7 +3328,8 @@ window.DATA={
      "[D] isoler les casseurs des manifestations dans des centres fermés, en comparant la mesure au traitement des hooligans",
      "[D] principe « casseurs-payeurs » : rendre les auteurs de destructions financièrement responsables, avec des mécanismes de recouvrement des sommes dues (CNews-Europe 1, 27 octobre)",
      "[D] code pénal des mineurs ; atténuation de peine liée à l'excuse de minorité plafonnée à 20 % (contre 50 %) ; création d'un délit de pillage ; recours accru aux drones pour identifier les auteurs de violences ; revalorisation des enquêteurs et transfert de tâches administratives à des civils ; accords avec des pays voisins, dont les Pays-Bas, pour y placer des détenus dangereux, puis construction de places de prison à terme (Le Figaro Magazine, 27 novembre)",
-     "[D] selon le titre d'un sujet de BFMTV (27 novembre, non lu), son porte-parole annonce la création de 30 000 places de prison et de 5 000 postes de greffiers et de juges"
+     "[D] selon le titre d'un sujet de BFMTV (27 novembre, non lu), son porte-parole annonce la création de 30 000 places de prison et de 5 000 postes de greffiers et de juges",
+     "[D] construction de prisons et « tour de vis » contre les trafiquants de drogue (L'Heure de vérité, France 2, 10 décembre)"
     ],
     "ecol": [
      "[P] réacteurs prolongés, nouveaux EPR, petits réacteurs",
@@ -3329,7 +3358,8 @@ window.DATA={
      "[D] au dîner organisé le 30 novembre par Gérard Larcher avec Édouard Philippe, Gabriel Attal et Bruno Retailleau, défend une primaire dont le périmètre irait d'Éric Zemmour à Gabriel Attal ; la rencontre s'achève sans accord sur un mode de départage ni sur l'organisation de débats",
      "[D] sur CNews le 2 décembre, exclut de gouverner avec Édouard Philippe et dit vouloir l'« affronter » ; qualifie son programme de « très raisonnable et très radical », centré sur la réduction de l'inflation normative et administrative",
      "[D] à Salon-de-Provence le 3 décembre, dit vouloir « remplacer la technocratie par de la démocratie » ; annonce qu'il présentera à partir de janvier les mécanismes, le calendrier et les conditions de mise en œuvre de ses réformes",
-     "[D] n'a pas répondu le 6 décembre à la proposition de débat du 12 janvier ; maintient sa demande d'une primaire élargie jusqu'à Éric Zemmour et refuse un débat qui ne serait pas suivi d'un vote désignant un candidat unique (Stéphane Larue)"
+     "[D] n'a pas répondu le 6 décembre à la proposition de débat du 12 janvier ; maintient sa demande d'une primaire élargie jusqu'à Éric Zemmour et refuse un débat qui ne serait pas suivi d'un vote désignant un candidat unique (Stéphane Larue)",
+     "[D] exclut de gouverner avec Marine Le Pen ; pourrait travailler avec Éric Ciotti à condition qu'il rompe avec le RN ; refuse de débattre avec ses rivaux de la droite et du centre hors d'une primaire (L'Heure de vérité, France 2, 10 décembre)"
     ],
     "num": [
      "[D] IA centrale pour la performance publique ; « produire l'IA avant de la réguler »",
@@ -3840,7 +3870,7 @@ window.DATA={
    "n": "Marine Le Pen",
    "p": "Rassemblement national",
    "b": "ed",
-   "st": "Déclarée le 07/07/2026 (pourvoi en cassation) ; déclare le 05/12/2026 sur LCI qu'elle ne se représentera pas si elle est battue en 2027 (La Gazette France, AFP)",
+   "st": "Déclarée le 07/07/2026 (pourvoi en cassation) ; déclare le 05/12/2026 sur LCI qu'elle ne se représentera pas si elle est battue en 2027 (La Gazette France, AFP) ; l'examen de son pourvoi en cassation « devrait se tenir » le 04/03/2027, avec une décision avant le scrutin, selon la Cour de cassation (titres de Ouest-France, Libération et La Croix, 10/12/2026, articles non lus)",
    "pr": "Pas de programme ; plan de finances publiques le 06/10/2026 ; réforme des retraites présentée le 17/11/2026 ; programme outre-mer présenté le 27/11/2026",
    "s": [
     -0.5,
@@ -4781,6 +4811,141 @@ window.DATA={
   "rule": "Chaque écart est calculé dans une seule hypothèse d'une seule enquête, sur une même liste de candidats. Les scores de David Lisnard dans des enquêtes ou des hypothèses différentes ne forment pas une série temporelle : aucune moyenne ni courbe ne les relie.",
   "polls": [
    {
+    "id": "ifopfid1209",
+    "inst": "Ifop-Fiducial",
+    "com": "LCI et Sud Radio",
+    "terrain": "7-9 décembre 2026",
+    "end": "2026-12-09",
+    "pub": "2026-12-10",
+    "n": "1 884 inscrits sur les listes électorales, extraits d'un échantillon de 2 020 personnes de 18 ans et plus ; questionnaire auto-administré en ligne, méthode des quotas",
+    "marge": "Premier tour : de ±0,4 à ±2,8 points selon les scores (1 137 à 1 197 inscrits certains d'aller voter exprimant une intention) ; second tour : de ±2,9 à ±3,1 points",
+    "src": [
+     [
+      "Ifop-Fiducial, notice déposée à la Commission des sondages (n° 10423)",
+      "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
+     ],
+     [
+      "PresiTracker2027, fiche de l'enquête (agrégateur, à vérifier) : intitulés des hypothèses 2 et 3",
+      "https://presitracker2027.fr/sondages"
+     ],
+     [
+      "La Libre Belgique, « Présidentielle 2027 : deux sondages changent la donne » (10 décembre)",
+      "https://www.lalibre.be/international/europe/elections-france/2026/12/10/presidentielle-2027-des-resultats-tres-serres-deux-sondages-changent-la-donne-M6EXDZBUUVDJ3PLESWTXMV3O74/"
+     ]
+    ],
+    "hyps": [
+     {
+      "label": "H1 : offre élargie (quatre candidats de la droite et du centre, avec Natacha Polony, Teddy Riner et Marine Tondelier)",
+      "scores": {
+       "melenchon": 18,
+       "roussel": 2,
+       "tondelier": 1.5,
+       "glucksmann": 10,
+       "attal": 3,
+       "philippe": 7,
+       "villepin": 1.5,
+       "retailleau": 2,
+       "lisnard": 17,
+       "dupontaignan": 1.5,
+       "lepen": 31,
+       "zemmour": 3,
+       "polony": 1,
+       "riner": 1.5
+      },
+      "note": "Liste lue sur la notice ; Nathalie Arthaud figure avec un tiret (score non publié). Ne sait pas 15,6 %."
+     },
+     {
+      "label": "H2 : quatre candidats de la droite et du centre (Philippe, Attal, Retailleau, Lisnard)",
+      "scores": {
+       "arthaud": 0.5,
+       "melenchon": 18.5,
+       "roussel": 2,
+       "glucksmann": 11,
+       "attal": 3,
+       "philippe": 7,
+       "villepin": 2,
+       "retailleau": 2,
+       "lisnard": 18,
+       "dupontaignan": 1,
+       "lepen": 32,
+       "zemmour": 3
+      },
+      "note": "Scores et intitulé relevés par un agrégateur (PresiTracker2027) à partir de la notice, à vérifier ; total à 100 %."
+     },
+     {
+      "label": "H3 : Édouard Philippe et David Lisnard, sans Attal ni Retailleau",
+      "scores": {
+       "arthaud": 0.5,
+       "melenchon": 18.5,
+       "roussel": 2,
+       "glucksmann": 12,
+       "philippe": 9,
+       "villepin": 3,
+       "lisnard": 19,
+       "dupontaignan": 1,
+       "lepen": 32,
+       "zemmour": 3
+      },
+      "note": "Scores et intitulé relevés par un agrégateur (PresiTracker2027) à partir de la notice, à vérifier ; total à 100 %."
+     },
+     {
+      "label": "H4 : Édouard Philippe, candidat unique de la droite et du centre",
+      "scores": {
+       "arthaud": 1,
+       "melenchon": 20,
+       "roussel": 3.5,
+       "glucksmann": 15.5,
+       "philippe": 17,
+       "dupontaignan": 3,
+       "lepen": 35,
+       "zemmour": 5
+      },
+      "note": "Liste lue sur la notice. Ne sait pas 15,8 %."
+     },
+     {
+      "label": "H5 : David Lisnard, candidat unique de la droite et du centre",
+      "scores": {
+       "arthaud": 0.5,
+       "melenchon": 21,
+       "roussel": 3,
+       "glucksmann": 15,
+       "lisnard": 23,
+       "dupontaignan": 2,
+       "lepen": 32,
+       "zemmour": 3.5
+      },
+      "note": "Liste lue sur la notice. Ne sait pas 16 %."
+     }
+    ],
+    "duels": [
+     [
+      "lisnard",
+      50,
+      "lepen",
+      50
+     ],
+     [
+      "philippe",
+      43,
+      "lepen",
+      57
+     ],
+     [
+      "glucksmann",
+      44,
+      "lepen",
+      56
+     ],
+     [
+      "melenchon",
+      33,
+      "lepen",
+      67
+     ]
+    ],
+    "note": "Cinq hypothèses ; David Lisnard est 3e dans l'offre élargie (17 %, Mélenchon 18 %) et 2e dans les hypothèses H2 (18 %), H3 (19 %) et H5 (23 %) ; ces scores relèvent d'hypothèses différentes et ne se comparent pas entre eux. Duel Lisnard-Le Pen : 50-50 (47-53 dans l'enquête Ifop-Fiducial des 27-30 novembre ; écart dans la marge d'erreur). Ensemble des électeurs exprimant une intention : 69,6 % se disent sûrs de leur choix (redressé), détail par électorat non publié dans la notice. Une enquête OpinionWay pour Les Échos et Radio Classique (8-9 décembre, 945 personnes selon La Libre Belgique) n'est pas intégrée : seules des fourchettes ont été publiées dans la presse lue (Lisnard 16 à 18 %), sans tableau complet ni notice consultée."
+   },
+   {
     "id": "odoxa1203",
     "inst": "Odoxa",
     "com": "Presse régionale, Public Sénat et Le Nouvel Obs",
@@ -5382,116 +5547,15 @@ window.DATA={
      ]
     ],
     "note": "Liste complète des sept hypothèses désormais lue sur le rapport Ifop-Fiducial. Première enquête où David Lisnard se qualifie pour le second tour : seul candidat de la droite et du centre (H7), il obtient 22 %, devant Jean-Luc Mélenchon (20 %). Avec Édouard Philippe seul face à lui (H3), Lisnard 16,5 %, Mélenchon 17,5 %, Philippe 10 %. Dans les deux hypothèses à quatre candidats de la droite et du centre (H1, H2), Lisnard 15 %, Philippe 8 %, Attal 3 à 3,5 %, Retailleau 3 %. Les hypothèses ne se comparent pas entre elles. Six duels, tous gagnés par Marine Le Pen : Lisnard 47 %, Philippe 43 %, Glucksmann 41 %, Attal 40 %, Retailleau 39 %, Mélenchon 32 %. Terrain mené en grande partie avant l'annonce de l'accord entre Les Écologistes et LFI (30 novembre). Solidité du choix détaillée par électorat : voir l'onglet Opinion."
-   },
-   {
-    "id": "cluster1126",
-    "inst": "Cluster17",
-    "com": "Politico",
-    "terrain": "24-26 novembre 2026",
-    "end": "2026-11-26",
-    "pub": "2026-11-30",
-    "n": "1 534 inscrits sur les listes électorales, extraits d'un échantillon de 1 640 personnes de 18 ans et plus ; questionnaire auto-administré en ligne, méthode des quotas",
-    "marge": "±1,1 à ±2,4 points pour 1 534 répondants (rapport) ; jusqu'à ±3,1 points pour les sous-échantillons de 995 à 1 031 personnes des hypothèses 3 à 5 (notice)",
-    "src": [
-     [
-      "Notice de la Commission des sondages n° 10404 (PDF)",
-      "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
-     ],
-     [
-      "Rapport Cluster17 pour Politico, intentions de vote, novembre 2026 (PDF)",
-      "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf"
-     ]
-    ],
-    "hyps": [
-     {
-      "label": "H1 : liste élargie (16 candidats)",
-      "scores": {
-       "lepen": 28.5,
-       "melenchon": 20,
-       "lisnard": 10,
-       "glucksmann": 9,
-       "philippe": 8,
-       "retailleau": 5,
-       "villepin": 3,
-       "attal": 2.5,
-       "roussel": 2,
-       "tondelier": 2,
-       "polony": 2,
-       "riner": 2,
-       "dupontaignan": 2,
-       "zemmour": 2,
-       "asselineau": 1.5,
-       "arthaud": 0.5
-      }
-     },
-     {
-      "label": "H2 : liste classique (13 candidats)",
-      "scores": {
-       "lepen": 29,
-       "melenchon": 21,
-       "lisnard": 11,
-       "glucksmann": 10,
-       "philippe": 8.5,
-       "retailleau": 5.5,
-       "villepin": 3,
-       "attal": 2.5,
-       "dupontaignan": 2.5,
-       "zemmour": 2.5,
-       "roussel": 2,
-       "tondelier": 2,
-       "arthaud": 0.5
-      }
-     },
-     {
-      "label": "H3 : Philippe et Lisnard, sans Attal, Retailleau ni Villepin (10 candidats)",
-      "scores": {
-       "lepen": 31,
-       "melenchon": 21,
-       "lisnard": 14,
-       "philippe": 12,
-       "glucksmann": 11,
-       "dupontaignan": 3,
-       "zemmour": 3,
-       "tondelier": 2.5,
-       "roussel": 2,
-       "arthaud": 0.5
-      }
-     },
-     {
-      "label": "H4 : Philippe seul candidat de la droite et du centre (9 candidats)",
-      "scores": {
-       "lepen": 35,
-       "melenchon": 22,
-       "philippe": 15.5,
-       "glucksmann": 13,
-       "zemmour": 5.5,
-       "dupontaignan": 3.5,
-       "roussel": 2.5,
-       "tondelier": 2.5,
-       "arthaud": 0.5
-      }
-     },
-     {
-      "label": "H5 : Lisnard seul candidat de la droite et du centre (9 candidats)",
-      "scores": {
-       "lepen": 33,
-       "melenchon": 22,
-       "lisnard": 18,
-       "glucksmann": 15,
-       "dupontaignan": 3,
-       "zemmour": 3,
-       "roussel": 2.5,
-       "tondelier": 2.5,
-       "arthaud": 1
-      },
-      "note": "Selon la synthèse du rapport, Lisnard recueille dans cette hypothèse 76 % des électeurs LR et 72 % des électeurs de Valérie Pécresse en 2022."
-     }
-    ],
-    "duels": [],
-    "note": "Cinq hypothèses de premier tour, aucun duel de second tour. David Lisnard obtient 10 % (H1), 11 % (H2), 14 % (H3, devant Philippe à 12 %, écart inférieur à la marge d'erreur) et 18 % (H5) ; Le Pen et Mélenchon occupent les deux premières places dans toutes les hypothèses. Les scores de H4 et H5 ne se comparent pas : ce sont deux listes différentes, et additionner des scores ne prédit pas les reports."
    }
   ],
   "history": [
+   {
+    "d": "2026-11-30",
+    "inst": "Cluster17",
+    "com": "Politico",
+    "v": "10 à 18 % (4 hypothèses)"
+   },
    {
     "d": "2026-11-26",
     "inst": "OpinionWay",
@@ -5665,7 +5729,7 @@ window.DATA={
    "sondages2027.fr, enquêtes testant David Lisnard (agrégateur)",
    "https://sondages2027.fr/candidats/david-lisnard/"
   ],
-  "duelNote": "Duels d'intentions de vote de second tour testant David Lisnard : OpinionWay pour CNews (25-26 novembre), Lisnard 45 %, Marine Le Pen 55 % ; Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (27-30 novembre), Lisnard 47 %, Le Pen 53 % ; Toluna Harris Interactive pour M6, RTL et L'Express (2-3 décembre), Lisnard 50 %, Le Pen 50 % ; Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs (2-3 décembre, publiée le 8 décembre), Lisnard 53 %, Le Pen 47 % ; les duels ne se comparent qu'à l'intérieur d'une même enquête. Le baromètre Odoxa-Mascaret pour Public Sénat, la presse régionale et L'Obs (18-19 novembre, 1 005 personnes de 18 ans et plus, publié le 24 novembre) pose une autre question : la préférence entre Marine Le Pen et sept candidats, avec l'option « aucun des deux », choisie par 29 à 42 % des répondants selon le duel. David Lisnard y est préféré à Marine Le Pen (32 % contre 27 %), comme Édouard Philippe (35 % contre 31 %) ; ces préférences ne sont pas des intentions de vote et ne se comparent pas aux duels ci-dessous (Public Sénat, 24 novembre ; notice 10395 de la Commission des sondages)."
+  "duelNote": "Duels d'intentions de vote de second tour testant David Lisnard : OpinionWay pour CNews (25-26 novembre), Lisnard 45 %, Marine Le Pen 55 % ; Ifop-Fiducial pour LCI, Le Figaro et Sud Radio (27-30 novembre), Lisnard 47 %, Le Pen 53 % ; Toluna Harris Interactive pour M6, RTL et L'Express (2-3 décembre), Lisnard 50 %, Le Pen 50 % ; Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs (2-3 décembre, publiée le 8 décembre), Lisnard 53 %, Le Pen 47 % ; Ifop-Fiducial pour LCI et Sud Radio (7-9 décembre), Lisnard 50 %, Le Pen 50 % ; les duels ne se comparent qu'à l'intérieur d'une même enquête. Le baromètre Odoxa-Mascaret pour Public Sénat, la presse régionale et L'Obs (18-19 novembre, 1 005 personnes de 18 ans et plus, publié le 24 novembre) pose une autre question : la préférence entre Marine Le Pen et sept candidats, avec l'option « aucun des deux », choisie par 29 à 42 % des répondants selon le duel. David Lisnard y est préféré à Marine Le Pen (32 % contre 27 %), comme Édouard Philippe (35 % contre 31 %) ; ces préférences ne sont pas des intentions de vote et ne se comparent pas aux duels ci-dessous (Public Sénat, 24 novembre ; notice 10395 de la Commission des sondages)."
  },
  "OPINION": {
   "intro": "Ce que les personnes interrogées déclarent : les thèmes qui comptent pour leur vote, l'importance de chaque critère dans leur choix, la solidité de ce choix, et la composition de l'électorat de David Lisnard. Ces réponses décrivent un état déclaré à une date ; elles ne mesurent ni les causes d'un changement de vote ni sa probabilité.",
@@ -6451,13 +6515,13 @@ window.DATA={
     "ent": "Réécrire le Code du travail en donnant plus de poids aux accords d'entreprise sur le temps de travail rend la décision à ceux qui connaissent le terrain, et le contrat de travail unique met fin à l'opposition entre CDI protégés et CDD précaires. Les charges négatives rendent l'embauche d'un allocataire du RSA rentable : on finance le retour à l'emploi plutôt que l'inactivité.",
     "fis": "Diviser par deux les impôts de production, qui frappent l'entreprise avant tout bénéfice, et ramener la CSG sur les revenus d'activité au niveau de celle des inactifs récompensent l'industrie et le travail. Une flat tax unique de 25 % sur les revenus fonciers et financiers, avec option pour le barème, et la levée du plafond du quotient familial rendent la fiscalité plus lisible pour les épargnants et les familles.",
     "fin": "C'est l'un des rares programmes qui chiffre ses économies (80 Md€ la première année, 200 Md€ sur le quinquennat) au lieu de financer ses promesses par l'impôt ou la dette. La règle d'or sur le fonctionnement et une masse salariale publique réduite d'au moins 12 %, par l'automatisation des tâches administratives et le redéploiement d'agents vers le terrain, tiennent la dépense courante tout en remettant plus d'humains au contact des usagers.",
-    "ret": "Un socle par répartition réformé dès 65 ans, complété par un étage obligatoire de capitalisation, rend à chacun la propriété d'une partie de sa retraite et oriente l'épargne longue vers l'économie, avec un fonds souverain par défaut. La fin des régimes spéciaux et des règles communes au public et au privé, pénibilité comprise, rendent le système plus juste, tandis que le minimum vieillesse à 1 000 € protège les petites retraites et que l'effort porte d'abord sur les pensions les plus élevées.",
+    "ret": "Un socle par répartition réformé dès 65 ans, aux droits proportionnels aux cotisations et complété par un étage obligatoire de capitalisation, rend à chacun la propriété d'une partie de sa retraite, avec un fonds souverain par défaut. La fin des régimes spéciaux et le minimum vieillesse à 1 000 € rendent le système plus juste, et l'effort transitoire, une désindexation partielle et provisoire, porte d'abord sur les pensions supérieures à 2 200 €.",
     "edu": "Le chèque-éducation et la fin de la carte scolaire donnent aux familles modestes la liberté de choix que les familles aisées ont déjà, tandis que les notes chiffrées, les évaluations en CM2, en sixième et en troisième et le certificat de fin de primaire vérifient les fondamentaux. Des enseignants mieux payés sous conditions, des établissements de proximité dans les anciens cantons et des établissements disciplinaires de haut niveau avec internats portent la même exigence partout sur le territoire.",
     "san": "Supprimer les ARS et ouvrir l'accès direct aux infirmiers, kinés et pharmaciens rapproche le soin des patients, et doubler les étudiants en médecine traite la pénurie à la racine. Mettre les organismes d'assurance maladie en concurrence sur un panier de soins obligatoire, choisi librement par chacun, vise à mieux couvrir sans supprimer la Sécurité sociale.",
     "def": "Réarmer tout de suite, et non à l'horizon d'une loi de programmation, répond à la réalité des menaces. La doctrine de puissance autonome garde la France maîtresse de ses choix tout en restant un allié fiable.",
     "eur": "Rester dans l'UE en obtenant des dérogations sur l'asile et l'immigration, comme le Danemark, et en rendant aux peuples l'arbitrage des blocages par référendum, permet de reprendre la main sans le risque d'une sortie. Clauses miroirs, préférence européenne pour l'industrie et fonds conditionnés à l'état de droit font de l'Europe un outil de puissance plutôt qu'une source de normes.",
-    "etr": "Réviser l'accord de 1968 et sanctionner les pays qui refusent de reprendre leurs ressortissants transforme la diplomatie en levier concret sur l'immigration. Le soutien à l'Ukraine reste ferme : la fermeté ne s'arrête pas aux frontières.",
-    "imm": "Un plafond vérifiable, moins de 100 000 titres de séjour par an avec une « green card » à la française, remplace l'automaticité par le choix. Remplacer l'AME par une aide d'urgence, conditionner visas et aide au développement aux réadmissions et ne sortir de la CEDH qu'en dernier recours tient l'objectif dans le cadre de l'État de droit.",
+    "etr": "Réviser l'accord de 1968 et sanctionner les pays qui refusent de reprendre leurs ressortissants transforme la diplomatie en levier concret sur l'immigration. Le soutien à l'Ukraine reste ferme sans faire de la France un belligérant : un accord de paix ne peut pas consacrer une victoire de la Russie.",
+    "imm": "Un plafond vérifiable, 100 000 titres de séjour par an avec une « green card » à la française, et la fin du regroupement familial automatique remplacent l'automaticité par le choix. Remplacer l'AME par une aide d'urgence, conditionner visas et aide au développement aux réadmissions et ne sortir de la CEDH qu'en dernier recours tient l'objectif dans le cadre de l'État de droit, loin de toute « remigration ».",
     "sec": "Un code pénal des mineurs, l'excuse de minorité plafonnée, la majorité pénale à 16 ans et les peines planchers apportent une sanction rapide et visible à la délinquance telle qu'elle est aujourd'hui. Le délit de pillage, l'isolement des casseurs, des enquêteurs revalorisés et de nouvelles places de détention, y compris par accords avec des pays voisins, donnent à la justice les moyens d'appliquer ses peines.",
     "ecol": "Le nucléaire (réacteurs prolongés, nouveaux EPR, petits réacteurs), avec l'hydroélectricité et l'autoconsommation solaire, offre une électricité décarbonée et pilotable sans engager l'argent public dans un nouvel appel d'offres d'éolien en mer. Remplacer le principe de précaution par un principe de responsabilité, supprimer le DPE et récompenser la densification plutôt que geler le foncier permet d'innover et de construire au lieu de bloquer.",
     "inst": "Le référendum sur tous les sujets rend la parole aux citoyens, le septennat et une cinquantaine de provinces donnent du temps et de la proximité à l'action publique, et un gouvernement commando resserré, jugé sur ses 200 premiers jours avec une session extraordinaire du Parlement à l'été 2027, engage les réformes sans attendre. Nouvelle Énergie revendique une ligne indépendante, sans gouverner ni avec les macronistes ni avec le RN, et une primaire ouverte de la droite et du centre pour désigner un candidat commun.",
@@ -6466,7 +6530,7 @@ window.DATA={
   },
   "ralliements": {
    "intro": "Un désistement se négocie avec des arguments de fond (ce que le candidat retrouve chez Lisnard), une offre (ce qu'il obtient en se ralliant) et une réponse à son principal risque (perdre la face devant ses soutiens). Les convergences et divergences ci-dessous reprennent uniquement des positions recensées dans le comparatif. La proximité et les scores de sondage sont recalculés à chaque mise à jour.",
-   "realite": "Dans les hypothèses publiées depuis la mi-octobre qui testent les deux, Bruno Retailleau devance David Lisnard dans quatre cas sur quarante-neuf ; Lisnard le devance dans quarante-deux cas (Toluna Harris Interactive pour M6, RTL et L'Express, 2-3 décembre, de 16 à 18 % contre 3 à 5 % dans les six hypothèses ; Ipsos bva-CESI pour le CEVIPOF, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne, 26 novembre-3 décembre, 13,5 % contre 3 % dans la seule hypothèse qui teste les deux ; OpinionWay pour RCF Notre Dame et La Vie, 25-26 novembre, 11 % contre 4 %, scores relevés par un agrégateur ; Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, 27-30 novembre, 15 % contre 3 % dans l'offre élargie comme dans l'hypothèse à quatre candidats de la droite et du centre ; Cluster17 pour Politico, 24-26 novembre, 10 % contre 5 % et 11 % contre 5,5 % ; OpinionWay pour CNews, 25-26 novembre, 12 % contre 4 % ; Toluna Harris Interactive pour M6, RTL et L'Express, 18-19 novembre, 11 % contre 4 % dans deux hypothèses et 12 % contre 5 % sans Philippe ; Ifop-Fiducial pour TF1, LCI, Le Figaro et Sud Radio, 13-16 novembre, 8 % contre 4 % dans la liste élargie, 9 % contre 4 % dans le scénario de référence, 10 % contre 4 % sans Attal et 11 % contre 5 % sans Philippe ; YouGov pour Le HuffPost, 12-17 novembre, 9 % contre 6 % dans le scénario principal, 10 % contre 8 % sans Philippe, 10 % contre 7 % sans Attal et 9 % contre 6 % dans la liste complète ; Elabe pour BFMTV et La Tribune Dimanche, 12-13 novembre, 10,5 % contre 6 % avec Attal, 9 % contre 4 % avec Philippe et 8 % contre 4 % dans la liste large ; OpinionWay pour Les Échos et Radio Classique, 9-10 novembre, 10 % contre 4 %, 12 % contre 6 % et 11 % contre 4 %, scores relevés dans la presse ; Cluster17 pour Politico, 9-10 novembre, 10 % contre 5 % dans deux hypothèses et 8 % contre 5 % dans la liste large, listes en partie connues par la presse seulement ; Toluna Harris Interactive, 3-5 novembre, 9 % contre 5 % et 9 % contre 6 % ; Ifop pour LCI, 27-29 octobre, 7 % contre 4 % et 7,5 % contre 5 % ; Ifop, 12-14 octobre ; Toluna Harris Interactive, 19-21 octobre, 7 % contre 4 % et 8 % contre 5 % ; Ipsos bva, 21-22 octobre, 6,5 % contre 5,5 % ; Cluster17 pour Politico, 19-22 octobre, 8 % contre 7 %) et les deux sont à égalité dans trois autres (Cluster17, 14-15 octobre, 7 % chacun ; Ifop, 17-19 octobre, 5,5 % chacun ; OpinionWay, 21-22 octobre, 6 % chacun). Le rapport de force reste donc partagé. Les deux hommes ont déjeuné le 21 octobre et évoqué une candidature commune et une primaire, sans accord conclu ; selon Robert Ménard (Le JDD, 25 octobre), ils se sont engagés à ne pas être candidats tous les deux, un seul devant rester d'ici avril 2027, mais divergent sur le périmètre de la primaire et l'obligation de soutenir le vainqueur. Le 3 novembre sur BFMTV, chacun se dit le plus proche de l'autre ; Retailleau juge une primaire probable en début d'année 2027 et dit qu'à défaut de vote il ira « jusqu'au bout ». Le 8 novembre, Laurent Wauquiez (LR) demande à Philippe, Retailleau et Lisnard de se rencontrer sous quinze jours pour convenir d'une méthode de désignation d'un candidat commun avant Noël, de préférence une primaire. Le 10 novembre, Retailleau propose par courrier à Philippe, Attal et Lisnard une primaire les dimanches 31 janvier et 7 février 2027 ; le même jour, Gabriel Attal dit qu'il pourrait voter pour Retailleau ou Lisnard si l'un d'eux est le seul à pouvoir éviter un second tour Mélenchon-Le Pen. Les directeurs de campagne d'Attal, Retailleau et Lisnard doivent se réunir le 17 novembre sur les modalités et les dates de cette primaire (BFMTV, 11 novembre) ; l'entourage d'Édouard Philippe réitère le 12 novembre son refus d'y participer (Le Figaro). Le 13 novembre sur France 2, Retailleau souhaite une primaire ouverte, avec une participation de quelques euros, et demande aux participants une « forme de loyauté » envers le résultat sans obligation de défendre le programme du vainqueur (Entrevue). Le 17 novembre, les équipes d'Attal, Retailleau et Lisnard actent le principe d'une primaire ouverte à deux tours en janvier, avec une participation d'environ 2 € ; les dates, les parrainages et le périmètre restent à fixer, l'équipe de Lisnard refusant d'exclure Éric Zemmour à ce stade et celle d'Attal s'y opposant ; Édouard Philippe refuse toujours d'y participer (Entrevue, 18 novembre). Le 18 novembre, Lisnard juge la présence de Philippe « indispensable » et accepte Zemmour et Dupont-Aignan s'ils respectent les critères ; Retailleau estime qu'une participation de Zemmour ferait échouer la primaire et met en doute la volonté de Lisnard de la faire aboutir ; Philippe maintient son refus ; une nouvelle réunion des équipes est prévue la semaine suivante (AFP, Public Sénat). Un sondage Ifop pour Le Figaro sur la primaire (13-18 novembre, 996 personnes envisageant d'y participer parmi 2 542 inscrits) donne Attal 38 %, Lisnard 33 % et Retailleau 29 % sans Philippe, et Lisnard 29 %, Philippe 28 %, Attal 25 % et Retailleau 18 % avec lui ; chez les sympathisants LR, Retailleau 39 % et Lisnard 34 % (scénario avec Philippe). Ces intentions de vote à une primaire ne se comparent pas aux intentions de premier tour. Dans l'enquête Ifop-Fiducial des 13-16 novembre, sans Retailleau, 39 % de ses électeurs déclarent qu'ils se reporteraient sur Lisnard (33 % sur Le Pen, 28 % sur Philippe) ; sans Lisnard, 30 % des siens iraient à Retailleau. Le 19 novembre sur France 2, Gabriel Attal dit qu'il retirerait sa candidature si Lisnard était désigné par la primaire (PolitiqueMatin, à vérifier). Le 22 novembre, Lisnard déclare qu'il ne gouvernera pas avec le RN (Sud Radio, AFP) ; selon le titre d'un article d'Ouest-France du même jour, il ne participerait pas à une primaire sans Édouard Philippe. Le 25 novembre, selon le titre d'un article de BFMTV, Lisnard rejette un débat avec Philippe proposé à la place de la primaire. Le 26 novembre, huit députés LR, dont les vice-présidents du groupe Ian Boucard et Justine Gruet, appellent dans une tribune à Paris Match à soutenir Lisnard plutôt que Retailleau ; Le 30 novembre, le dîner réunissant Lisnard, Retailleau, Attal et Philippe autour de Gérard Larcher s'achève sans accord sur un mode de départage ni sur des débats : Attal, Retailleau et Lisnard restent favorables à une primaire mais divergent sur son périmètre, Lisnard proposant d'aller d'Éric Zemmour à Gabriel Attal, et Philippe maintient son refus (France Mag, 1er décembre). Dans l'enquête Ifop-Fiducial des 27-30 novembre, Lisnard obtient 22 % comme candidat unique de la droite et du centre, Retailleau 13 % dans la même configuration : ces scores relèvent d'hypothèses différentes et ne se comparent pas. Additionner deux scores ne prédit pas le report réel des électeurs. Le 2 décembre, Lisnard exclut sur CNews de gouverner avec Édouard Philippe et dit vouloir l'affronter ; Retailleau dit sur BFMTV ne pas exiger de primaire ni de débats comme préalable et défend une candidature unique ; Gabriel Attal estime que la primaire n'aura pas lieu sans Philippe et juge « lunaire » l'inclusion d'Éric Zemmour proposée par Lisnard ; le porte-parole de Philippe pose comme condition le soutien au vainqueur. Le même soir sur LCI, Robert Ménard invite Retailleau et Attal à envisager un retrait (PolitiqueMatin, 3 décembre). Le 3 décembre, selon les titres de franceinfo et d'ICI, Édouard Philippe écarte l'hypothèse d'un retrait de sa candidature. Dans l'enquête Ifop-Fiducial des 27-30 novembre, 35 % des électeurs de Retailleau et 46 % de ceux de Lisnard se disent sûrs de leur choix (hypothèse à quatre candidats). Le 5 décembre, 187 parlementaires de droite et du centre (près de la moitié LR, une soixantaine Renaissance, une quarantaine Horizons, le reste Liot et MoDem) demandent dans La Tribune Dimanche que Lisnard, Philippe, Retailleau et Attal débattent en janvier, devant des parlementaires de chaque groupe et selon des règles identiques, en invoquant le risque d'un second tour Le Pen-Mélenchon (BFMTV, repris par Shango Media) ; aucune réponse des quatre candidats n'est rapportée à ce stade. Le 7 décembre, Toluna Harris Interactive publie le premier duel Lisnard-Le Pen de son baromètre : 50 % chacun (terrain des 2-3 décembre) ; dans l'enquête Ipsos bva-CESI, publiée le 6 décembre, Retailleau obtient 3 % dans l'hypothèse qui teste les deux et 7 et 9 % dans les deux hypothèses sans Lisnard (hypothèses différentes, non comparables). Le 6 décembre, Philippe accepte le débat du 12 janvier, Attal et Retailleau aussi selon leur entourage (BFMTV) ; Lisnard n'a pas répondu et maintient sa demande de primaire élargie suivie d'un vote. Le 8 décembre, Odoxa (2-3 décembre) publie un duel Lisnard-Le Pen à 53-47 ; l'enquête ne teste pas Retailleau.",
+   "realite": "Dans les hypothèses publiées depuis la mi-octobre qui testent les deux, Bruno Retailleau devance David Lisnard dans quatre cas sur cinquante et un ; Lisnard le devance dans quarante-quatre cas (Ifop-Fiducial pour LCI et Sud Radio, 7-9 décembre, 17 % contre 2 % dans l'offre élargie et 18 % contre 2 % avec quatre candidats de la droite et du centre ; Toluna Harris Interactive pour M6, RTL et L'Express, 2-3 décembre, de 16 à 18 % contre 3 à 5 % dans les six hypothèses ; Ipsos bva-CESI pour le CEVIPOF, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne, 26 novembre-3 décembre, 13,5 % contre 3 % dans la seule hypothèse qui teste les deux ; OpinionWay pour RCF Notre Dame et La Vie, 25-26 novembre, 11 % contre 4 %, scores relevés par un agrégateur ; Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, 27-30 novembre, 15 % contre 3 % dans l'offre élargie comme dans l'hypothèse à quatre candidats de la droite et du centre ; Cluster17 pour Politico, 24-26 novembre, 10 % contre 5 % et 11 % contre 5,5 % ; OpinionWay pour CNews, 25-26 novembre, 12 % contre 4 % ; Toluna Harris Interactive pour M6, RTL et L'Express, 18-19 novembre, 11 % contre 4 % dans deux hypothèses et 12 % contre 5 % sans Philippe ; Ifop-Fiducial pour TF1, LCI, Le Figaro et Sud Radio, 13-16 novembre, 8 % contre 4 % dans la liste élargie, 9 % contre 4 % dans le scénario de référence, 10 % contre 4 % sans Attal et 11 % contre 5 % sans Philippe ; YouGov pour Le HuffPost, 12-17 novembre, 9 % contre 6 % dans le scénario principal, 10 % contre 8 % sans Philippe, 10 % contre 7 % sans Attal et 9 % contre 6 % dans la liste complète ; Elabe pour BFMTV et La Tribune Dimanche, 12-13 novembre, 10,5 % contre 6 % avec Attal, 9 % contre 4 % avec Philippe et 8 % contre 4 % dans la liste large ; OpinionWay pour Les Échos et Radio Classique, 9-10 novembre, 10 % contre 4 %, 12 % contre 6 % et 11 % contre 4 %, scores relevés dans la presse ; Cluster17 pour Politico, 9-10 novembre, 10 % contre 5 % dans deux hypothèses et 8 % contre 5 % dans la liste large, listes en partie connues par la presse seulement ; Toluna Harris Interactive, 3-5 novembre, 9 % contre 5 % et 9 % contre 6 % ; Ifop pour LCI, 27-29 octobre, 7 % contre 4 % et 7,5 % contre 5 % ; Ifop, 12-14 octobre ; Toluna Harris Interactive, 19-21 octobre, 7 % contre 4 % et 8 % contre 5 % ; Ipsos bva, 21-22 octobre, 6,5 % contre 5,5 % ; Cluster17 pour Politico, 19-22 octobre, 8 % contre 7 %) et les deux sont à égalité dans trois autres (Cluster17, 14-15 octobre, 7 % chacun ; Ifop, 17-19 octobre, 5,5 % chacun ; OpinionWay, 21-22 octobre, 6 % chacun). Le rapport de force reste donc partagé. Les deux hommes ont déjeuné le 21 octobre et évoqué une candidature commune et une primaire, sans accord conclu ; selon Robert Ménard (Le JDD, 25 octobre), ils se sont engagés à ne pas être candidats tous les deux, un seul devant rester d'ici avril 2027, mais divergent sur le périmètre de la primaire et l'obligation de soutenir le vainqueur. Le 3 novembre sur BFMTV, chacun se dit le plus proche de l'autre ; Retailleau juge une primaire probable en début d'année 2027 et dit qu'à défaut de vote il ira « jusqu'au bout ». Le 8 novembre, Laurent Wauquiez (LR) demande à Philippe, Retailleau et Lisnard de se rencontrer sous quinze jours pour convenir d'une méthode de désignation d'un candidat commun avant Noël, de préférence une primaire. Le 10 novembre, Retailleau propose par courrier à Philippe, Attal et Lisnard une primaire les dimanches 31 janvier et 7 février 2027 ; le même jour, Gabriel Attal dit qu'il pourrait voter pour Retailleau ou Lisnard si l'un d'eux est le seul à pouvoir éviter un second tour Mélenchon-Le Pen. Les directeurs de campagne d'Attal, Retailleau et Lisnard doivent se réunir le 17 novembre sur les modalités et les dates de cette primaire (BFMTV, 11 novembre) ; l'entourage d'Édouard Philippe réitère le 12 novembre son refus d'y participer (Le Figaro). Le 13 novembre sur France 2, Retailleau souhaite une primaire ouverte, avec une participation de quelques euros, et demande aux participants une « forme de loyauté » envers le résultat sans obligation de défendre le programme du vainqueur (Entrevue). Le 17 novembre, les équipes d'Attal, Retailleau et Lisnard actent le principe d'une primaire ouverte à deux tours en janvier, avec une participation d'environ 2 € ; les dates, les parrainages et le périmètre restent à fixer, l'équipe de Lisnard refusant d'exclure Éric Zemmour à ce stade et celle d'Attal s'y opposant ; Édouard Philippe refuse toujours d'y participer (Entrevue, 18 novembre). Le 18 novembre, Lisnard juge la présence de Philippe « indispensable » et accepte Zemmour et Dupont-Aignan s'ils respectent les critères ; Retailleau estime qu'une participation de Zemmour ferait échouer la primaire et met en doute la volonté de Lisnard de la faire aboutir ; Philippe maintient son refus ; une nouvelle réunion des équipes est prévue la semaine suivante (AFP, Public Sénat). Un sondage Ifop pour Le Figaro sur la primaire (13-18 novembre, 996 personnes envisageant d'y participer parmi 2 542 inscrits) donne Attal 38 %, Lisnard 33 % et Retailleau 29 % sans Philippe, et Lisnard 29 %, Philippe 28 %, Attal 25 % et Retailleau 18 % avec lui ; chez les sympathisants LR, Retailleau 39 % et Lisnard 34 % (scénario avec Philippe). Ces intentions de vote à une primaire ne se comparent pas aux intentions de premier tour. Dans l'enquête Ifop-Fiducial des 13-16 novembre, sans Retailleau, 39 % de ses électeurs déclarent qu'ils se reporteraient sur Lisnard (33 % sur Le Pen, 28 % sur Philippe) ; sans Lisnard, 30 % des siens iraient à Retailleau. Le 19 novembre sur France 2, Gabriel Attal dit qu'il retirerait sa candidature si Lisnard était désigné par la primaire (PolitiqueMatin, à vérifier). Le 22 novembre, Lisnard déclare qu'il ne gouvernera pas avec le RN (Sud Radio, AFP) ; selon le titre d'un article d'Ouest-France du même jour, il ne participerait pas à une primaire sans Édouard Philippe. Le 25 novembre, selon le titre d'un article de BFMTV, Lisnard rejette un débat avec Philippe proposé à la place de la primaire. Le 26 novembre, huit députés LR, dont les vice-présidents du groupe Ian Boucard et Justine Gruet, appellent dans une tribune à Paris Match à soutenir Lisnard plutôt que Retailleau ; Le 30 novembre, le dîner réunissant Lisnard, Retailleau, Attal et Philippe autour de Gérard Larcher s'achève sans accord sur un mode de départage ni sur des débats : Attal, Retailleau et Lisnard restent favorables à une primaire mais divergent sur son périmètre, Lisnard proposant d'aller d'Éric Zemmour à Gabriel Attal, et Philippe maintient son refus (France Mag, 1er décembre). Dans l'enquête Ifop-Fiducial des 27-30 novembre, Lisnard obtient 22 % comme candidat unique de la droite et du centre, Retailleau 13 % dans la même configuration : ces scores relèvent d'hypothèses différentes et ne se comparent pas. Additionner deux scores ne prédit pas le report réel des électeurs. Le 2 décembre, Lisnard exclut sur CNews de gouverner avec Édouard Philippe et dit vouloir l'affronter ; Retailleau dit sur BFMTV ne pas exiger de primaire ni de débats comme préalable et défend une candidature unique ; Gabriel Attal estime que la primaire n'aura pas lieu sans Philippe et juge « lunaire » l'inclusion d'Éric Zemmour proposée par Lisnard ; le porte-parole de Philippe pose comme condition le soutien au vainqueur. Le même soir sur LCI, Robert Ménard invite Retailleau et Attal à envisager un retrait (PolitiqueMatin, 3 décembre). Le 3 décembre, selon les titres de franceinfo et d'ICI, Édouard Philippe écarte l'hypothèse d'un retrait de sa candidature. Dans l'enquête Ifop-Fiducial des 27-30 novembre, 35 % des électeurs de Retailleau et 46 % de ceux de Lisnard se disent sûrs de leur choix (hypothèse à quatre candidats). Le 5 décembre, 187 parlementaires de droite et du centre (près de la moitié LR, une soixantaine Renaissance, une quarantaine Horizons, le reste Liot et MoDem) demandent dans La Tribune Dimanche que Lisnard, Philippe, Retailleau et Attal débattent en janvier, devant des parlementaires de chaque groupe et selon des règles identiques, en invoquant le risque d'un second tour Le Pen-Mélenchon (BFMTV, repris par Shango Media) ; aucune réponse des quatre candidats n'est rapportée à ce stade. Le 7 décembre, Toluna Harris Interactive publie le premier duel Lisnard-Le Pen de son baromètre : 50 % chacun (terrain des 2-3 décembre) ; dans l'enquête Ipsos bva-CESI, publiée le 6 décembre, Retailleau obtient 3 % dans l'hypothèse qui teste les deux et 7 et 9 % dans les deux hypothèses sans Lisnard (hypothèses différentes, non comparables). Le 6 décembre, Philippe accepte le débat du 12 janvier, Attal et Retailleau aussi selon leur entourage (BFMTV) ; Lisnard n'a pas répondu et maintient sa demande de primaire élargie suivie d'un vote. Le 8 décembre, Odoxa (2-3 décembre) publie un duel Lisnard-Le Pen à 53-47 ; l'enquête ne teste pas Retailleau. Le 10 décembre, Ifop-Fiducial (7-9 décembre) donne un duel Lisnard-Le Pen à 50-50 ; Retailleau n'y est pas testé au second tour. Le même jour sur France 2, Lisnard redit refuser tout débat avec ses rivaux hors d'une primaire.",
    "fiches": [
     {
      "c": "platret",
@@ -6763,6 +6827,31 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-11",
+   "c": "Lisnard",
+   "t": "Invité de « L'Heure de vérité » (France 2, 10 décembre) : entrées ajoutées en retraites (désindexation « partielle et provisoire » des pensions supérieures à 2 200 €, qui remplace la non-revalorisation évoquée en octobre), finances publiques (400 000 fonctionnaires en moins par un plan de management participatif, opposition à la censure du budget de la Sécurité sociale), immigration (100 000 titres de séjour, fin du regroupement familial automatique sur le « modèle danois », déchéance de nationalité des binationaux récemment naturalisés auteurs de délits graves et répétés, rejet de la « remigration »), international (hostile à l'envoi de troupes combattantes en Ukraine), éducation, sécurité, santé (référendum possible sur la fin de vie), entreprise et institutions (Sud Radio-AFP, Boursorama-Reuters). Positions cohérentes avec les notes existantes : notes d'axes inchangées."
+  },
+  {
+   "d": "2026-12-11",
+   "c": "Sondages",
+   "t": "Nouvelle enquête Ifop-Fiducial pour LCI et Sud Radio (7-9 décembre, 1 884 inscrits, publiée le 10 décembre, cinq hypothèses) ajoutée en tête : David Lisnard 17 % dans l'offre élargie (3e, Mélenchon 18 %), 18 % et 19 % dans les hypothèses H2 et H3, 23 % comme candidat unique de la droite et du centre (2e) ; duel Lisnard-Le Pen 50-50. Hypothèses 1, 4 et 5 lues sur la notice, 2 et 3 relevées par un agrégateur (à vérifier). L'enquête Cluster17 pour Politico (24-26 novembre) passe dans l'historique. Une enquête OpinionWay pour Les Échos et Radio Classique (8-9 décembre) n'est pas intégrée faute de tableaux complets."
+  },
+  {
+   "d": "2026-12-11",
+   "c": "Opinion",
+   "t": "La notice Ifop-Fiducial (7-9 décembre) donne la solidité du choix pour l'ensemble des électeurs (69,6 % sûrs) mais pas par électorat : bloc « solidité du choix » (Ifop-Fiducial, 27-30 novembre) conservé. Aucune nouvelle mesure des thèmes du vote, des critères, de la composition de l'électorat de Lisnard ou des motifs de changement d'avis."
+  },
+  {
+   "d": "2026-12-11",
+   "c": "Communication",
+   "t": "Arguments Retraites, Immigration et International de l'argumentaire « Pourquoi Nouvelle Énergie est mieux » réécrits à partir des positions ajoutées (désindexation partielle et provisoire, fin du regroupement familial automatique, refus de la belligérance en Ukraine). Champ « réalité » des ralliements mis à jour : Lisnard devance Retailleau dans les deux hypothèses Ifop-Fiducial qui testent les deux (44 cas sur 51). Fiches de ralliement inchangées (aucun changement de position des candidats ayant une fiche)."
+  },
+  {
+   "d": "2026-12-11",
+   "c": "Candidats",
+   "t": "Marine Le Pen : l'examen de son pourvoi en cassation devrait se tenir le 4 mars 2027, avec une décision avant le scrutin, selon la Cour de cassation (titres de presse) : statut mis à jour. Vote des adhérents des Écologistes sur l'accord avec LFI en cours jusqu'au 13 décembre. Aucune autre mesure nouvelle relevée pour les candidats suivis. Notes d'axes inchangées."
+  },
   {
    "d": "2026-12-10",
    "c": "Lisnard",
