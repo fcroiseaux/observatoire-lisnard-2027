@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "THEMES": [
   {
    "k": "eco",
@@ -2830,7 +2830,7 @@ window.DATA={
    "p": "Nouvelle Énergie",
    "b": "d",
    "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026)",
-   "pr": "Programme en ligne par thèmes ; discours de Bayeux (17/06/2026)",
+   "pr": "Programme en ligne par thèmes ; discours de Bayeux (17/06/2026) ; programme officiel attendu en janvier 2027 selon son porte-parole (LCP, 10/12/2026)",
    "s": [
     5,
     1.5,
@@ -3138,6 +3138,16 @@ window.DATA={
      "Boursorama (Reuters), « Lisnard brigue l'Élysée en antidote aux extrêmes » (L'Heure de vérité, France 2)",
      "https://www.boursorama.com/actualite-economique/actualites/france-lisnard-brigue-l-elysee-en-antidote-aux-extremes-et-en-adversaire-du-conformisme-82dac1c5b9d6cbf4244b587c72f083b1",
      "2026-12-10"
+    ],
+    "bd10": [
+     "Bourse Direct (AFP), « Sécu ouverte au privé, contrat de travail unique, plus de carte scolaire : Lisnard précise son programme » (L'Heure de vérité, France 2)",
+     "https://www.boursedirect.fr/fr/actualites/categorie/politique/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme-afp-5c203d3d3b2538523e761d5bfbe0d9ebc73ed9b7",
+     "2026-12-10"
+    ],
+    "lcp10": [
+     "LCP, « David Lisnard veut-il, ou non, privatiser la Sécurité sociale ? »",
+     "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580",
+     "2026-12-10"
     ]
    },
    "src": {
@@ -3148,7 +3158,8 @@ window.DATA={
     "ent": [
      "vt",
      "ev23",
-     "sr10"
+     "sr10",
+     "bd10"
     ],
     "fis": [
      "vt",
@@ -3161,7 +3172,8 @@ window.DATA={
      "cn27",
      "dl13",
      "tf18n",
-     "bo10"
+     "bo10",
+     "bd10"
     ],
     "ret": [
      "vt",
@@ -3171,19 +3183,23 @@ window.DATA={
      "cp06",
      "fg17",
      "tf18n",
-     "bo10"
+     "bo10",
+     "bd10"
     ],
     "edu": [
      "ed",
      "cn27",
      "bf06",
      "ds13",
-     "bo10"
+     "bo10",
+     "bd10"
     ],
     "san": [
      "sa",
      "nesecu",
-     "bo10"
+     "bo10",
+     "bd10",
+     "lcp10"
     ],
     "def": [
      "jd"
@@ -3215,7 +3231,8 @@ window.DATA={
      "ne28",
      "fm27",
      "bf27p",
-     "bo10"
+     "bo10",
+     "bd10"
     ],
     "ecol": [
      "vt",
@@ -3262,7 +3279,8 @@ window.DATA={
     "ent": [
      "[P] contrat de travail unique ; dérégulation large ; charges négatives pour l'embauche d'allocataires du RSA",
      "[D] répondant le 22 novembre à Marine Le Pen, qui critique son projet de « broyer » le Code du travail, veut réécrire ce code, qu'il juge « le plus lourd du monde », en donnant plus de poids aux accords d'entreprise sur le temps de travail ; oppose la négociation et la liberté économique au « social-étatisme » qu'il prête au RN",
-     "[D] veut une réduction « drastique » de l'administration et du Code du travail (L'Heure de vérité, France 2, 10 décembre)"
+     "[D] veut une réduction « drastique » de l'administration et du Code du travail (L'Heure de vérité, France 2, 10 décembre)",
+     "[D] fusion du CDI et du CDD en un « contrat unique », le licenciement devant toujours reposer sur une « cause réelle et sérieuse » ; le sort des salariés déjà en poste n'est pas détaillé (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)"
     ],
     "fis": [
      "[P] suppression de la C3S et de la CVAE, impôts de production divisés par deux ; plafond du quotient familial levé",
@@ -3275,7 +3293,8 @@ window.DATA={
      "[D] non-remplacement des départs dans la fonction publique, en commençant par les fonctions administratives (CNews, 27 octobre)",
      "[D] réduire la masse salariale publique d'au moins 12 %, avec un objectif de 20 %, en automatisant des tâches administratives par l'IA et la robotique et en réaffectant des agents vers le terrain (DLive, 10 novembre)",
      "[D] baisse d'au moins 12 % des effectifs publics, soit 400 000 fonctionnaires en moins, par une réorganisation des administrations, avec redéploiement d'agents vers la justice, la police et les soins et une direction des ressources humaines de l'État clairement identifiée (TF1, 18 novembre)",
-     "[D] redit vouloir réduire de 400 000 le nombre de fonctionnaires, par un plan de « management participatif » associant les agents de terrain, supprimer des agences de l'État et réduire la dépense publique de 200 Md€ sur le quinquennat ; s'est dit opposé à la censure du gouvernement sur le budget de la Sécurité sociale, préférant un budget même mauvais à l'absence de budget (L'Heure de vérité, France 2, 10 décembre)"
+     "[D] redit vouloir réduire de 400 000 le nombre de fonctionnaires, par un plan de « management participatif » associant les agents de terrain, supprimer des agences de l'État et réduire la dépense publique de 200 Md€ sur le quinquennat ; s'est dit opposé à la censure du gouvernement sur le budget de la Sécurité sociale, préférant un budget même mauvais à l'absence de budget (L'Heure de vérité, France 2, 10 décembre)",
+     "[D] l'AFP rapporte un objectif de 450 000 postes d'agents publics supprimés, pour une économie de « presque un point de PIB », soit 30 Md€ en année pleine ; Sud Radio et Reuters, sur la même émission, rapportent 400 000 (L'Heure de vérité, France 2, 10 décembre)"
     ],
     "ret": [
      "[P] socle par répartition dès 65 ans, minimum vieillesse à 1 000 € ; bascule vers la capitalisation",
@@ -3285,19 +3304,23 @@ window.DATA={
      "[D] veut transférer environ 40 % des cotisations vers des comptes individuels d'épargne retraite obligatoires, pouvant être gérés par des fonds d'investissement privés, avec un fonds souverain par défaut ; propose aussi de supprimer l'abattement de 10 % pour frais professionnels des retraités (Capital, 6 novembre)",
      "[D] tribune au Figaro : étage de capitalisation collective obligatoire, complétant une répartition réformée et une capitalisation individuelle libre, pour orienter l'épargne longue vers l'économie ; fin des régimes spéciaux et convergence des règles du public et du privé, pénibilité reconnue sur des critères communs ; désindexation certaines années des pensions les plus élevées ; refuse d'aligner la CSG des retraités sur celle des actifs ; financement de la transition à préciser « bientôt »",
      "[D] annonce pour les prochaines semaines son projet de retraites, avec une part de capitalisation obligatoire plus importante que dans le projet du RN, financée par des économies structurelles (TF1, 18 novembre)",
-     "[D] propose une désindexation « partielle et provisoire » des pensions supérieures à 2 200 € par mois, présentée comme « la mesure la moins douloureuse » (le 27 octobre, il parlait de non-revalorisation de ces pensions) ; droits proportionnels aux cotisations versées sur la part par répartition, complétée par une part de capitalisation (L'Heure de vérité, France 2, 10 décembre)"
+     "[D] propose une désindexation « partielle et provisoire » des pensions supérieures à 2 200 € par mois, présentée comme « la mesure la moins douloureuse » (le 27 octobre, il parlait de non-revalorisation de ces pensions) ; droits proportionnels aux cotisations versées sur la part par répartition, complétée par une part de capitalisation (L'Heure de vérité, France 2, 10 décembre)",
+     "[D] écarte la suppression de l'abattement de 10 % des retraités, qu'il proposait selon Capital le 6 novembre (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)"
     ],
     "edu": [
      "[P] abrogation de la carte scolaire, chèque-éducation, certificat de fin de primaire, enseignants +20 % sous conditions ; suppression de Parcoursup",
      "[D] recrutement des nouveaux enseignants comme contractuels et non plus comme fonctionnaires ; liberté pour les enseignants de choisir leur statut (CNews, 27 octobre)",
      "[D] veut créer « un grand ministère du savoir », sans détail publié à ce stade (BFMTV, Rencontres de l'avenir de Saint-Raphaël, 6 novembre)",
      "[D] rétablir les notes chiffrées et instaurer des évaluations en CM2, en sixième et en troisième ; enseigner la philosophie dès l'école primaire ; publier des évaluations des établissements ; garantir un réseau d'établissements de proximité à l'échelle des anciens cantons ; créer des établissements publics disciplinaires de haut niveau avec internats ; développer les dispositifs ULIS (podcast « Destinée », 13 novembre)",
-     "[D] libre choix de l'école par les parents et possibilité pour les enseignants de ne pas être fonctionnaires (L'Heure de vérité, France 2, 10 décembre)"
+     "[D] libre choix de l'école par les parents et possibilité pour les enseignants de ne pas être fonctionnaires (L'Heure de vérité, France 2, 10 décembre)",
+     "[D] suppression de la carte scolaire « en milieu urbain » ; l'État verserait par enfant un « crédit éducation », plus élevé pour les enfants de milieux pauvres (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)"
     ],
     "san": [
      "[P] suppression des ARS ; accès direct aux infirmiers, kinés et pharmaciens ; doublement des étudiants en médecine",
      "[D] cite le modèle néerlandais : mise en concurrence des organismes d'assurance maladie, avec un panier de soins obligatoire, sans refus de soin ni de remboursement, et libre choix de l'organisme par l'assuré ; répond qu'il ne s'agit pas de supprimer la Sécurité sociale (discours de rentrée à Cannes, 29 août ; thème repris par L'Opinion le 1er décembre)",
-     "[D] n'exclut pas un référendum pour revenir sur la loi sur la fin de vie votée en juillet 2026 ; redit vouloir le libre choix de l'organisme d'assurance maladie, sur le modèle néerlandais, avec un panier de soins remboursé (L'Heure de vérité, France 2, 10 décembre)"
+     "[D] n'exclut pas un référendum pour revenir sur la loi sur la fin de vie votée en juillet 2026 ; redit vouloir le libre choix de l'organisme d'assurance maladie, sur le modèle néerlandais, avec un panier de soins remboursé (L'Heure de vérité, France 2, 10 décembre)",
+     "[D] précise que chaque assuré pourrait soit rester à la Caisse nationale avec une complémentaire, soit s'assurer auprès d'un assureur privé « dès le premier euro », la garantie des soins étant maintenue, afin de limiter le « double guichet » (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)",
+     "[D] son porte-parole indique qu'« il n'y a pas de position affirmée à date » sur la mise en concurrence de l'assurance maladie, absente du « carnet santé » du mouvement ; programme officiel attendu en janvier (LCP, 10 décembre)"
     ],
     "def": [
      "[D] réarmement immédiat, doctrine de puissance autonome"
@@ -3329,7 +3352,8 @@ window.DATA={
      "[D] principe « casseurs-payeurs » : rendre les auteurs de destructions financièrement responsables, avec des mécanismes de recouvrement des sommes dues (CNews-Europe 1, 27 octobre)",
      "[D] code pénal des mineurs ; atténuation de peine liée à l'excuse de minorité plafonnée à 20 % (contre 50 %) ; création d'un délit de pillage ; recours accru aux drones pour identifier les auteurs de violences ; revalorisation des enquêteurs et transfert de tâches administratives à des civils ; accords avec des pays voisins, dont les Pays-Bas, pour y placer des détenus dangereux, puis construction de places de prison à terme (Le Figaro Magazine, 27 novembre)",
      "[D] selon le titre d'un sujet de BFMTV (27 novembre, non lu), son porte-parole annonce la création de 30 000 places de prison et de 5 000 postes de greffiers et de juges",
-     "[D] construction de prisons et « tour de vis » contre les trafiquants de drogue (L'Heure de vérité, France 2, 10 décembre)"
+     "[D] construction de prisons et « tour de vis » contre les trafiquants de drogue (L'Heure de vérité, France 2, 10 décembre)",
+     "[D] location provisoire de places de prison dans un pays étranger disposant de places libres ; création d'établissements pour les primo-délinquants ; contreparties fiscales pour les communes qui accueillent une prison (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)"
     ],
     "ecol": [
      "[P] réacteurs prolongés, nouveaux EPR, petits réacteurs",
@@ -6516,13 +6540,13 @@ window.DATA={
     "fis": "Diviser par deux les impôts de production, qui frappent l'entreprise avant tout bénéfice, et ramener la CSG sur les revenus d'activité au niveau de celle des inactifs récompensent l'industrie et le travail. Une flat tax unique de 25 % sur les revenus fonciers et financiers, avec option pour le barème, et la levée du plafond du quotient familial rendent la fiscalité plus lisible pour les épargnants et les familles.",
     "fin": "C'est l'un des rares programmes qui chiffre ses économies (80 Md€ la première année, 200 Md€ sur le quinquennat) au lieu de financer ses promesses par l'impôt ou la dette. La règle d'or sur le fonctionnement et une masse salariale publique réduite d'au moins 12 %, par l'automatisation des tâches administratives et le redéploiement d'agents vers le terrain, tiennent la dépense courante tout en remettant plus d'humains au contact des usagers.",
     "ret": "Un socle par répartition réformé dès 65 ans, aux droits proportionnels aux cotisations et complété par un étage obligatoire de capitalisation, rend à chacun la propriété d'une partie de sa retraite, avec un fonds souverain par défaut. La fin des régimes spéciaux et le minimum vieillesse à 1 000 € rendent le système plus juste, et l'effort transitoire, une désindexation partielle et provisoire, porte d'abord sur les pensions supérieures à 2 200 €.",
-    "edu": "Le chèque-éducation et la fin de la carte scolaire donnent aux familles modestes la liberté de choix que les familles aisées ont déjà, tandis que les notes chiffrées, les évaluations en CM2, en sixième et en troisième et le certificat de fin de primaire vérifient les fondamentaux. Des enseignants mieux payés sous conditions, des établissements de proximité dans les anciens cantons et des établissements disciplinaires de haut niveau avec internats portent la même exigence partout sur le territoire.",
+    "edu": "Le crédit éducation, plus élevé pour les enfants de milieux modestes, et la fin de la carte scolaire en ville donnent à toutes les familles la liberté de choix que les familles aisées ont déjà, tandis que les notes chiffrées, les évaluations en CM2, en sixième et en troisième et le certificat de fin de primaire vérifient les fondamentaux. Des enseignants mieux payés sous conditions, des établissements de proximité dans les anciens cantons et des établissements disciplinaires de haut niveau avec internats portent la même exigence partout sur le territoire.",
     "san": "Supprimer les ARS et ouvrir l'accès direct aux infirmiers, kinés et pharmaciens rapproche le soin des patients, et doubler les étudiants en médecine traite la pénurie à la racine. Mettre les organismes d'assurance maladie en concurrence sur un panier de soins obligatoire, choisi librement par chacun, vise à mieux couvrir sans supprimer la Sécurité sociale.",
     "def": "Réarmer tout de suite, et non à l'horizon d'une loi de programmation, répond à la réalité des menaces. La doctrine de puissance autonome garde la France maîtresse de ses choix tout en restant un allié fiable.",
     "eur": "Rester dans l'UE en obtenant des dérogations sur l'asile et l'immigration, comme le Danemark, et en rendant aux peuples l'arbitrage des blocages par référendum, permet de reprendre la main sans le risque d'une sortie. Clauses miroirs, préférence européenne pour l'industrie et fonds conditionnés à l'état de droit font de l'Europe un outil de puissance plutôt qu'une source de normes.",
     "etr": "Réviser l'accord de 1968 et sanctionner les pays qui refusent de reprendre leurs ressortissants transforme la diplomatie en levier concret sur l'immigration. Le soutien à l'Ukraine reste ferme sans faire de la France un belligérant : un accord de paix ne peut pas consacrer une victoire de la Russie.",
     "imm": "Un plafond vérifiable, 100 000 titres de séjour par an avec une « green card » à la française, et la fin du regroupement familial automatique remplacent l'automaticité par le choix. Remplacer l'AME par une aide d'urgence, conditionner visas et aide au développement aux réadmissions et ne sortir de la CEDH qu'en dernier recours tient l'objectif dans le cadre de l'État de droit, loin de toute « remigration ».",
-    "sec": "Un code pénal des mineurs, l'excuse de minorité plafonnée, la majorité pénale à 16 ans et les peines planchers apportent une sanction rapide et visible à la délinquance telle qu'elle est aujourd'hui. Le délit de pillage, l'isolement des casseurs, des enquêteurs revalorisés et de nouvelles places de détention, y compris par accords avec des pays voisins, donnent à la justice les moyens d'appliquer ses peines.",
+    "sec": "Un code pénal des mineurs, l'excuse de minorité plafonnée, la majorité pénale à 16 ans et les peines planchers apportent une sanction rapide et visible à la délinquance telle qu'elle est aujourd'hui. Le délit de pillage, l'isolement des casseurs, des établissements dédiés aux primo-délinquants et de nouvelles places de détention, y compris louées à l'étranger, donnent à la justice les moyens d'appliquer ses peines.",
     "ecol": "Le nucléaire (réacteurs prolongés, nouveaux EPR, petits réacteurs), avec l'hydroélectricité et l'autoconsommation solaire, offre une électricité décarbonée et pilotable sans engager l'argent public dans un nouvel appel d'offres d'éolien en mer. Remplacer le principe de précaution par un principe de responsabilité, supprimer le DPE et récompenser la densification plutôt que geler le foncier permet d'innover et de construire au lieu de bloquer.",
     "inst": "Le référendum sur tous les sujets rend la parole aux citoyens, le septennat et une cinquantaine de provinces donnent du temps et de la proximité à l'action publique, et un gouvernement commando resserré, jugé sur ses 200 premiers jours avec une session extraordinaire du Parlement à l'été 2027, engage les réformes sans attendre. Nouvelle Énergie revendique une ligne indépendante, sans gouverner ni avec les macronistes ni avec le RN, et une primaire ouverte de la droite et du centre pour désigner un candidat commun.",
     "num": "Produire l'IA en France avant de la réguler, avec une structure franco-européenne d'innovation sur le modèle de la DARPA et des transferts de technologie exigés des fournisseurs étrangers, c'est la voie pour ne pas dépendre des États-Unis et de la Chine. La transparence des algorithmes, l'étiquetage des contenus générés par IA, la réversibilité dans la commande publique et des apprentissages sans machine à l'école gardent l'humain et la souveraineté au centre."
@@ -6827,6 +6851,31 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-12",
+   "c": "Lisnard",
+   "t": "Précisions issues de « L'Heure de vérité » (France 2, 10 décembre) selon une dépêche AFP reprise par Bourse Direct : entrées ajoutées en santé (choix entre la Caisse nationale avec complémentaire et un assureur privé « dès le premier euro »), entreprise et travail (contrat unique avec « cause réelle et sérieuse »), sécurité (location de places de prison à l'étranger, établissements pour primo-délinquants, contreparties fiscales aux communes), éducation (fin de la carte scolaire en milieu urbain, crédit éducation plus élevé pour les enfants de milieux pauvres) et retraites (il écarte la suppression de l'abattement de 10 % qu'il proposait en novembre). L'AFP rapporte 450 000 postes publics supprimés contre 400 000 chez Sud Radio et Reuters : les deux chiffres sont notés. Son porte-parole dit qu'il n'y a « pas de position affirmée à date » sur la mise en concurrence de l'assurance maladie et annonce le programme officiel pour janvier (LCP). Des articles de Libération (12 décembre) et du Figaro (11 décembre, position sur l'Ukraine) n'ont pu être lus. Une polémique municipale à Cannes (Ouest-France) n'est pas une position de campagne : non intégrée. Notes d'axes inchangées."
+  },
+  {
+   "d": "2026-12-12",
+   "c": "Candidats",
+   "t": "Édouard Philippe se dit « disposé à débattre » avec David Lisnard (BFMTV, 11 décembre, titres) ; la porte-parole de Gabriel Attal écarte un rapprochement avec Lisnard ; Dominique de Villepin critique le projet de Lisnard (titres BFMTV, articles non lisibles) : aucune position nouvelle ajoutée. Vote des adhérents des Écologistes sur l'accord avec LFI en cours jusqu'au 13 décembre. Notes d'axes inchangées."
+  },
+  {
+   "d": "2026-12-12",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote relevée depuis Ifop-Fiducial (publiée le 10 décembre) ; enquêtes inchangées. Une cote sur Polymarket (20 Minutes) n'est pas un sondage : non intégrée."
+  },
+  {
+   "d": "2026-12-12",
+   "c": "Opinion",
+   "t": "Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix, de la composition de l'électorat de Lisnard ou des motifs de changement d'avis : blocs inchangés."
+  },
+  {
+   "d": "2026-12-12",
+   "c": "Communication",
+   "t": "Arguments Éducation et Sécurité de l'argumentaire « Pourquoi Nouvelle Énergie est mieux » réécrits à partir des précisions ajoutées (crédit éducation modulé selon le milieu, fin de la carte scolaire en ville, établissements pour primo-délinquants, places de prison louées à l'étranger). Fiches de ralliement, segments et champ « réalité » inchangés."
+  },
   {
    "d": "2026-12-11",
    "c": "Lisnard",
