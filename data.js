@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "THEMES": [
   {
    "k": "eco",
@@ -845,7 +845,7 @@ window.DATA={
    "n": "Marine Tondelier",
    "p": "Les Écologistes",
    "b": "g",
-   "st": "Investie ; annonce le 30/11/2026 (France 2) un accord de coalition avec La France insoumise et dit que les écologistes feront campagne pour la qualification et la victoire de Jean-Luc Mélenchon ; LCP titre sur le retrait de sa candidature, que le texte de l'article ne formule pas explicitement ; accord soumis au vote des adhérents des Écologistes du 10 au 13/12/2026",
+   "st": "Investie ; accord de coalition avec La France insoumise annoncé le 30/11/2026, approuvé le 13/12/2026 par 67 % des adhérents des Écologistes (participation 75 %, Public Sénat) ; l'accord prévoit qu'elle renonce à se présenter au profit de Jean-Luc Mélenchon (retrait formel non relevé)",
    "pr": "Programme du parti (juillet 2026, 208 pages)",
    "s": [
     -3.5,
@@ -899,6 +899,11 @@ window.DATA={
      "LCP, « Marine Tondelier retire sa candidature et annonce un accord avec La France insoumise »",
      "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean",
      "2026-11-30"
+    ],
+    "ps13t": [
+     "Public Sénat, « 67 % des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon »",
+     "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+     "2026-12-13"
     ]
    },
    "src": {
@@ -946,7 +951,8 @@ window.DATA={
      "lc",
      "ps19t",
      "hp30",
-     "lcp30"
+     "lcp30",
+     "ps13t"
     ],
     "num": [
      "pdf"
@@ -997,7 +1003,8 @@ window.DATA={
      "[P] fin du présidentialisme ; septennat unique, RIC, proportionnelle, vote à 16 ans (à vérifier)",
      "[D] au journal de France 2 le 18 novembre, se dit prête à travailler à une coalition autour de la candidature de Jean-Luc Mélenchon : accord programmatique, gouvernemental et législatif, et dispositif commun de campagne, sans changer son programme, notamment sur l'Ukraine ; se dit toujours candidate ; le conseil fédéral du 26 novembre fixera les options du vote militant des 10-13 décembre (candidature autonome, soutien à Mélenchon ou rapprochement avec Glucksmann)",
      "[D] annonce le 30 novembre sur France 2 un accord entre Les Écologistes et La France insoumise pour la présidentielle, présenté comme une coalition gouvernementale, programmatique et législative ; l'accord doit être soumis aux adhérents d'ici le 13 décembre, et elle appelle à l'approuver",
-     "[D] précise le 30 novembre que les écologistes feront campagne pour que Jean-Luc Mélenchon accède au second tour et l'emporte ; selon LCP, l'accord prévoit la proportionnelle, des précisions sur le soutien à l'Ukraine (aide financière, livraisons d'armes, intangibilité des frontières) et, selon LFI, des candidatures communes aux législatives sous le label « Union populaire pour la 6ème République »"
+     "[D] précise le 30 novembre que les écologistes feront campagne pour que Jean-Luc Mélenchon accède au second tour et l'emporte ; selon LCP, l'accord prévoit la proportionnelle, des précisions sur le soutien à l'Ukraine (aide financière, livraisons d'armes, intangibilité des frontières) et, selon LFI, des candidatures communes aux législatives sous le label « Union populaire pour la 6ème République »",
+     "[D] l'accord de coalition avec La France insoumise est approuvé le 13 décembre par 67 % des adhérents des Écologistes (participation de 75 %) ; il prévoit qu'elle renonce à se présenter en 2027 au profit de Jean-Luc Mélenchon"
     ],
     "num": [
      "[P] technologies sobres et ouvertes, « techno-diversités numériques »"
@@ -2829,7 +2836,7 @@ window.DATA={
    "n": "David Lisnard",
    "p": "Nouvelle Énergie",
    "b": "d",
-   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026) ; 10 000 personnes attendues au meeting de Lyon du 13/12/2026 selon BFMTV (titre, 13/12/2026)",
+   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026) ; meeting de Lyon (Eurexpo, Chassieu) tenu le 13/12/2026 devant environ 15 000 personnes selon les organisateurs, avec une dizaine de sénateurs (Public Sénat) ; Nouvelle Énergie revendique 200 000 adhérents (chiffre du parti, non vérifié) ; Jean-Luc Mélenchon lui adresse un « 0/20 » depuis la Martinique (titres de BFMTV et Ouest-France, 14/12/2026)",
    "pr": "Programme en ligne par thèmes ; discours de Bayeux (17/06/2026) ; programme officiel attendu en janvier 2027 selon son porte-parole (LCP, 10/12/2026)",
    "s": [
     5,
@@ -3148,6 +3155,21 @@ window.DATA={
      "LCP, « David Lisnard veut-il, ou non, privatiser la Sécurité sociale ? »",
      "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580",
      "2026-12-10"
+    ],
+    "ps13": [
+     "Public Sénat, « Devant 15 000 personnes réunies à Lyon, David Lisnard […] se pose en “candidat du bon sens” » (meeting de Lyon)",
+     "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-devant-15-000-personnes-reunies-a-lyon-david-lisnard-denonce-la-violence-et-le-neoracisme-de-lextreme-gauche-et-se-pose-en-candidat-du-bon-sens",
+     "2026-12-13"
+    ],
+    "en13": [
+     "Entrevue, « Premier grand meeting à Lyon : David Lisnard fait la démonstration de sa force »",
+     "https://entrevue.fr/presidentielle-2027/premier-grand-meeting-a-lyon-david-lisnard-fait-la-demonstration/",
+     "2026-12-13"
+    ],
+    "sl13": [
+     "Stéphane Larue News, « Lisnard promet à Chassieu de baisser la CSG et de sortir des 35 heures », reprenant LCP et L'Express (agrégateur, à vérifier)",
+     "https://stephanelarue.com/david-lisnard-promet-a-chassieu-de-baisser-la-csg-et-de-sortir-des-35-heures/",
+     "2026-12-13"
     ]
    },
    "src": {
@@ -3159,12 +3181,14 @@ window.DATA={
      "vt",
      "ev23",
      "sr10",
-     "bd10"
+     "bd10",
+     "en13"
     ],
     "fis": [
      "vt",
      "cp28",
-     "qz07"
+     "qz07",
+     "en13"
     ],
     "fin": [
      "e1",
@@ -3173,7 +3197,8 @@ window.DATA={
      "dl13",
      "tf18n",
      "bo10",
-     "bd10"
+     "bd10",
+     "en13"
     ],
     "ret": [
      "vt",
@@ -3184,7 +3209,8 @@ window.DATA={
      "fg17",
      "tf18n",
      "bo10",
-     "bd10"
+     "bd10",
+     "en13"
     ],
     "edu": [
      "ed",
@@ -3199,7 +3225,8 @@ window.DATA={
      "nesecu",
      "bo10",
      "bd10",
-     "lcp10"
+     "lcp10",
+     "en13"
     ],
     "def": [
      "jd"
@@ -3209,19 +3236,23 @@ window.DATA={
      "vt",
      "cap23",
      "te10",
-     "te10"
+     "te10",
+     "ps13"
     ],
     "etr": [
      "im",
      "uk",
-     "bo10"
+     "bo10",
+     "ps13"
     ],
     "imm": [
      "im",
      "ne28",
      "fm27",
      "sr10",
-     "bo10"
+     "bo10",
+     "ps13",
+     "en13"
     ],
     "sec": [
      "se",
@@ -3232,7 +3263,9 @@ window.DATA={
      "fm27",
      "bf27p",
      "bo10",
-     "bd10"
+     "bd10",
+     "en13",
+     "sl13"
     ],
     "ecol": [
      "vt",
@@ -3262,7 +3295,9 @@ window.DATA={
      "21n02",
      "ne03s",
      "sl06",
-     "sr10"
+     "sr10",
+     "ps13",
+     "en13"
     ],
     "num": [
      "ba",
@@ -3280,12 +3315,14 @@ window.DATA={
      "[P] contrat de travail unique ; dérégulation large ; charges négatives pour l'embauche d'allocataires du RSA",
      "[D] répondant le 22 novembre à Marine Le Pen, qui critique son projet de « broyer » le Code du travail, veut réécrire ce code, qu'il juge « le plus lourd du monde », en donnant plus de poids aux accords d'entreprise sur le temps de travail ; oppose la négociation et la liberté économique au « social-étatisme » qu'il prête au RN",
      "[D] veut une réduction « drastique » de l'administration et du Code du travail (L'Heure de vérité, France 2, 10 décembre)",
-     "[D] fusion du CDI et du CDD en un « contrat unique », le licenciement devant toujours reposer sur une « cause réelle et sérieuse » ; le sort des salariés déjà en poste n'est pas détaillé (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)"
+     "[D] fusion du CDI et du CDD en un « contrat unique », le licenciement devant toujours reposer sur une « cause réelle et sérieuse » ; le sort des salariés déjà en poste n'est pas détaillé (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)",
+     "[D] exonération de cotisations sociales pendant les douze premiers mois d'activité d'un jeune entrepreneur ; sortie du cadre des 35 heures au profit de négociations dans les entreprises, avec un contrat unique à droits progressifs (meeting de Lyon, 13 décembre)"
     ],
     "fis": [
      "[P] suppression de la C3S et de la CVAE, impôts de production divisés par deux ; plafond du quotient familial levé",
      "[D] baisser la CSG sur les revenus d'activité de 9,2 % à 6,6 %, au niveau de celle des inactifs, pour augmenter le salaire net sans alourdir le coût du travail (CNews-Europe 1, 27 octobre)",
-     "[D] propose une flat tax de 25 % unifiant l'imposition des revenus fonciers et des revenus financiers, avec option pour le barème progressif, au nom d'une fiscalité « plus lisible » (Le Figaro Immobilier, 7 novembre)"
+     "[D] propose une flat tax de 25 % unifiant l'imposition des revenus fonciers et des revenus financiers, avec option pour le barème progressif, au nom d'une fiscalité « plus lisible » (Le Figaro Immobilier, 7 novembre)",
+     "[D] baisse de trois points de la CSG des actifs pour augmenter le salaire net ; impôts de production divisés par deux (meeting de Lyon, 13 décembre) ; selon L'Express, cité par un agrégateur, le taux passerait de 9,2 % à 6,2 %, contre 6,6 % annoncé le 27 octobre : écart non éclairci"
     ],
     "fin": [
      "[D] 80 Md€ d'économies la 1re année, 200 Md€ sur le quinquennat ; suppression d'agences",
@@ -3294,7 +3331,8 @@ window.DATA={
      "[D] réduire la masse salariale publique d'au moins 12 %, avec un objectif de 20 %, en automatisant des tâches administratives par l'IA et la robotique et en réaffectant des agents vers le terrain (DLive, 10 novembre)",
      "[D] baisse d'au moins 12 % des effectifs publics, soit 400 000 fonctionnaires en moins, par une réorganisation des administrations, avec redéploiement d'agents vers la justice, la police et les soins et une direction des ressources humaines de l'État clairement identifiée (TF1, 18 novembre)",
      "[D] redit vouloir réduire de 400 000 le nombre de fonctionnaires, par un plan de « management participatif » associant les agents de terrain, supprimer des agences de l'État et réduire la dépense publique de 200 Md€ sur le quinquennat ; s'est dit opposé à la censure du gouvernement sur le budget de la Sécurité sociale, préférant un budget même mauvais à l'absence de budget (L'Heure de vérité, France 2, 10 décembre)",
-     "[D] l'AFP rapporte un objectif de 450 000 postes d'agents publics supprimés, pour une économie de « presque un point de PIB », soit 30 Md€ en année pleine ; Sud Radio et Reuters, sur la même émission, rapportent 400 000 (L'Heure de vérité, France 2, 10 décembre)"
+     "[D] l'AFP rapporte un objectif de 450 000 postes d'agents publics supprimés, pour une économie de « presque un point de PIB », soit 30 Md€ en année pleine ; Sud Radio et Reuters, sur la même émission, rapportent 400 000 (L'Heure de vérité, France 2, 10 décembre)",
+     "[D] objectif de 80 Md€ d'économies à engager en 2028 ; suppression d'une partie des agences et opérateurs publics et transfert de décisions à l'échelon local (meeting de Lyon, 13 décembre)"
     ],
     "ret": [
      "[P] socle par répartition dès 65 ans, minimum vieillesse à 1 000 € ; bascule vers la capitalisation",
@@ -3305,7 +3343,8 @@ window.DATA={
      "[D] tribune au Figaro : étage de capitalisation collective obligatoire, complétant une répartition réformée et une capitalisation individuelle libre, pour orienter l'épargne longue vers l'économie ; fin des régimes spéciaux et convergence des règles du public et du privé, pénibilité reconnue sur des critères communs ; désindexation certaines années des pensions les plus élevées ; refuse d'aligner la CSG des retraités sur celle des actifs ; financement de la transition à préciser « bientôt »",
      "[D] annonce pour les prochaines semaines son projet de retraites, avec une part de capitalisation obligatoire plus importante que dans le projet du RN, financée par des économies structurelles (TF1, 18 novembre)",
      "[D] propose une désindexation « partielle et provisoire » des pensions supérieures à 2 200 € par mois, présentée comme « la mesure la moins douloureuse » (le 27 octobre, il parlait de non-revalorisation de ces pensions) ; droits proportionnels aux cotisations versées sur la part par répartition, complétée par une part de capitalisation (L'Heure de vérité, France 2, 10 décembre)",
-     "[D] écarte la suppression de l'abattement de 10 % des retraités, qu'il proposait selon Capital le 6 novembre (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)"
+     "[D] écarte la suppression de l'abattement de 10 % des retraités, qu'il proposait selon Capital le 6 novembre (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)",
+     "[D] redit vouloir un étage obligatoire de capitalisation individuelle adossé au socle par répartition (meeting de Lyon, 13 décembre)"
     ],
     "edu": [
      "[P] abrogation de la carte scolaire, chèque-éducation, certificat de fin de primaire, enseignants +20 % sous conditions ; suppression de Parcoursup",
@@ -3320,7 +3359,8 @@ window.DATA={
      "[D] cite le modèle néerlandais : mise en concurrence des organismes d'assurance maladie, avec un panier de soins obligatoire, sans refus de soin ni de remboursement, et libre choix de l'organisme par l'assuré ; répond qu'il ne s'agit pas de supprimer la Sécurité sociale (discours de rentrée à Cannes, 29 août ; thème repris par L'Opinion le 1er décembre)",
      "[D] n'exclut pas un référendum pour revenir sur la loi sur la fin de vie votée en juillet 2026 ; redit vouloir le libre choix de l'organisme d'assurance maladie, sur le modèle néerlandais, avec un panier de soins remboursé (L'Heure de vérité, France 2, 10 décembre)",
      "[D] précise que chaque assuré pourrait soit rester à la Caisse nationale avec une complémentaire, soit s'assurer auprès d'un assureur privé « dès le premier euro », la garantie des soins étant maintenue, afin de limiter le « double guichet » (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)",
-     "[D] son porte-parole indique qu'« il n'y a pas de position affirmée à date » sur la mise en concurrence de l'assurance maladie, absente du « carnet santé » du mouvement ; programme officiel attendu en janvier (LCP, 10 décembre)"
+     "[D] son porte-parole indique qu'« il n'y a pas de position affirmée à date » sur la mise en concurrence de l'assurance maladie, absente du « carnet santé » du mouvement ; programme officiel attendu en janvier (LCP, 10 décembre)",
+     "[D] redit vouloir supprimer les agences régionales de santé et mettre fin à la double gestion assurance maladie / complémentaires, en préservant une couverture universelle (meeting de Lyon, 13 décembre)"
     ],
     "def": [
      "[D] réarmement immédiat, doctrine de puissance autonome"
@@ -3330,19 +3370,23 @@ window.DATA={
      "[P] traité de démocratisation de l'Europe",
      "[D] le 23 novembre sur Public Sénat, refuse d'appartenir à un groupe européen partageant les positions de l'AfD, qu'il juge « contre les intérêts de la France » ; dit son discours économique proche de celui de Sarah Knafo, tout en écartant ses choix politiques et tout rapprochement avec Marine Le Pen",
      "[P] selon la synthèse de Toute l'Europe (programme « Être maître de notre destin ») : référendum pour arbitrer les blocages liés à des règles supranationales ; restitution de certaines compétences aux États ; fonds de cohésion conditionnés au respect de l'état de droit et de règles anti-corruption ; clauses miroirs obligatoires sur les produits importés ; nouvelles techniques génomiques autorisées ; fin des surtranspositions",
-     "[D] selon la même synthèse : devant France Industrie (2 décembre), accords commerciaux sectoriels, équivalent européen du Buy American Act et nucléaire sorti de la réglementation européenne ; défense européenne renforcée pour réduire la dépendance aux États-Unis, maintien de l'OTAN à court terme"
+     "[D] selon la même synthèse : devant France Industrie (2 décembre), accords commerciaux sectoriels, équivalent européen du Buy American Act et nucléaire sorti de la réglementation européenne ; défense européenne renforcée pour réduire la dépendance aux États-Unis, maintien de l'OTAN à court terme",
+     "[D] veut affirmer la primauté du droit français sur les traités internationaux (meeting de Lyon, 13 décembre)"
     ],
     "etr": [
      "[P] révision de l'accord de 1968, rétorsions contre les pays non coopératifs",
      "[D] soutien à l'Ukraine",
-     "[D] hostile à l'envoi de troupes combattantes françaises en Ukraine : refuse que la France devienne belligérante ; estime qu'un accord mettant fin au conflit ne peut pas être une victoire de la Russie (L'Heure de vérité, France 2, 10 décembre)"
+     "[D] hostile à l'envoi de troupes combattantes françaises en Ukraine : refuse que la France devienne belligérante ; estime qu'un accord mettant fin au conflit ne peut pas être une victoire de la Russie (L'Heure de vérité, France 2, 10 décembre)",
+     "[D] au meeting de Lyon (13 décembre), propose l'abrogation des accords franco-algériens de 1968 (son programme parlait de révision) et se dit favorable à une paix négociée en Ukraine"
     ],
     "imm": [
      "[P] titres de séjour divisés par huit ; AME remplacée par une aide d'urgence ; fin de l'automaticité du droit du sol ; sortie de la CEDH en dernier recours",
      "[D] réduire les prestations non contributives versées aux étrangers, avec un objectif de 2 à 3 Md€ d'économies la 1re année (CNews-Europe 1, 27 octobre)",
      "[D] moins de 100 000 titres de séjour par an et « green card » à la française ; délivrance des titres et acquisition de la nationalité rendues non automatiques ; déchéance de nationalité réexaminée pour les binationaux délinquants ; traitement de l'asile et rétention testés dans des « hubs » à l'étranger ; visas et aide au développement conditionnés à la reprise des ressortissants délinquants, notamment par l'Algérie ; référendum sur l'immigration (Le Figaro Magazine, 27 novembre)",
      "[D] limiter les titres de séjour à 100 000 par an ; déchéance de nationalité pour les binationaux récemment naturalisés auteurs de délits « graves et répétés », sans exclure une « période d'essai » pour les naturalisés ; rejette la « remigration » défendue par Éric Zemmour (L'Heure de vérité, France 2, 10 décembre)",
-     "[D] cite le « modèle danois » et veut mettre fin au caractère automatique du regroupement familial (L'Heure de vérité, France 2, 10 décembre)"
+     "[D] cite le « modèle danois » et veut mettre fin au caractère automatique du regroupement familial (L'Heure de vérité, France 2, 10 décembre)",
+     "[D] au meeting de Lyon (13 décembre) : interdiction des mariages entre Français et étrangers faisant l'objet d'une OQTF, rétablissement du délit de séjour irrégulier et possibilité d'un référendum sur l'immigration",
+     "[D] redit vouloir des quotas et diviser par huit la délivrance des titres de séjour (meeting de Lyon, 13 décembre)"
     ],
     "sec": [
      "[P] majorité pénale à 16 ans ; peines planchers pour les récidivistes ; interdiction des Frères musulmans",
@@ -3353,7 +3397,9 @@ window.DATA={
      "[D] code pénal des mineurs ; atténuation de peine liée à l'excuse de minorité plafonnée à 20 % (contre 50 %) ; création d'un délit de pillage ; recours accru aux drones pour identifier les auteurs de violences ; revalorisation des enquêteurs et transfert de tâches administratives à des civils ; accords avec des pays voisins, dont les Pays-Bas, pour y placer des détenus dangereux, puis construction de places de prison à terme (Le Figaro Magazine, 27 novembre)",
      "[D] selon le titre d'un sujet de BFMTV (27 novembre, non lu), son porte-parole annonce la création de 30 000 places de prison et de 5 000 postes de greffiers et de juges",
      "[D] construction de prisons et « tour de vis » contre les trafiquants de drogue (L'Heure de vérité, France 2, 10 décembre)",
-     "[D] location provisoire de places de prison dans un pays étranger disposant de places libres ; création d'établissements pour les primo-délinquants ; contreparties fiscales pour les communes qui accueillent une prison (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)"
+     "[D] location provisoire de places de prison dans un pays étranger disposant de places libres ; création d'établissements pour les primo-délinquants ; contreparties fiscales pour les communes qui accueillent une prison (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)",
+     "[D] redit vouloir rétablir les peines planchers, abaisser la majorité pénale à 16 ans et rendre effective l'exécution des peines de prison ferme (meeting de Lyon, 13 décembre)",
+     "[D] selon un agrégateur reprenant LCP et L'Express : référendum sur la justice pénale des mineurs, extension de la déchéance de nationalité aux auteurs de crimes et délits, lutte contre l'incivisme érigée en « grande cause nationale » (meeting de Lyon, 13 décembre)"
     ],
     "ecol": [
      "[P] réacteurs prolongés, nouveaux EPR, petits réacteurs",
@@ -3383,7 +3429,9 @@ window.DATA={
      "[D] sur CNews le 2 décembre, exclut de gouverner avec Édouard Philippe et dit vouloir l'« affronter » ; qualifie son programme de « très raisonnable et très radical », centré sur la réduction de l'inflation normative et administrative",
      "[D] à Salon-de-Provence le 3 décembre, dit vouloir « remplacer la technocratie par de la démocratie » ; annonce qu'il présentera à partir de janvier les mécanismes, le calendrier et les conditions de mise en œuvre de ses réformes",
      "[D] n'a pas répondu le 6 décembre à la proposition de débat du 12 janvier ; maintient sa demande d'une primaire élargie jusqu'à Éric Zemmour et refuse un débat qui ne serait pas suivi d'un vote désignant un candidat unique (Stéphane Larue)",
-     "[D] exclut de gouverner avec Marine Le Pen ; pourrait travailler avec Éric Ciotti à condition qu'il rompe avec le RN ; refuse de débattre avec ses rivaux de la droite et du centre hors d'une primaire (L'Heure de vérité, France 2, 10 décembre)"
+     "[D] exclut de gouverner avec Marine Le Pen ; pourrait travailler avec Éric Ciotti à condition qu'il rompe avec le RN ; refuse de débattre avec ses rivaux de la droite et du centre hors d'une primaire (L'Heure de vérité, France 2, 10 décembre)",
+     "[D] au meeting de Lyon (13 décembre), propose d'inscrire le principe de subsidiarité dans la Constitution et de ne réviser celle-ci que par référendum ; dit présenter « une méthode, une vision » plutôt qu'un catalogue de mesures",
+     "[D] réformes engagées pendant les 200 premiers jours par un « gouvernement commando resserré », par ordonnances, décrets et référendum (meeting de Lyon, 13 décembre)"
     ],
     "num": [
      "[D] IA centrale pour la performance publique ; « produire l'IA avant de la réguler »",
@@ -4856,27 +4904,19 @@ window.DATA={
     "terrain": "10-11 décembre 2026",
     "end": "2026-12-11",
     "pub": "2026-12-12",
-    "n": "1 506 personnes de 18 ans et plus selon sondax.fr et stephanelarue.com (1 420 selon pollingforecast.com) ; en ligne, méthode des quotas ; nombre d'inscrits non relevé",
-    "marge": "Non relevée sur le rapport ; marges approximatives calculées par l'agrégateur sondax.fr (de ±0,5 à ±2,5 points)",
+    "n": "1 506 personnes de 18 ans et plus, dont 1 420 inscrits ; intentions calculées sur les inscrits ayant l'intention de voter ; en ligne, méthode des quotas",
+    "marge": "Entre 1,1 et 3,4 points (notice et rapport Elabe)",
     "src": [
      [
-      "Elabe, « Les Français et l'élection présidentielle 2027 » (décembre, page non lisible automatiquement)",
-      "https://elabe.fr/presidentielle-2027-decembre/"
+      "Elabe, rapport « Les Français et l'élection présidentielle 2027 » (12 décembre)",
+      "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
      ],
      [
-      "sondax.fr, fiche de l'enquête Elabe du 11 décembre (agrégateur, à vérifier)",
-      "https://sondax.fr/sondages/elabe-2026-12-11.html"
+      "Commission des sondages, notice Elabe du 12 décembre",
+      "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
      ],
      [
-      "Polling Forecast, premier tour Elabe du 11 décembre (agrégateur, à vérifier)",
-      "https://www.pollingforecast.com/fr/polls/1001792?lang=fr"
-     ],
-     [
-      "Polling Forecast, second tour Elabe du 11 décembre (agrégateur, à vérifier)",
-      "https://www.pollingforecast.com/fr/polls/1001793?lang=fr"
-     ],
-     [
-      "BFMTV, « Lisnard continue sa progression et rivalise avec Mélenchon » (12 décembre, non lisible automatiquement)",
+      "BFMTV, « Lisnard continue sa progression et rivalise avec Mélenchon » (12 décembre)",
       "https://www.bfmtv.com/politique/elections/presidentielle/sondage-bfmtv-presidentielle-2027-david-lisnard-continue-sa-progression-et-rivalise-avec-jean-luc-melenchon-pour-la-deuxieme-place_AN-202612120293.html"
      ]
     ],
@@ -4899,8 +4939,7 @@ window.DATA={
        "zemmour": 3,
        "polony": 1.5,
        "riner": 1.5
-      },
-      "note": "Scores relevés par un agrégateur (sondax.fr), à vérifier sur le rapport Elabe ; total à 100 %."
+      }
      },
      {
       "label": "H2 : Édouard Philippe et David Lisnard, sans Attal, Retailleau, Villepin, Tondelier, Polony ni Riner",
@@ -4914,8 +4953,7 @@ window.DATA={
        "dupontaignan": 3,
        "lepen": 31,
        "zemmour": 3.5
-      },
-      "note": "Scores identiques chez deux agrégateurs (sondax.fr et Polling Forecast), à vérifier ; total à 100 %."
+      }
      },
      {
       "label": "H3 : comme H2, avec François Hollande à la place de Raphaël Glucksmann",
@@ -4929,10 +4967,10 @@ window.DATA={
        "lepen": 32,
        "zemmour": 3
       },
-      "note": "Scores identiques chez deux agrégateurs, à vérifier ; François Hollande n'est pas candidat déclaré.",
       "other": {
        "François Hollande": 8
-      }
+      },
+      "note": "François Hollande n'est pas candidat déclaré."
      },
      {
       "label": "H4 : David Lisnard, candidat unique de la droite et du centre",
@@ -4945,8 +4983,7 @@ window.DATA={
        "dupontaignan": 3.5,
        "lepen": 33,
        "zemmour": 3
-      },
-      "note": "Scores identiques chez deux agrégateurs, à vérifier."
+      }
      },
      {
       "label": "H5 : Édouard Philippe, candidat unique de la droite et du centre",
@@ -4959,8 +4996,7 @@ window.DATA={
        "dupontaignan": 3.5,
        "lepen": 38.5,
        "zemmour": 4
-      },
-      "note": "Scores identiques chez deux agrégateurs, à vérifier."
+      }
      }
     ],
     "duels": [
@@ -4989,7 +5025,7 @@ window.DATA={
       67.5
      ]
     ],
-    "note": "Cinq hypothèses, rapport Elabe non lisible automatiquement : scores relevés par deux agrégateurs concordants pour H2 à H5 et par un seul (sondax.fr) pour H1, à vérifier. David Lisnard est 3e dans l'offre élargie (14,5 %, Mélenchon 17 %) et 2e dans H4 (21 %) ; dans H2 et H3 il est 3e à un demi-point de Mélenchon. Ces scores relèvent d'hypothèses différentes et ne se comparent pas entre eux. Premier duel Lisnard-Le Pen testé par Elabe : 50,5-49,5, écart dans la marge d'erreur. Selon stephanelarue.com (13 décembre), 42 % des électeurs exprimant une intention disent pouvoir encore changer d'avis, dont 58 % des électeurs de Lisnard."
+    "note": "Cinq hypothèses ; scores vérifiés sur la notice et le rapport Elabe (relevés par PresiTracker2027 et concordants avec ceux des agrégateurs utilisés le 13 décembre). David Lisnard est 3e dans l'offre élargie (14,5 %, Mélenchon 17 %) et 2e dans H4 (21 %) ; dans H2 et H3 il est 3e à un demi-point de Mélenchon. Ces scores relèvent d'hypothèses différentes et ne se comparent pas entre eux. Premier duel Lisnard-Le Pen testé par Elabe : 50,5-49,5, écart dans la marge d'erreur. Selon le rapport, 42 % des électeurs exprimant une intention disent pouvoir encore changer d'avis, dont 58 % des électeurs de Lisnard."
    },
    {
     "id": "ifopfid1209",
@@ -6343,7 +6379,7 @@ window.DATA={
      77
     ]
    ],
-   "note": "Enquête Ifop-Fiducial des 27-30 novembre, qui remplace celle des 13-16 novembre (même question : « sûr de son choix » ou « peut encore changer d'avis », même institut, hypothèse à quatre candidats de la droite et du centre dans les deux cas). 46 % des électeurs de David Lisnard se disent sûrs de leur choix (44 % dans l'enquête précédente ; écart dans la marge d'erreur, à ne pas lire comme une évolution). Effectifs des électorats non publiés : à lire avec prudence, surtout pour les petits électorats (Dupont-Aignan, Villepin, Roussel, Tondelier). Mesure distincte, à ne pas confondre : Toluna Harris Interactive (19-21 octobre) publie un potentiel électoral sur l'ensemble des inscrits (note de 0 à 10) ; 6 % se disent certains de voter pour Lisnard (10) et 43 % certains de ne pas voter pour lui (0). Mesure distincte, à ne pas fusionner : Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs (2-3 décembre, hypothèse avec Philippe et Lisnard) relève que 39 % des électeurs potentiels de David Lisnard disent pouvoir changer d'avis, contre 43 % pour Édouard Philippe, 18 % pour Jean-Luc Mélenchon et 10 % pour Marine Le Pen (chiffres relevés par Var Actu, rapport non consulté ; formulation et base différentes de celles d'Ifop-Fiducial). Mesure distincte, à ne pas fusionner : Elabe pour BFMTV et La Tribune Dimanche (10-11 décembre) relève que 58 % des électeurs de David Lisnard disent pouvoir encore changer d'avis (42 % de l'ensemble), contre 63 % pour Édouard Philippe, 55 % pour Raphaël Glucksmann, 25 % pour Jean-Luc Mélenchon et 15 % pour Marine Le Pen (chiffres relevés par stephanelarue.com, rapport Elabe non consulté ; hypothèse et base non précisées). Institut, formulation et base diffèrent de ceux d'Ifop-Fiducial : ces chiffres ne se comparent pas au bloc principal."
+   "note": "Enquête Ifop-Fiducial des 27-30 novembre, qui remplace celle des 13-16 novembre (même question : « sûr de son choix » ou « peut encore changer d'avis », même institut, hypothèse à quatre candidats de la droite et du centre dans les deux cas). 46 % des électeurs de David Lisnard se disent sûrs de leur choix (44 % dans l'enquête précédente ; écart dans la marge d'erreur, à ne pas lire comme une évolution). Effectifs des électorats non publiés : à lire avec prudence, surtout pour les petits électorats (Dupont-Aignan, Villepin, Roussel, Tondelier). Mesure distincte, à ne pas confondre : Toluna Harris Interactive (19-21 octobre) publie un potentiel électoral sur l'ensemble des inscrits (note de 0 à 10) ; 6 % se disent certains de voter pour Lisnard (10) et 43 % certains de ne pas voter pour lui (0). Mesure distincte, à ne pas fusionner : Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs (2-3 décembre, hypothèse avec Philippe et Lisnard) relève que 39 % des électeurs potentiels de David Lisnard disent pouvoir changer d'avis, contre 43 % pour Édouard Philippe, 18 % pour Jean-Luc Mélenchon et 10 % pour Marine Le Pen (chiffres relevés par Var Actu, rapport non consulté ; formulation et base différentes de celles d'Ifop-Fiducial). Mesure distincte, à ne pas fusionner : Elabe pour BFMTV et La Tribune Dimanche (10-11 décembre) relève que 58 % des électeurs de David Lisnard disent pouvoir encore changer d'avis (42 % de l'ensemble), contre 63 % pour Édouard Philippe, 55 % pour Raphaël Glucksmann, 25 % pour Jean-Luc Mélenchon et 15 % pour Marine Le Pen (question : sûr de son choix ou pourrait changer d'avis ; 58 % et 42 % vérifiés sur le rapport Elabe, soit 42 % de ses électeurs sûrs de leur choix ; chiffres des autres candidats relevés par stephanelarue.com, non vérifiés ; hypothèse de référence non précisée). Institut, formulation et base diffèrent de ceux d'Ifop-Fiducial : ces chiffres ne se comparent pas au bloc principal."
   },
   "lisnardElectorate": {
    "inst": "Elabe",
@@ -6555,19 +6591,19 @@ window.DATA={
    "note": "Argumentaire partisan rédigé pour l'équipe de David Lisnard : il présente le point de vue de Nouvelle Énergie, pas une évaluation neutre. Il s'appuie uniquement sur les positions recensées dans le comparatif.",
    "t": {
     "eco": "Baisser les cotisations augmente le salaire net sans alourdir le coût du travail pour l'employeur : le pouvoir d'achat vient du travail, pas d'une hausse du SMIC qui pèse sur l'emploi des moins qualifiés, ni d'un chèque financé par la dette.",
-    "ent": "Réécrire le Code du travail en donnant plus de poids aux accords d'entreprise sur le temps de travail rend la décision à ceux qui connaissent le terrain, et le contrat de travail unique met fin à l'opposition entre CDI protégés et CDD précaires. Les charges négatives rendent l'embauche d'un allocataire du RSA rentable : on finance le retour à l'emploi plutôt que l'inactivité.",
+    "ent": "Réécrire le Code du travail en donnant la main aux accords d'entreprise, jusqu'à sortir du cadre des 35 heures, et fusionner CDI et CDD dans un contrat unique rendent la décision à ceux qui connaissent le terrain. Douze mois sans cotisations sociales pour les jeunes entrepreneurs et des charges négatives pour l'embauche d'allocataires du RSA financent l'activité et le retour à l'emploi plutôt que l'inactivité.",
     "fis": "Diviser par deux les impôts de production, qui frappent l'entreprise avant tout bénéfice, et ramener la CSG sur les revenus d'activité au niveau de celle des inactifs récompensent l'industrie et le travail. Une flat tax unique de 25 % sur les revenus fonciers et financiers, avec option pour le barème, et la levée du plafond du quotient familial rendent la fiscalité plus lisible pour les épargnants et les familles.",
     "fin": "C'est l'un des rares programmes qui chiffre ses économies (80 Md€ la première année, 200 Md€ sur le quinquennat) au lieu de financer ses promesses par l'impôt ou la dette. La règle d'or sur le fonctionnement et une masse salariale publique réduite d'au moins 12 %, par l'automatisation des tâches administratives et le redéploiement d'agents vers le terrain, tiennent la dépense courante tout en remettant plus d'humains au contact des usagers.",
     "ret": "Un socle par répartition réformé dès 65 ans, aux droits proportionnels aux cotisations et complété par un étage obligatoire de capitalisation, rend à chacun la propriété d'une partie de sa retraite, avec un fonds souverain par défaut. La fin des régimes spéciaux et le minimum vieillesse à 1 000 € rendent le système plus juste, et l'effort transitoire, une désindexation partielle et provisoire, porte d'abord sur les pensions supérieures à 2 200 €.",
     "edu": "Le crédit éducation, plus élevé pour les enfants de milieux modestes, et la fin de la carte scolaire en ville donnent à toutes les familles la liberté de choix que les familles aisées ont déjà, tandis que les notes chiffrées, les évaluations en CM2, en sixième et en troisième et le certificat de fin de primaire vérifient les fondamentaux. Des enseignants mieux payés sous conditions, des établissements de proximité dans les anciens cantons et des établissements disciplinaires de haut niveau avec internats portent la même exigence partout sur le territoire.",
     "san": "Supprimer les ARS et ouvrir l'accès direct aux infirmiers, kinés et pharmaciens rapproche le soin des patients, et doubler les étudiants en médecine traite la pénurie à la racine. Mettre les organismes d'assurance maladie en concurrence sur un panier de soins obligatoire, choisi librement par chacun, vise à mieux couvrir sans supprimer la Sécurité sociale.",
     "def": "Réarmer tout de suite, et non à l'horizon d'une loi de programmation, répond à la réalité des menaces. La doctrine de puissance autonome garde la France maîtresse de ses choix tout en restant un allié fiable.",
-    "eur": "Rester dans l'UE en obtenant des dérogations sur l'asile et l'immigration, comme le Danemark, et en rendant aux peuples l'arbitrage des blocages par référendum, permet de reprendre la main sans le risque d'une sortie. Clauses miroirs, préférence européenne pour l'industrie et fonds conditionnés à l'état de droit font de l'Europe un outil de puissance plutôt qu'une source de normes.",
-    "etr": "Réviser l'accord de 1968 et sanctionner les pays qui refusent de reprendre leurs ressortissants transforme la diplomatie en levier concret sur l'immigration. Le soutien à l'Ukraine reste ferme sans faire de la France un belligérant : un accord de paix ne peut pas consacrer une victoire de la Russie.",
-    "imm": "Un plafond vérifiable, 100 000 titres de séjour par an avec une « green card » à la française, et la fin du regroupement familial automatique remplacent l'automaticité par le choix. Remplacer l'AME par une aide d'urgence, conditionner visas et aide au développement aux réadmissions et ne sortir de la CEDH qu'en dernier recours tient l'objectif dans le cadre de l'État de droit, loin de toute « remigration ».",
+    "eur": "Rester dans l'UE en obtenant des dérogations sur l'asile et l'immigration, comme le Danemark, en affirmant la primauté du droit français sur les traités et en rendant aux peuples l'arbitrage des blocages par référendum, permet de reprendre la main sans le risque d'une sortie. Préférence européenne pour l'industrie, nucléaire sorti de la réglementation européenne et fonds conditionnés à l'état de droit font de l'Europe un outil de puissance plutôt qu'une source de normes.",
+    "etr": "Abroger l'accord franco-algérien de 1968 et sanctionner les pays qui refusent de reprendre leurs ressortissants font de la diplomatie un levier concret sur l'immigration. Le soutien à l'Ukraine reste ferme sans faire de la France un belligérant, en visant une paix négociée qui ne consacre pas une victoire de la Russie.",
+    "imm": "Un plafond vérifiable de 100 000 titres de séjour par an avec une « green card » à la française, la fin du regroupement familial automatique, le retour du délit de séjour irrégulier et l'interdiction du mariage pour les étrangers sous OQTF remplacent l'automaticité par le choix. Remplacer l'AME par une aide d'urgence, pouvoir soumettre l'immigration à référendum et ne sortir de la CEDH qu'en dernier recours tiennent l'objectif dans le cadre de l'État de droit, loin de toute « remigration ».",
     "sec": "Un code pénal des mineurs, l'excuse de minorité plafonnée, la majorité pénale à 16 ans et les peines planchers apportent une sanction rapide et visible à la délinquance telle qu'elle est aujourd'hui. Le délit de pillage, l'isolement des casseurs, des établissements dédiés aux primo-délinquants et de nouvelles places de détention, y compris louées à l'étranger, donnent à la justice les moyens d'appliquer ses peines.",
     "ecol": "Le nucléaire (réacteurs prolongés, nouveaux EPR, petits réacteurs), avec l'hydroélectricité et l'autoconsommation solaire, offre une électricité décarbonée et pilotable sans engager l'argent public dans un nouvel appel d'offres d'éolien en mer. Remplacer le principe de précaution par un principe de responsabilité, supprimer le DPE et récompenser la densification plutôt que geler le foncier permet d'innover et de construire au lieu de bloquer.",
-    "inst": "Le référendum sur tous les sujets rend la parole aux citoyens, le septennat et une cinquantaine de provinces donnent du temps et de la proximité à l'action publique, et un gouvernement commando resserré, jugé sur ses 200 premiers jours avec une session extraordinaire du Parlement à l'été 2027, engage les réformes sans attendre. Nouvelle Énergie revendique une ligne indépendante, sans gouverner ni avec les macronistes ni avec le RN, et une primaire ouverte de la droite et du centre pour désigner un candidat commun.",
+    "inst": "Le référendum sur tous les sujets, y compris pour toute révision de la Constitution, et la subsidiarité inscrite dans celle-ci rendent la décision aux citoyens et au terrain, tandis que le septennat et une cinquantaine de provinces donnent du temps et de la proximité à l'action publique. Un gouvernement commando resserré, jugé sur ses 200 premiers jours, engage les réformes sans attendre, sur une ligne indépendante : ni avec les macronistes, ni avec le RN.",
     "num": "Produire l'IA en France avant de la réguler, avec une structure franco-européenne d'innovation sur le modèle de la DARPA et des transferts de technologie exigés des fournisseurs étrangers, c'est la voie pour ne pas dépendre des États-Unis et de la Chine. La transparence des algorithmes, l'étiquetage des contenus générés par IA, la réversibilité dans la commande publique et des apprentissages sans machine à l'école gardent l'humain et la souveraineté au centre."
    }
   },
@@ -6870,6 +6906,31 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-14",
+   "c": "Lisnard",
+   "t": "Premier grand meeting à Lyon (Eurexpo, 13 décembre), environ 15 000 personnes selon les organisateurs (Public Sénat). Entrées ajoutées : immigration (interdiction des mariages avec des étrangers sous OQTF, retour du délit de séjour irrégulier, référendum possible, quotas), étranger (abrogation des accords franco-algériens de 1968, au lieu de leur révision ; paix négociée en Ukraine), Europe (primauté du droit français sur les traités), institutions (subsidiarité dans la Constitution, révision uniquement par référendum, 200 premiers jours par ordonnances, décrets et référendum), entreprise (12 mois sans cotisations pour les jeunes entrepreneurs, sortie du cadre des 35 heures), fiscalité (CSG des actifs baissée de trois points ; L'Express, cité par un agrégateur, donne 6,2 % contre 6,6 % annoncé en octobre : écart noté), finances (80 Md€ d'économies à engager en 2028), sécurité (référendum sur la justice des mineurs, déchéance de nationalité étendue, selon un agrégateur), rappels en retraites et santé. Sources : Public Sénat, Entrevue, stephanelarue.com (agrégateur) ; articles de franceinfo, Le Monde, Libération et RFI non lisibles. Notes d'axes inchangées : positions dans la continuité de celles déjà relevées."
+  },
+  {
+   "d": "2026-12-14",
+   "c": "Communication",
+   "t": "Argumentaire réécrit pour cinq thèmes après le meeting de Lyon : immigration, relations extérieures (abrogation et non plus révision de l'accord de 1968), institutions, entreprise et Europe. Fiscalité, finances, sécurité, retraites et santé inchangés (mesures déjà couvertes). Segments, fiches de ralliement et champ « réalité » inchangés (aucune position nouvelle des candidats ayant une fiche, aucun nouveau sondage)."
+  },
+  {
+   "d": "2026-12-14",
+   "c": "Candidats",
+   "t": "Les adhérents des Écologistes approuvent le 13 décembre l'accord de coalition avec La France insoumise à 67 % (participation 75 %, Public Sénat) ; l'accord prévoit que Marine Tondelier renonce à se présenter au profit de Jean-Luc Mélenchon : statut mis à jour (retrait formel non relevé). Le PCF dit maintenir sa stratégie autour de Fabien Roussel (titre de L'Humanité, article non lisible) : rien ajouté. Marine Le Pen à Mayotte et Jean-Luc Mélenchon en Martinique : aucune mesure nouvelle relevée."
+  },
+  {
+   "d": "2026-12-14",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis Elabe (10-11 décembre). Les scores de cette enquête, relevés hier par des agrégateurs, sont confirmés par la notice de la Commission des sondages et le rapport Elabe : sources, base (1 420 inscrits) et marge (1,1 à 3,4 points) mises à jour, mentions « à vérifier » retirées."
+  },
+  {
+   "d": "2026-12-14",
+   "c": "Opinion",
+   "t": "Solidité du choix des électeurs de Lisnard selon Elabe (10-11 décembre) vérifiée sur le rapport : 42 % sûrs de leur choix, 58 % pouvant changer d'avis (ensemble : 58 % et 42 %). Mesure maintenue en note distincte, sans remplacer le bloc Ifop-Fiducial. Aucune nouvelle mesure des thèmes, des critères, de la composition de l'électorat ou des motifs de changement d'avis."
+  },
   {
    "d": "2026-12-13",
    "c": "Sondages",
