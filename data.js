@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "THEMES": [
   {
    "k": "eco",
@@ -530,13 +530,19 @@ window.DATA={
      "ETV, « Jean-Luc Mélenchon en Guadeloupe : l'eau, la vie chère et l'importance des élus locaux »",
      "https://www.etv.gp/tv/guadeloupe-jean-luc-melenchon-en-guadeloupe-leau-la-vie-chere-et-limportance-des-elus-locaux/",
      "2026-12-16"
+    ],
+    "om13": [
+     "Outremers 360, « Présidentielle 2027 : LFI souhaite faire des dits outre-mer les avant-postes du progrès humain »",
+     "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-lfi-souhaite-faire-des-dits-outre-mer-les-avant-postes-du-progres-humain",
+     "2026-12-13"
     ]
    },
    "src": {
     "eco": [
      "lcp",
      "lcp",
-     "etv16"
+     "etv16",
+     "om13"
     ],
     "ent": [
      "inv",
@@ -606,7 +612,8 @@ window.DATA={
     "eco": [
      "[P] SMIC à 1 700 € nets immédiatement ; point d'indice et APL revalorisés de 10 % ; blocage des prix des produits de première nécessité ; écart de salaires limité de 1 à 20",
      "[P] « garantie d'autonomie » au seuil de pauvreté, étendue aux jeunes détachés du foyer fiscal parental",
-     "[D] en Guadeloupe (16 décembre) : plan d'intérêt national pour l'eau et l'économie de l'île ; encadrement des prix des produits de première nécessité"
+     "[D] en Guadeloupe (16 décembre) : plan d'intérêt national pour l'eau et l'économie de l'île ; encadrement des prix des produits de première nécessité",
+     "[D] outre-mer (tournée Martinique-Guadeloupe) : plan d'investissement de 2 Md€ par an, soit 10 Md€ sur le quinquennat ; rénovation des réseaux d'eau de Guadeloupe et de Martinique déclarée d'intérêt national ; encadrement des prix et des marges, avec blocage possible ; part de marché d'un groupe de distribution plafonnée à 25 % ; billets d'avion avec l'Hexagone contrôlés, plafonnés si besoin (Outremers 360, 13 décembre)"
     ],
     "ent": [
      "[P] plans d'investissement par filière (BTP-logement, automobile)",
@@ -2985,7 +2992,7 @@ window.DATA={
    "n": "David Lisnard",
    "p": "Nouvelle Énergie",
    "b": "d",
-   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026) ; meeting de Lyon (Eurexpo, Chassieu) tenu le 13/12/2026 devant environ 15 000 personnes selon les organisateurs, avec une dizaine de sénateurs (Public Sénat) ; Nouvelle Énergie revendique 200 000 adhérents (chiffre du parti, non vérifié) ; Jean-Luc Mélenchon lui adresse un « 0/20 » depuis la Martinique (titres de BFMTV et Ouest-France, 14/12/2026) ; soutien du sénateur LR Alain Houpert annoncé le 09/12/2026 (HuffPost)",
+   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026) ; meeting de Lyon (Eurexpo, Chassieu) tenu le 13/12/2026 devant environ 15 000 personnes selon les organisateurs, avec une dizaine de sénateurs (Public Sénat) ; Nouvelle Énergie revendique 200 000 adhérents (chiffre du parti, non vérifié) ; Jean-Luc Mélenchon lui adresse un « 0/20 » depuis la Martinique (titres de BFMTV et Ouest-France, 14/12/2026) ; soutien du sénateur LR Alain Houpert annoncé le 09/12/2026 (HuffPost) ; Olivier Galzi, maire d'Avignon, le soutient (Parlons Politique, 08/12/2026) et appelle les candidats qui ne portent pas la dynamique à se retirer (titre de BFMTV, 17/12/2026) ; rattachement financier 2027 : une douzaine de parlementaires qui le soutiennent passent par l'UDECI, Nouvelle Énergie ne remplissant pas les critères, soit environ 448 800 € reversés selon un cadre du parti (Public Sénat, 17/12/2026) ; le sénateur Renaud Muselier, qui quitte Renaissance, salue sa dynamique sans soutenir de candidat (Public Sénat) et demande à Bruno Retailleau et Gabriel Attal de se retirer (titre de BFMTV, 17/12/2026)",
    "pr": "Programme en ligne par thèmes ; discours de Bayeux (17/06/2026) ; programme officiel attendu en janvier 2027 selon son porte-parole (LCP, 10/12/2026)",
    "s": [
     5,
@@ -7077,7 +7084,7 @@ window.DATA={
    },
    {
     "p": "Score dans les sondages (14,5 à 18 % dans les enquêtes en cours lorsque Retailleau est aussi testé)",
-    "r": "Argument du vote utile contre lui, repris le 21 octobre par Éric Ciotti (UDR), qui appelle Lisnard et Retailleau à se rallier à Marine Le Pen (21News, 22 octobre). Travailler la notoriété et les ralliements d'élus plutôt que commenter les sondages. À l'inverse, Jean-François Copé lui reproche une ambiguïté envers le RN et Marc Fesneau (MoDem) veut l'exclure d'une primaire élargie (La Tribune Dimanche, 1er novembre) ; il répond ne gouverner ni avec les macronistes ni avec le RN (Entrevue, 2 novembre) : tenir cette ligne de façon constante. Le 24 novembre, Édouard Philippe lui reproche à son tour de ne pas « trancher » face à l'extrême droite et estime qu'il aurait du mal à dire son vote dans un duel face à Marine Le Pen (Public Sénat) : préparer une réponse explicite sur ce cas de second tour. Le porte-parole de Retailleau relativise sa progression : « les sondages de novembre sont toujours démentis par les votes d'avril » (AFP, 4 novembre) ; s'appuyer sur des résultats d'hypothèses précises plutôt que sur une tendance."
+    "r": "Argument du vote utile contre lui, repris le 21 octobre par Éric Ciotti (UDR), qui appelle Lisnard et Retailleau à se rallier à Marine Le Pen (21News, 22 octobre). Travailler la notoriété et les ralliements d'élus plutôt que commenter les sondages. À l'inverse, Jean-François Copé lui reproche une ambiguïté envers le RN et Marc Fesneau (MoDem) veut l'exclure d'une primaire élargie (La Tribune Dimanche, 1er novembre) ; il répond ne gouverner ni avec les macronistes ni avec le RN (Entrevue, 2 novembre) : tenir cette ligne de façon constante. Le 24 novembre, Édouard Philippe lui reproche à son tour de ne pas « trancher » face à l'extrême droite et estime qu'il aurait du mal à dire son vote dans un duel face à Marine Le Pen (Public Sénat) : préparer une réponse explicite sur ce cas de second tour. Le porte-parole de Retailleau relativise sa progression : « les sondages de novembre sont toujours démentis par les votes d'avril » (AFP, 4 novembre) ; s'appuyer sur des résultats d'hypothèses précises plutôt que sur une tendance. Le 17 décembre, François Bayrou (MoDem) le qualifie d'« ultra » qui « veut renverser le modèle français » (titre de BFMTV) : répondre sur le fond des réformes plutôt que sur l'étiquette."
    },
    {
     "p": "Réponse sur le 17 octobre 1961 (LCI, 19 octobre)",
@@ -7118,6 +7125,26 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-18",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote relevée depuis l'enquête Ifop-Fiducial du 14-16 décembre (agrégateurs et presse consultés le 18 décembre). L'étude du Monde sur l'image du RN porte sur l'image d'un parti, pas sur le vote : non intégrée."
+  },
+  {
+   "d": "2026-12-18",
+   "c": "Lisnard",
+   "t": "Statut complété : soutien d'Olivier Galzi, maire d'Avignon, qui appelle au retrait des candidats sans dynamique ; rattachement financier d'une douzaine de parlementaires via l'UDECI (environ 448 800 €, Public Sénat) ; Renaud Muselier salue sa dynamique sans soutenir de candidat et demande le retrait de Bruno Retailleau et de Gabriel Attal (titre de BFMTV). Aucune mesure nouvelle : l'article de franceinfo sur la suppression des ARS reprend une position déjà recensée. Notes d'axes inchangées. Non lus, non intégrés : Valeurs actuelles (électorat, réseaux à Cannes), L'Humanité, L'Express, franceinfo (vérification sur les propos d'Étienne Blanc)."
+  },
+  {
+   "d": "2026-12-18",
+   "c": "Candidats",
+   "t": "Jean-Luc Mélenchon : volet outre-mer précisé (2 Md€ par an, eau d'intérêt national, plafond de 25 % des parts de marché de la distribution, contrôle des billets d'avion ; Outremers 360). Raphaël Glucksmann à Florange le 17 décembre, sans mesure nouvelle relevée (articles non lisibles). Bernard Cazeneuve doit officialiser ce 18 décembre son soutien à Raphaël Glucksmann : statut inchangé tant que ce n'est pas fait. François Bayrou relaxé en appel le 17 décembre ; il n'est pas candidat recensé."
+  },
+  {
+   "d": "2026-12-18",
+   "c": "Communication",
+   "t": "Vulnérabilités : critique de François Bayrou (« ultra », titre de BFMTV, 17 décembre) ajoutée. Argumentaire, segments et fiches de ralliement inchangés (aucune position de fond modifiée, aucun nouveau sondage)."
+  },
   {
    "d": "2026-12-17",
    "c": "Sondages",
