@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "THEMES": [
   {
    "k": "eco",
@@ -1477,6 +1477,11 @@ window.DATA={
      "Toute l'Europe, « L'Europe puissante de Raphaël Glucksmann »",
      "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
      "2026-12-08"
+    ],
+    "lib19": [
+     "Libération, « Raphaël Glucksmann détaille son projet institutionnel au Grand Continent » (titre, article non lu)",
+     "https://www.liberation.fr/politique/proportionnelle-par-scrutin-regional-saut-federal-europeen-raphael-glucksmann-detaille-son-projet-institutionnel-au-grand-continent-20261219_Q7JUY3H4MNDOHF47PQOECBWFIQ/",
+     "2026-12-19"
     ]
    },
    "src": {
@@ -1512,7 +1517,8 @@ window.DATA={
     ],
     "eur": [
      "lcp1",
-     "te08"
+     "te08",
+     "lib19"
     ],
     "etr": [
      "lcp2",
@@ -1543,7 +1549,8 @@ window.DATA={
      "go07",
      "dat10",
      "en06",
-     "ap10"
+     "ap10",
+     "lib19"
     ],
     "num": [
      "ely"
@@ -1582,7 +1589,8 @@ window.DATA={
     ],
     "eur": [
      "[D] suppression du droit de veto ; plan de souveraineté européenne",
-     "[D] préférence européenne dans la commande publique et « Buy European Act » ; réaction plus rapide contre les importations massives (quotas, droits de douane) ; mesures miroirs dans les accords commerciaux ; grand emprunt commun (synthèse de Toute l'Europe, 8 décembre)"
+     "[D] préférence européenne dans la commande publique et « Buy European Act » ; réaction plus rapide contre les importations massives (quotas, droits de douane) ; mesures miroirs dans les accords commerciaux ; grand emprunt commun (synthèse de Toute l'Europe, 8 décembre)",
+     "[D] selon le titre de Libération (19 décembre, article non lu), défend dans un entretien au Grand Continent un « saut fédéral européen », sans détail vérifié"
     ],
     "etr": [
      "[D] aide renforcée à l'Ukraine par la saisie des avoirs russes",
@@ -1613,7 +1621,8 @@ window.DATA={
      "[D] au grand oral de l'Association de la presse présidentielle (7 décembre), promet l'ouverture des déplacements présidentiels à tous les médias et le retour de conférences de presse régulières à l'Élysée",
      "[D] favorable à un changement des dates du scrutin, fixées aux 18 avril et 2 mai 2027 ; seules les 11 et 25 avril pourraient les remplacer (LCP, 10 décembre, arguments non détaillés)",
      "[D] proportionnelle instaurée avant de dissoudre l'Assemblée ; suppression du 49.3 et vote de confiance obligatoire ; référendum d'initiative citoyenne généralisé (meeting de Paris, 6 décembre)",
-     "[D] motion de censure « constructive » ; suppression des articles 16 et 40 ; convention citoyenne préparant une Constituante ; nouvelle loi de décentralisation, loi pluriannuelle de finances locales et pouvoir fiscal local renforcé (Acteurs publics, 10 décembre)"
+     "[D] motion de censure « constructive » ; suppression des articles 16 et 40 ; convention citoyenne préparant une Constituante ; nouvelle loi de décentralisation, loi pluriannuelle de finances locales et pouvoir fiscal local renforcé (Acteurs publics, 10 décembre)",
+     "[D] selon le titre de Libération (19 décembre, article non lu), détaille au Grand Continent son projet institutionnel, dont une proportionnelle par scrutin régional"
     ],
     "num": [
      "[D] « Airbus du numérique » européen (à vérifier)"
@@ -2999,7 +3008,7 @@ window.DATA={
    "n": "David Lisnard",
    "p": "Nouvelle Énergie",
    "b": "d",
-   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026) ; meeting de Lyon (Eurexpo, Chassieu) tenu le 13/12/2026 devant environ 15 000 personnes selon les organisateurs, avec une dizaine de sénateurs (Public Sénat) ; Nouvelle Énergie revendique 200 000 adhérents (chiffre du parti, non vérifié) ; Jean-Luc Mélenchon lui adresse un « 0/20 » depuis la Martinique (titres de BFMTV et Ouest-France, 14/12/2026) ; soutien du sénateur LR Alain Houpert annoncé le 09/12/2026 (HuffPost) ; Olivier Galzi, maire d'Avignon, le soutient (Parlons Politique, 08/12/2026) et appelle les candidats qui ne portent pas la dynamique à se retirer (titre de BFMTV, 17/12/2026) ; rattachement financier 2027 : une douzaine de parlementaires qui le soutiennent passent par l'UDECI, Nouvelle Énergie ne remplissant pas les critères, soit environ 448 800 € reversés selon un cadre du parti (Public Sénat, 17/12/2026) ; le sénateur Renaud Muselier, qui quitte Renaissance, salue sa dynamique sans soutenir de candidat (Public Sénat) et demande à Bruno Retailleau et Gabriel Attal de se retirer (titre de BFMTV, 17/12/2026) ; le 18/12/2026 sur Sud Radio, François-Xavier Bellamy, soutien de Bruno Retailleau, affirme que Retailleau et Lisnard ne seront pas concurrents au premier tour, sans dire lequel restera (Entrevue) ; le même jour, des porte-parole du RN, Sébastien Chenu et Charles Alloncle, jugent son programme « pas clair » et doutent d'une alliance (Ouest-France, direct)",
+   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026) ; meeting de Lyon (Eurexpo, Chassieu) tenu le 13/12/2026 devant environ 15 000 personnes selon les organisateurs, avec une dizaine de sénateurs (Public Sénat) ; Nouvelle Énergie revendique 200 000 adhérents (chiffre du parti, non vérifié) ; Jean-Luc Mélenchon lui adresse un « 0/20 » depuis la Martinique (titres de BFMTV et Ouest-France, 14/12/2026) ; soutien du sénateur LR Alain Houpert annoncé le 09/12/2026 (HuffPost) ; Olivier Galzi, maire d'Avignon, le soutient (Parlons Politique, 08/12/2026) et appelle les candidats qui ne portent pas la dynamique à se retirer (titre de BFMTV, 17/12/2026) ; rattachement financier 2027 : une douzaine de parlementaires qui le soutiennent passent par l'UDECI, Nouvelle Énergie ne remplissant pas les critères, soit environ 448 800 € reversés selon un cadre du parti (Public Sénat, 17/12/2026) ; le sénateur Renaud Muselier, qui quitte Renaissance, salue sa dynamique sans soutenir de candidat (Public Sénat) et demande à Bruno Retailleau et Gabriel Attal de se retirer (titre de BFMTV, 17/12/2026) ; le 18/12/2026 sur Sud Radio, François-Xavier Bellamy, soutien de Bruno Retailleau, affirme que Retailleau et Lisnard ne seront pas concurrents au premier tour, sans dire lequel restera (Entrevue) ; le même jour, des porte-parole du RN, Sébastien Chenu et Charles Alloncle, jugent son programme « pas clair » et doutent d'une alliance (Ouest-France, direct) ; le 19/12/2026, vif échange sur les réseaux sociaux avec François Bayrou, à qui il demande de « partir maintenant » (titre de CNews) ; François Bayrou l'accuse en retour de vouloir donner le « pouvoir » à « l'argent » (titres de BFMTV et franceinfo)",
    "pr": "Programme en ligne par thèmes ; discours de Bayeux (17/06/2026) ; programme officiel attendu en janvier 2027 selon son porte-parole (LCP, 10/12/2026)",
    "s": [
     5,
@@ -7123,7 +7132,7 @@ window.DATA={
    },
    {
     "p": "Score dans les sondages (14,5 à 18 % dans les enquêtes en cours lorsque Retailleau est aussi testé)",
-    "r": "Argument du vote utile contre lui, repris le 21 octobre par Éric Ciotti (UDR), qui appelle Lisnard et Retailleau à se rallier à Marine Le Pen (21News, 22 octobre). Travailler la notoriété et les ralliements d'élus plutôt que commenter les sondages. À l'inverse, Jean-François Copé lui reproche une ambiguïté envers le RN et Marc Fesneau (MoDem) veut l'exclure d'une primaire élargie (La Tribune Dimanche, 1er novembre) ; il répond ne gouverner ni avec les macronistes ni avec le RN (Entrevue, 2 novembre) : tenir cette ligne de façon constante. Le 24 novembre, Édouard Philippe lui reproche à son tour de ne pas « trancher » face à l'extrême droite et estime qu'il aurait du mal à dire son vote dans un duel face à Marine Le Pen (Public Sénat) : préparer une réponse explicite sur ce cas de second tour. Le porte-parole de Retailleau relativise sa progression : « les sondages de novembre sont toujours démentis par les votes d'avril » (AFP, 4 novembre) ; s'appuyer sur des résultats d'hypothèses précises plutôt que sur une tendance. Le 17 décembre, François Bayrou (MoDem) le qualifie d'« ultra » qui « veut renverser le modèle français » (titre de BFMTV) : répondre sur le fond des réformes plutôt que sur l'étiquette."
+    "r": "Argument du vote utile contre lui, repris le 21 octobre par Éric Ciotti (UDR), qui appelle Lisnard et Retailleau à se rallier à Marine Le Pen (21News, 22 octobre). Travailler la notoriété et les ralliements d'élus plutôt que commenter les sondages. À l'inverse, Jean-François Copé lui reproche une ambiguïté envers le RN et Marc Fesneau (MoDem) veut l'exclure d'une primaire élargie (La Tribune Dimanche, 1er novembre) ; il répond ne gouverner ni avec les macronistes ni avec le RN (Entrevue, 2 novembre) : tenir cette ligne de façon constante. Le 24 novembre, Édouard Philippe lui reproche à son tour de ne pas « trancher » face à l'extrême droite et estime qu'il aurait du mal à dire son vote dans un duel face à Marine Le Pen (Public Sénat) : préparer une réponse explicite sur ce cas de second tour. Le porte-parole de Retailleau relativise sa progression : « les sondages de novembre sont toujours démentis par les votes d'avril » (AFP, 4 novembre) ; s'appuyer sur des résultats d'hypothèses précises plutôt que sur une tendance. Le 17 décembre, François Bayrou (MoDem) le qualifie d'« ultra » qui « veut renverser le modèle français » (titre de BFMTV) : répondre sur le fond des réformes plutôt que sur l'étiquette. Le 19 décembre, après qu'il l'a invité à « partir maintenant » (titre de CNews), François Bayrou l'accuse de vouloir donner le « pouvoir » à « l'argent » (titre de BFMTV) ; le même jour, Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal, le juge « extrêmement ambigu » (titre de franceinfo) : éviter l'escalade personnelle et ramener l'échange sur le contenu des réformes, en particulier la santé et l'emploi public."
    },
    {
     "p": "Réponse sur le 17 octobre 1961 (LCI, 19 octobre)",
@@ -7168,6 +7177,26 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-20",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote relevée depuis l'enquête Ifop-Fiducial du 14-16 décembre (agrégateurs, PresiTracker2027 et presse consultés le 20 décembre). Non intégrés, car ils ne portent pas sur le vote : le baromètre Ipsos bva-CESI pour La Tribune Dimanche sur la satisfaction en cas de victoire de chaque candidat (titres de BFMTV, 20 décembre, chiffres non lus) et l'enquête du JDD sur la confiance des artisans et commerçants envers Marine Le Pen. Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix ou des motifs de changement d'avis."
+  },
+  {
+   "d": "2026-12-20",
+   "c": "Lisnard",
+   "t": "Aucune mesure nouvelle : les articles du 19 décembre de La Croix (déchéance de nationalité) et du JDD (sortie de l'Assurance maladie vers un assureur privé) décryptent des positions déjà recensées. Statut complété par l'échange du 19 décembre avec François Bayrou (titres de CNews, BFMTV et franceinfo). Notes d'axes inchangées. Non lus, non intégrés : L'Express (doutes de Bruno Retailleau sur sa dynamique), Le Monde (tribunes et analyses), Le JDD (campagnes de Philippe et Retailleau)."
+  },
+  {
+   "d": "2026-12-20",
+   "c": "Candidats",
+   "t": "Raphaël Glucksmann : entretien au Grand Continent sur son projet institutionnel (proportionnelle par scrutin régional, « saut fédéral européen »), ajouté d'après le titre de Libération, article non lu. Non intégrés faute de mesure nouvelle lisible : réunion publique d'Édouard Philippe à Templeuve-en-Pévèle et propos sur l'école (vidéos BFMTV), banquet de Noël de Marine Le Pen à Colmar, déplacement de Dominique de Villepin en Martinique. Aucune candidature, aucun retrait ni ralliement nouveau relevé."
+  },
+  {
+   "d": "2026-12-20",
+   "c": "Communication",
+   "t": "Vulnérabilités : riposte de François Bayrou (« pouvoir » à « l'argent ») et critique d'Agnès Pannier-Runacher (« extrêmement ambigu »), 19 décembre, ajoutées. Argumentaire, segments et fiches de ralliement inchangés (aucune position de fond modifiée) ; ordre Retailleau/Lisnard dans les sondages inchangé (aucune nouvelle enquête)."
+  },
   {
    "d": "2026-12-19",
    "c": "Sondages",
