@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "THEMES": [
   {
    "k": "eco",
@@ -535,6 +535,11 @@ window.DATA={
      "Outremers 360, « Présidentielle 2027 : LFI souhaite faire des dits outre-mer les avant-postes du progrès humain »",
      "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-lfi-souhaite-faire-des-dits-outre-mer-les-avant-postes-du-progres-humain",
      "2026-12-13"
+    ],
+    "lcp20": [
+     "LCP, « Faut-il faire payer davantage les retraités les plus aisés ? »",
+     "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+     "2026-12-20"
     ]
    },
    "src": {
@@ -558,7 +563,8 @@ window.DATA={
     "ret": [
      "lcp",
      "ps",
-     "psr16"
+     "psr16",
+     "lcp20"
     ],
     "edu": [
      "mon"
@@ -629,7 +635,8 @@ window.DATA={
     "ret": [
      "[P] abrogation de la dernière réforme et retour à 62 ans, puis à terme retraite à 60 ans à taux plein pour 40 annuités ; fin des avantages fiscaux de la capitalisation",
      "[D] 62 ans d'abord, puis 60 ans",
-     "[D] relèvement des petites pensions au niveau du SMIC et maintien de la répartition (débat des Restos du Cœur, 16 novembre)"
+     "[D] relèvement des petites pensions au niveau du SMIC et maintien de la répartition (débat des Restos du Cœur, 16 novembre)",
+     "[D] accepte une contribution plus forte des retraités aisés si « les petites retraites ne sont pas taxées » (réseaux sociaux, décembre)"
     ],
     "edu": [
      "[P] recrutements massifs dans l'Éducation nationale (à vérifier)"
@@ -1494,6 +1501,11 @@ window.DATA={
      "Libération, « Raphaël Glucksmann détaille son projet institutionnel au Grand Continent » (titre, article non lu)",
      "https://www.liberation.fr/politique/proportionnelle-par-scrutin-regional-saut-federal-europeen-raphael-glucksmann-detaille-son-projet-institutionnel-au-grand-continent-20261219_Q7JUY3H4MNDOHF47PQOECBWFIQ/",
      "2026-12-19"
+    ],
+    "lcp20": [
+     "LCP, « Faut-il faire payer davantage les retraités les plus aisés ? »",
+     "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+     "2026-12-20"
     ]
    },
    "src": {
@@ -1517,7 +1529,8 @@ window.DATA={
     ],
     "ret": [
      "lcp2",
-     "psr16"
+     "psr16",
+     "lcp20"
     ],
     "edu": [
      "psg",
@@ -1589,7 +1602,8 @@ window.DATA={
     ],
     "ret": [
      "[D] retour à 62 ans, départ modulé selon l'espérance de vie en bonne santé",
-     "[D] maintien de la retraite par répartition ; revalorisation des petites pensions au-delà de l'inflation et meilleure prise en compte des carrières hachées, notamment des femmes (débat des Restos du Cœur, 16 novembre)"
+     "[D] maintien de la retraite par répartition ; revalorisation des petites pensions au-delà de l'inflation et meilleure prise en compte des carrières hachées, notamment des femmes (débat des Restos du Cœur, 16 novembre)",
+     "[D] les retraités les plus aisés « devront contribuer à la solidarité nationale », sans seuil ni chiffrage (meeting de Paris, 6 décembre)"
     ],
     "edu": [
      "[D] loi de programmation sur 5 ans ; hausse des salaires enseignants ; mixité imposée au privé",
@@ -3038,7 +3052,7 @@ window.DATA={
    "n": "David Lisnard",
    "p": "Nouvelle Énergie",
    "b": "d",
-   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026) ; meeting de Lyon (Eurexpo, Chassieu) tenu le 13/12/2026 devant environ 15 000 personnes selon les organisateurs, avec une dizaine de sénateurs (Public Sénat) ; Nouvelle Énergie revendique 200 000 adhérents (chiffre du parti, non vérifié) ; Jean-Luc Mélenchon lui adresse un « 0/20 » depuis la Martinique (titres de BFMTV et Ouest-France, 14/12/2026) ; soutien du sénateur LR Alain Houpert annoncé le 09/12/2026 (HuffPost) ; Olivier Galzi, maire d'Avignon, le soutient (Parlons Politique, 08/12/2026) et appelle les candidats qui ne portent pas la dynamique à se retirer (titre de BFMTV, 17/12/2026) ; rattachement financier 2027 : une douzaine de parlementaires qui le soutiennent passent par l'UDECI, Nouvelle Énergie ne remplissant pas les critères, soit environ 448 800 € reversés selon un cadre du parti (Public Sénat, 17/12/2026) ; le sénateur Renaud Muselier, qui quitte Renaissance, salue sa dynamique sans soutenir de candidat (Public Sénat) et demande à Bruno Retailleau et Gabriel Attal de se retirer (titre de BFMTV, 17/12/2026) ; le 18/12/2026 sur Sud Radio, François-Xavier Bellamy, soutien de Bruno Retailleau, affirme que Retailleau et Lisnard ne seront pas concurrents au premier tour, sans dire lequel restera (Entrevue) ; le même jour, des porte-parole du RN, Sébastien Chenu et Charles Alloncle, jugent son programme « pas clair » et doutent d'une alliance (Ouest-France, direct) ; le 19/12/2026, vif échange sur les réseaux sociaux avec François Bayrou, à qui il demande de « partir maintenant » (titre de CNews) ; François Bayrou l'accuse en retour de vouloir donner le « pouvoir » à « l'argent » (titres de BFMTV et franceinfo) ; le 20/12/2026, Hervé Marseille, président de l'UDI, n'exclut pas de le soutenir et évoque une « certaine forme de rupture qui plaît » (titres de Libération et BFMTV, articles non lus) ; François Bayrou dit refuser d'« abandonner le terrain » (titre de Libération, 20/12/2026)",
+   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026) ; meeting de Lyon (Eurexpo, Chassieu) tenu le 13/12/2026 devant environ 15 000 personnes selon les organisateurs, avec une dizaine de sénateurs (Public Sénat) ; Nouvelle Énergie revendique 200 000 adhérents (chiffre du parti, non vérifié) ; Jean-Luc Mélenchon lui adresse un « 0/20 » depuis la Martinique (titres de BFMTV et Ouest-France, 14/12/2026) ; soutien du sénateur LR Alain Houpert annoncé le 09/12/2026 (HuffPost) ; Olivier Galzi, maire d'Avignon, le soutient (Parlons Politique, 08/12/2026) et appelle les candidats qui ne portent pas la dynamique à se retirer (titre de BFMTV, 17/12/2026) ; rattachement financier 2027 : une douzaine de parlementaires qui le soutiennent passent par l'UDECI, Nouvelle Énergie ne remplissant pas les critères, soit environ 448 800 € reversés selon un cadre du parti (Public Sénat, 17/12/2026) ; le sénateur Renaud Muselier, qui quitte Renaissance, salue sa dynamique sans soutenir de candidat (Public Sénat) et demande à Bruno Retailleau et Gabriel Attal de se retirer (titre de BFMTV, 17/12/2026) ; le 18/12/2026 sur Sud Radio, François-Xavier Bellamy, soutien de Bruno Retailleau, affirme que Retailleau et Lisnard ne seront pas concurrents au premier tour, sans dire lequel restera (Entrevue) ; le même jour, des porte-parole du RN, Sébastien Chenu et Charles Alloncle, jugent son programme « pas clair » et doutent d'une alliance (Ouest-France, direct) ; le 19/12/2026, vif échange sur les réseaux sociaux avec François Bayrou, à qui il demande de « partir maintenant » (titre de CNews) ; François Bayrou l'accuse en retour de vouloir donner le « pouvoir » à « l'argent » (titres de BFMTV et franceinfo) ; le 20/12/2026, Hervé Marseille, président de l'UDI, n'exclut pas de le soutenir et évoque une « certaine forme de rupture qui plaît » (titres de Libération et BFMTV, articles non lus) ; François Bayrou dit refuser d'« abandonner le terrain » (titre de Libération, 20/12/2026) ; le 22/12/2026 sur LCI, Bruno Le Maire, qui renonce à se présenter, salue sa candidature et partage son diagnostic (« changer de modèle ») sans le soutenir formellement, tout en critiquant plusieurs propositions (Europe 1, 22/12/2026) ; l'humoriste Patrick Sébastien lui exprime son soutien lors d'un direct sur les réseaux sociaux (Europe 1, 22/12/2026) ; le même jour sur BFMTV, Charles Alloncle (porte-parole de la campagne de Marine Le Pen) lui demande un débat et le détail de ses économies (PolitiqueMatin)",
    "pr": "Programme en ligne par thèmes ; discours de Bayeux (17/06/2026) ; programme officiel attendu en janvier 2027 selon son porte-parole (LCP, 10/12/2026)",
    "s": [
     5,
@@ -7206,15 +7220,39 @@ window.DATA={
    },
    {
     "p": "Programme jugé « pas clair » puis « impraticable » par le RN",
-    "r": "Sébastien Chenu (RN) le juge « pas clair » le 18 décembre (Ouest-France, direct). Le 21 décembre, Laurent Jacobelli (RN) le trouve « un peu impraticable » (titre de BFMTV) et Le JDD décrit une offensive du RN qui le présente en « Macron bis » « ultralibéral » (titre, article non lu). Le programme officiel est attendu en janvier : publier vite les mécanismes, le calendrier et les conditions de mise en œuvre annoncés pour ce mois-là, et répondre à l'étiquette par le contenu des réformes."
+    "r": "Sébastien Chenu (RN) le juge « pas clair » le 18 décembre (Ouest-France, direct). Le 21 décembre, Laurent Jacobelli (RN) le trouve « un peu impraticable » (titre de BFMTV) et Le JDD décrit une offensive du RN qui le présente en « Macron bis » « ultralibéral » (titre, article non lu). Le 22 décembre sur BFMTV, Charles Alloncle, porte-parole de la campagne de Marine Le Pen, lui demande un débat et le détail des économies promises (PolitiqueMatin). Le programme officiel est attendu en janvier : publier vite les mécanismes, le calendrier et les conditions de mise en œuvre annoncés pour ce mois-là, et répondre à l'étiquette par le contenu des réformes."
    },
    {
     "p": "Mise en garde d'Édouard Philippe contre la tentation de « tout casser »",
     "r": "Le 19 décembre dans le Nord, Édouard Philippe revendique de « nombreuses » différences avec Lisnard et dit vouloir conserver l'école et la Sécurité sociale (Ouest-France). Répondre par les mécanismes déjà annoncés : assureur à but non lucratif tenu d'accepter tous les patients, objectifs et calendrier de la réforme scolaire."
+   },
+   {
+    "p": "Réserves de Bruno Le Maire",
+    "r": "Le 22 décembre sur LCI, Bruno Le Maire, qui renonce à être candidat, partage le diagnostic de Lisnard mais juge plusieurs propositions « pas les bonnes » : absence de l'Europe, éducation, Sécurité sociale, discours « anti-élite », et demande « aucune ambiguïté » face à l'extrême droite (Europe 1). Valoriser l'accord sur le diagnostic sans en faire un ralliement, préciser le volet européen du programme attendu en janvier et redire la ligne déjà tenue (ni gouvernement avec le RN, ni avec les macronistes)."
    }
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-23",
+   "c": "Communication",
+   "t": "Vulnérabilités : demande de débat et de chiffrage des économies par Charles Alloncle (BFMTV, 22 décembre) ajoutée à la critique du RN ; nouvelle entrée sur les réserves de Bruno Le Maire (Europe, éducation, Sécurité sociale, discours « anti-élite »). Argumentaire, segments, fiches de ralliement et champ « réalité » inchangés (aucune position de fond de Lisnard modifiée, aucune nouvelle enquête)."
+  },
+  {
+   "d": "2026-12-23",
+   "c": "Candidats",
+   "t": "Bruno Le Maire, non recensé comme candidat, annonce sur LCI qu'il ne se présentera pas (Europe 1, 22 décembre). Retraites : Jean-Luc Mélenchon accepte une contribution plus forte des retraités aisés à condition d'épargner les petites retraites, Raphaël Glucksmann veut les faire contribuer sans seuil ni chiffrage (LCP, 20 décembre). Dates du scrutin : toujours aucune décision publiée (11-25 avril envisagés, calendrier actuel 18 avril-2 mai). Aucune autre candidature, aucun retrait ni ralliement nouveau."
+  },
+  {
+   "d": "2026-12-23",
+   "c": "Lisnard",
+   "t": "Aucune mesure nouvelle relevée. Statut complété : Bruno Le Maire salue sa candidature et partage son diagnostic sans soutien formel, avec des réserves ; soutien de Patrick Sébastien (Europe 1, 22 décembre) ; Charles Alloncle (campagne de Marine Le Pen) lui demande un débat (PolitiqueMatin, 22 décembre). Notes d'axes inchangées."
+  },
+  {
+   "d": "2026-12-23",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis l'enquête Toluna Harris Interactive des 15-17 décembre (presse, agrégateurs et Wikipédia consultés le 23 décembre). Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix ou des motifs de changement d'avis."
+  },
   {
    "d": "2026-12-22",
    "c": "Communication",
