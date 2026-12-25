@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "THEMES": [
   {
    "k": "eco",
@@ -7307,6 +7307,11 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-25",
+   "c": "Veille",
+   "t": "Aucun changement significatif. Aucune mesure nouvelle de David Lisnard ni des autres candidats suivis, aucune candidature, aucun retrait ni ralliement nouveau relevé les 24 et 25 décembre. Aucune nouvelle enquête d'intentions de vote depuis Toluna Harris Interactive (15-17 décembre) ; aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix ou des motifs de changement d'avis. Onglet Communication et argumentaire inchangés."
+  },
   {
    "d": "2026-12-24",
    "c": "Communication",
