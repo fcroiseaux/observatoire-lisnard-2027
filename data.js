@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "THEMES": [
   {
    "k": "eco",
@@ -391,7 +391,7 @@ window.DATA={
    "n": "Jean-Luc Mélenchon",
    "p": "La France insoumise",
    "b": "g",
-   "st": "Déclaré le 03/05/2026",
+   "st": "Déclaré le 03/05/2026 ; annonce le 25/12/2026 sur X avoir atteint 550 000 parrainages citoyens (21 News, 25/12/2026) ; La France insoumise évalue entre 1,4 et 2 millions d'euros le surcoût de campagne lié à l'avancée des dates du scrutin (titres de BFMTV et franceinfo, 24/12/2026, articles non lus)",
    "pr": "« L'Avenir en commun », 5e édition (livre, 06/11/2026) : 1 069 mesures, dont 238 nouvelles et 118 modifiées ; présentée au Bourget le 07/11/2026",
    "s": [
     -4.5,
@@ -1246,7 +1246,7 @@ window.DATA={
    "n": "Delphine Batho",
    "p": "Génération Écologie",
    "b": "g",
-   "st": "Investie le 06/06/2026",
+   "st": "Investie le 06/06/2026 ; se présente le 24/12/2026 comme « la seule candidate » écologiste depuis le ralliement de Marine Tondelier à Jean-Luc Mélenchon, refuse de choisir entre La France insoumise et Raphaël Glucksmann et dit que ses parrainages « avancent pas mal », sans chiffre (AFP, via Bourse Direct)",
    "pr": "Pas de programme ; livre (juin 2026)",
    "s": [
     -3,
@@ -1295,6 +1295,11 @@ window.DATA={
      "Objectif Sud, entretien",
      "https://www.objectifsud.fr/environnement/linterview-delphine-batho-nous-sommes-dans-une-situation-dinsecurite-climatique-qui-nous-concerne-tous-164678.php",
      "2026-05-29"
+    ],
+    "bd24": [
+     "Bourse Direct (AFP), « Batho assure que ses parrainages avancent pas mal »",
+     "https://www.boursedirect.fr/fr/actualites/categorie/politique/seule-candidate-ecologiste-batho-assure-que-ses-parrainages-avancent-pas-mal-afp-3015994aafa0cf137716f90ffa9eb32798f50a2d",
+     "2026-12-24"
     ]
    },
    "src": {
@@ -1333,7 +1338,8 @@ window.DATA={
     ],
     "ecol": [
      "os",
-     "mv"
+     "mv",
+     "bd24"
     ],
     "inst": [
      "mv"
@@ -1375,7 +1381,8 @@ window.DATA={
     ],
     "ecol": [
      "[D] plan national d'isolation ; maintien du Fonds vert et de l'ADEME",
-     "[H] contre la loi d'accélération du nucléaire"
+     "[H] contre la loi d'accélération du nucléaire",
+     "[D] première mesure si elle est élue : interdiction des pesticides cancérogènes ; prône une « décroissance différenciée », présentée comme réponse à la vie chère (AFP, 24 décembre)"
     ],
     "inst": [
      "[H] VIe République, suppression du 49.3"
@@ -5010,7 +5017,7 @@ window.DATA={
    "n": "Teddy Riner",
    "p": "Sans étiquette",
    "b": "div",
-   "st": "Déclaré le 09/11/2026 (vidéo sur les réseaux sociaux et entretien au Parisien) ; assure le 29/11/2026 au 20 h de France 2 qu'il ira « au bout » de sa candidature et dit disposer d'une centaine de parrainages (titres de BFMTV et 20 Minutes, articles non lus)",
+   "st": "Déclaré le 09/11/2026 (vidéo sur les réseaux sociaux et entretien au Parisien) ; assure le 29/11/2026 au 20 h de France 2 qu'il ira « au bout » de sa candidature et dit disposer d'une centaine de parrainages (titres de BFMTV et 20 Minutes, articles non lus) ; premier meeting de campagne en Guadeloupe le 26/12/2026 (titre de BFMTV, article non lu)",
    "pr": "Pas de programme ; son conseiller Philippe Veran annonce un programme de 585 propositions, non publié (LCP, 13/11/2026)",
    "S": {
     "yh13": [
@@ -7307,6 +7314,21 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-26",
+   "c": "Candidats",
+   "t": "Delphine Batho (AFP, 24 décembre) : interdiction des pesticides cancérogènes comme première mesure, « décroissance différenciée » contre la vie chère ; refuse de choisir entre La France insoumise et Raphaël Glucksmann. Jean-Luc Mélenchon annonce 550 000 parrainages citoyens (25 décembre) ; LFI chiffre à 1,4-2 M€ le surcoût lié au changement de dates. Teddy Riner tient son premier meeting en Guadeloupe le 26 décembre. Vœux de Noël des candidats sans mesure nouvelle ; vidéo de vœux de François Hollande aux allures de clip de campagne, sans déclaration de candidature (non recensé). Aucune candidature, aucun retrait ni ralliement nouveau. Non lus : Le Monde (Bercy et le déficit ; entourage de Marine Le Pen), franceinfo (entourage de David Lisnard), La Croix (racines judéo-chrétiennes, position de Bruno Retailleau déjà recensée)."
+  },
+  {
+   "d": "2026-12-26",
+   "c": "Lisnard",
+   "t": "Aucune mesure nouvelle relevée : vœux de Noël sans proposition (21 News, 25 décembre) ; un courrier des lecteurs d'Ouest-France (25 décembre) commente son projet de provinces, déjà recensé. Notes d'axes inchangées."
+  },
+  {
+   "d": "2026-12-26",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis Toluna Harris Interactive (15-17 décembre). Un sondage de popularité à gauche (titre de Valeurs actuelles, 25 décembre, article non lisible) et un baromètre des réseaux sociaux de BFMTV, qui ne sont pas des intentions de vote, ne sont pas intégrés. Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix ou des motifs de changement d'avis. Onglet Communication et argumentaire inchangés."
+  },
   {
    "d": "2026-12-25",
    "c": "Veille",
