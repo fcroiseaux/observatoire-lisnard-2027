@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "THEMES": [
   {
    "k": "eco",
@@ -3480,6 +3480,11 @@ window.DATA={
      "Entrevue, F.-X. Bellamy sur Sud Radio",
      "https://entrevue.fr/presidentielle-2027/presidentielle-bellamy-assure-que-retailleau-et-lisnard-ne-saffronteront/",
      "2026-12-18"
+    ],
+    "mn24": [
+     "20 Minutes (Yahoo Actualités), expulsion des HLM",
+     "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-david-lisnard-confirme-120334704.html",
+     "2026-12-24"
     ]
    },
    "src": {
@@ -3594,7 +3599,8 @@ window.DATA={
      "bd10",
      "en13",
      "sl13",
-     "lcp14"
+     "lcp14",
+     "mn24"
     ],
     "ecol": [
      "vt",
@@ -3754,7 +3760,8 @@ window.DATA={
      "[D] location provisoire de places de prison dans un pays étranger disposant de places libres ; création d'établissements pour les primo-délinquants ; contreparties fiscales pour les communes qui accueillent une prison (L'Heure de vérité, France 2, 10 décembre, selon l'AFP)",
      "[D] redit vouloir rétablir les peines planchers, abaisser la majorité pénale à 16 ans et rendre effective l'exécution des peines de prison ferme (meeting de Lyon, 13 décembre)",
      "[D] selon un agrégateur reprenant LCP et L'Express : référendum sur la justice pénale des mineurs, extension de la déchéance de nationalité aux auteurs de crimes et délits, lutte contre l'incivisme érigée en « grande cause nationale » (meeting de Lyon, 13 décembre)",
-     "[D] construction de 20 000 places de prison (30 000 selon un titre de BFMTV du 27 novembre) ; doublement des effectifs des juridictions correctionnelles ; excuse de minorité pouvant être écartée dès 13 ans pour les crimes les plus graves ; vidéo-analyse par IA et drones (meeting de Lyon, 13 décembre, selon LCP)"
+     "[D] construction de 20 000 places de prison (30 000 selon un titre de BFMTV du 27 novembre) ; doublement des effectifs des juridictions correctionnelles ; excuse de minorité pouvant être écartée dès 13 ans pour les crimes les plus graves ; vidéo-analyse par IA et drones (meeting de Lyon, 13 décembre, selon LCP)",
+     "[D] confirme vouloir retirer leur logement social aux familles qui hébergent un délinquant (trafiquants, récidivistes, auteurs d'agressions), mesure qu'il présente comme « sociale » ; modalités et portée nationale non précisées dans l'article (direct sur sa chaîne YouTube, 22 décembre, selon 20 Minutes)"
     ],
     "ecol": [
      "[P] réacteurs prolongés, nouveaux EPR, petits réacteurs",
@@ -5017,8 +5024,8 @@ window.DATA={
    "n": "Teddy Riner",
    "p": "Sans étiquette",
    "b": "div",
-   "st": "Déclaré le 09/11/2026 (vidéo sur les réseaux sociaux et entretien au Parisien) ; assure le 29/11/2026 au 20 h de France 2 qu'il ira « au bout » de sa candidature et dit disposer d'une centaine de parrainages (titres de BFMTV et 20 Minutes, articles non lus) ; premier meeting de campagne en Guadeloupe le 26/12/2026 (titre de BFMTV, article non lu)",
-   "pr": "Pas de programme ; son conseiller Philippe Veran annonce un programme de 585 propositions, non publié (LCP, 13/11/2026)",
+   "st": "Déclaré le 09/11/2026 (vidéo sur les réseaux sociaux et entretien au Parisien) ; assure le 29/11/2026 au 20 h de France 2 qu'il ira « au bout » de sa candidature et dit disposer d'une centaine de parrainages (titres de BFMTV et 20 Minutes, articles non lus) ; premier meeting de campagne tenu en Guadeloupe le 26/12/2026, où il défend sa candidature (titres de BFMTV, 27/12/2026, articles non lus) ; BFMTV le dit « en baisse dans les sondages » (titre, 26/12/2026, non lu)",
+   "pr": "Pas de programme complet ; dix engagements prioritaires sur son site « La France qu'on veut » et « Pacte jeunesse industrie » présenté à Toulouse le 16/12/2026 (RCI, 26/12/2026) ; son conseiller Philippe Veran annonce un programme de 585 propositions, non publié (LCP, 13/11/2026)",
    "S": {
     "yh13": [
      "AFP (Yahoo Actualités), premier déplacement de campagne",
@@ -5039,6 +5046,11 @@ window.DATA={
      "Reuters (Boursorama), point sur les candidatures",
      "https://www.boursorama.com/actualite-economique/actualites/france-le-pen-et-melenchon-s-installent-dans-la-course-a-l-elysee-embouteillage-a-leur-suite-bb903935e024d11a3fac476d27885ecb",
      "2026-11-09"
+    ],
+    "rci26": [
+     "RCI, propositions et visite en Guadeloupe",
+     "https://rci.fm/guadeloupe/infos/Politique/Presidentielle-2027-Teddy-Riner-en-Guadeloupe-ses-propositions-et-le-deroule-de-sa",
+     "2026-12-26"
     ]
    },
    "src": {
@@ -5046,10 +5058,12 @@ window.DATA={
      "fj"
     ],
     "ent": [
-     "fj"
+     "fj",
+     "rci26"
     ],
     "fin": [
-     "fj"
+     "fj",
+     "rci26"
     ],
     "ret": [
      "a"
@@ -5061,21 +5075,34 @@ window.DATA={
      "rt"
     ],
     "san": [
-     "yh13"
+     "yh13",
+     "rci26"
+    ],
+    "fis": [
+     "rci26"
+    ],
+    "edu": [
+     "rci26"
+    ],
+    "sec": [
+     "rci26"
     ]
    },
    "t": {
     "san": [
-     "[D] fait de la santé une priorité ; premier déplacement de campagne le 13 novembre aux urgences pédiatriques de l'hôpital Delafontaine (Saint-Denis), à l'écoute des soignants, sans mesure détaillée"
+     "[D] fait de la santé une priorité ; premier déplacement de campagne le 13 novembre aux urgences pédiatriques de l'hôpital Delafontaine (Saint-Denis), à l'écoute des soignants, sans mesure détaillée",
+     "[D] lutte contre les déserts médicaux et réinvestissement dans l'hôpital, parmi les dix engagements prioritaires de son site « La France qu'on veut », sans chiffrage"
     ],
     "eco": [
      "[D] allègements de charges pour rapprocher le salaire net du brut"
     ],
     "ent": [
-     "[D] sortir du « carcan figé des 35 heures » sans les remettre en cause"
+     "[D] sortir du « carcan figé des 35 heures » sans les remettre en cause",
+     "[D] « Pacte jeunesse industrie » (Toulouse, 16 décembre) : simplification des normes, création d'entreprise facilitée, attirer les jeunes vers les métiers de l'industrie, sans chiffrage"
     ],
     "fin": [
-     "[D] « dépenser moins et réinjecter mieux », sans chiffrage"
+     "[D] « dépenser moins et réinjecter mieux », sans chiffrage",
+     "[D] réduire la dette publique (engagement prioritaire, sans chiffrage)"
     ],
     "ret": [
      "[D] réforme combinant répartition et incitation à la capitalisation"
@@ -5085,6 +5112,15 @@ window.DATA={
     ],
     "inst": [
      "[D] candidature sans étiquette, « ni de droite, ni de gauche »"
+    ],
+    "fis": [
+     "[D] « moins d'impôts de production » et réduction des cotisations patronales et salariales, dans le cadre du « Pacte jeunesse industrie », sans chiffrage"
+    ],
+    "edu": [
+     "[D] réinvestir dans l'éducation ; accès au sport et à la culture pour tous (engagements prioritaires, sans chiffrage)"
+    ],
+    "sec": [
+     "[D] renforcer les moyens de la sécurité et de la justice, sans précision"
     ]
    }
   },
@@ -6980,7 +7016,7 @@ window.DATA={
     "eur": "Rester dans l'UE en obtenant des dérogations sur l'asile et l'immigration, comme le Danemark, en révisant la CEDH et en affirmant la primauté du droit français, permet de reprendre la main sans le risque d'une sortie. Une Commission ramenée à l'exécution sous le contrôle des États, la subsidiarité, l'achèvement du marché unique et la préférence européenne pour l'industrie font de l'Europe un outil de puissance plutôt qu'une source de normes.",
     "etr": "Abroger l'accord franco-algérien de 1968, exiger des laissez-passer consulaires et sanctionner les pays qui refusent de reprendre leurs ressortissants font de la diplomatie un levier concret sur l'immigration. Une diplomatie sobre et réaliste soutient l'Ukraine sans faire de la France un belligérant, laisse aux Ukrainiens la négociation de la paix et exige de la Chine des réciprocités.",
     "imm": "Un plafond vérifiable de 100 000 titres de séjour par an avec une « green card » à la française, la fin du regroupement familial automatique, des prestations non contributives après dix ans de résidence régulière et le retour du délit de séjour irrégulier remplacent l'automaticité par le choix. Remplacer l'AME par une aide d'urgence, pouvoir soumettre l'immigration à référendum et ne sortir de la CEDH qu'en dernier recours tiennent l'objectif dans le cadre de l'État de droit, loin de toute « remigration ».",
-    "sec": "Un code pénal des mineurs, la majorité pénale à 16 ans, une excuse de minorité plafonnée et écartable dès 13 ans pour les crimes les plus graves et les peines planchers apportent une sanction rapide et visible à la délinquance telle qu'elle est aujourd'hui. Le doublement des effectifs des juridictions correctionnelles, 20 000 places de prison, des établissements dédiés aux primo-délinquants et des places louées à l'étranger donnent à la justice les moyens d'appliquer ses peines.",
+    "sec": "Un code pénal des mineurs, la majorité pénale à 16 ans, une excuse de minorité plafonnée et écartable dès 13 ans pour les crimes les plus graves et les peines planchers apportent une sanction rapide et visible à la délinquance telle qu'elle est aujourd'hui, et le retrait du logement social aux familles qui hébergent un trafiquant ou un récidiviste rappelle que la collectivité n'a pas à subventionner ceux qui s'en prennent aux autres. Le doublement des effectifs des juridictions correctionnelles, 20 000 places de prison, des établissements dédiés aux primo-délinquants et des places louées à l'étranger donnent à la justice les moyens d'appliquer ses peines.",
     "ecol": "Le nucléaire (réacteurs prolongés plutôt que fermés, nouveaux EPR, petits réacteurs), avec l'hydroélectricité, la géothermie et l'autoconsommation solaire, offre une électricité décarbonée et pilotable sans engager l'argent public dans un nouvel appel d'offres d'éolien en mer. Sortir le principe de précaution de la Constitution, supprimer le DPE, l'ADEME et les DREAL, mettre fin au ZAN et exiger la réciprocité environnementale dans le commerce permet d'innover et de construire au lieu de bloquer.",
     "inst": "Le référendum sur tous les sujets, y compris pour toute révision de la Constitution, et la subsidiarité inscrite dans celle-ci rendent la décision aux citoyens et au terrain, tandis que le septennat et une cinquantaine de provinces donnent du temps et de la proximité à l'action publique. Un gouvernement commando resserré, jugé sur ses 200 premiers jours, engage les réformes sans attendre, sur une ligne indépendante : ni avec les macronistes, ni avec le RN.",
     "num": "Produire l'IA en France avant de la réguler, avec une structure franco-européenne d'innovation sur le modèle de la DARPA et des transferts de technologie exigés des fournisseurs étrangers, c'est la voie pour ne pas dépendre des États-Unis et de la Chine. La transparence des algorithmes, l'étiquetage des contenus générés par IA, la réversibilité dans la commande publique et des apprentissages sans machine à l'école gardent l'humain et la souveraineté au centre."
@@ -7314,6 +7350,26 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-27",
+   "c": "Candidats",
+   "t": "Teddy Riner tient son premier meeting en Guadeloupe le 26 décembre ; positions ajoutées d'après RCI (26 décembre) : « Pacte jeunesse industrie » (normes simplifiées, baisse des impôts de production et des cotisations), déserts médicaux, hôpital, éducation, sécurité et justice, dette publique, sans chiffrage. Aucune candidature, aucun retrait ni ralliement nouveau. Non lus : Le Monde et BFMTV (meeting de Teddy Riner), L'Express (portrait d'Édouard Philippe), franceinfo (entourage de David Lisnard)."
+  },
+  {
+   "d": "2026-12-27",
+   "c": "Lisnard",
+   "t": "Sécurité : il confirme vouloir retirer leur logement social aux familles qui hébergent un délinquant, présentée comme une mesure « sociale » (direct YouTube du 22 décembre, rapporté par 20 Minutes le 24 décembre, omis jusqu'ici). Notes d'axes inchangées : la mesure prolonge des positions déjà recensées."
+  },
+  {
+   "d": "2026-12-27",
+   "c": "Communication",
+   "t": "Argumentaire, thème Sécurité et justice : ajout du retrait du logement social aux familles hébergeant un délinquant, nouvelle position de Lisnard. Segments, fiches de ralliement, champ « réalité » et vulnérabilités inchangés."
+  },
+  {
+   "d": "2026-12-27",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis Toluna Harris Interactive (15-17 décembre), selon les agrégateurs et PresiTracker2027 consultés le 27 décembre. Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix ou des motifs de changement d'avis. Le baromètre des réseaux sociaux de BFMTV (25 décembre) n'est pas une intention de vote : non intégré."
+  },
   {
    "d": "2026-12-26",
    "c": "Candidats",
