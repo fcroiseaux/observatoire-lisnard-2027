@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "THEMES": [
   {
    "k": "eco",
@@ -5024,7 +5024,7 @@ window.DATA={
    "n": "Teddy Riner",
    "p": "Sans étiquette",
    "b": "div",
-   "st": "Déclaré le 09/11/2026 (vidéo sur les réseaux sociaux et entretien au Parisien) ; assure le 29/11/2026 au 20 h de France 2 qu'il ira « au bout » de sa candidature et dit disposer d'une centaine de parrainages (titres de BFMTV et 20 Minutes, articles non lus) ; premier meeting de campagne tenu en Guadeloupe le 26/12/2026, où il défend sa candidature (titres de BFMTV, 27/12/2026, articles non lus) ; BFMTV le dit « en baisse dans les sondages » (titre, 26/12/2026, non lu)",
+   "st": "Déclaré le 09/11/2026 (vidéo sur les réseaux sociaux et entretien au Parisien) ; assure le 29/11/2026 au 20 h de France 2 qu'il ira « au bout » de sa candidature et dit disposer d'une centaine de parrainages (titres de BFMTV et 20 Minutes, articles non lus) ; premier meeting de campagne tenu aux Abymes (Guadeloupe) le 26/12/2026, où il défend sa candidature (Ouest-France, 27/12/2026) ; BFMTV le dit « en baisse dans les sondages » (titre, 26/12/2026, non lu)",
    "pr": "Pas de programme complet ; dix engagements prioritaires sur son site « La France qu'on veut » et « Pacte jeunesse industrie » présenté à Toulouse le 16/12/2026 (RCI, 26/12/2026) ; son conseiller Philippe Veran annonce un programme de 585 propositions, non publié (LCP, 13/11/2026)",
    "S": {
     "yh13": [
@@ -5051,6 +5051,11 @@ window.DATA={
      "RCI, propositions et visite en Guadeloupe",
      "https://rci.fm/guadeloupe/infos/Politique/Presidentielle-2027-Teddy-Riner-en-Guadeloupe-ses-propositions-et-le-deroule-de-sa",
      "2026-12-26"
+    ],
+    "of27": [
+     "Ouest-France, premier meeting en Guadeloupe",
+     "https://www.ouest-france.fr/elections/presidentielle/leau-est-un-bien-public-letat-doit-prendre-ses-responsabilites-teddy-riner-a-tenu-son-premier-meeting-de-campagne-en-guadeloupe-81a1cc86-01df-11f2-a58a-82dd8596aa49",
+     "2026-12-27"
     ]
    },
    "src": {
@@ -5082,10 +5087,14 @@ window.DATA={
      "rci26"
     ],
     "edu": [
-     "rci26"
+     "rci26",
+     "of27"
     ],
     "sec": [
      "rci26"
+    ],
+    "ecol": [
+     "of27"
     ]
    },
    "t": {
@@ -5117,10 +5126,14 @@ window.DATA={
      "[D] « moins d'impôts de production » et réduction des cotisations patronales et salariales, dans le cadre du « Pacte jeunesse industrie », sans chiffrage"
     ],
     "edu": [
-     "[D] réinvestir dans l'éducation ; accès au sport et à la culture pour tous (engagements prioritaires, sans chiffrage)"
+     "[D] réinvestir dans l'éducation ; accès au sport et à la culture pour tous (engagements prioritaires, sans chiffrage)",
+     "[D] priorité à la maîtrise des apprentissages fondamentaux, à la pratique physique et à la transmission des symboles républicains (meeting des Abymes, 26 décembre), sans chiffrage"
     ],
     "sec": [
      "[D] renforcer les moyens de la sécurité et de la justice, sans précision"
+    ],
+    "ecol": [
+     "[D] plan de l'eau sur cinq ans en Guadeloupe reposant sur un partenariat public-privé ; meilleur accompagnement des familles dans l'indemnisation liée au chlordécone (meeting des Abymes, 26 décembre), méthode et coût non détaillés"
     ]
    }
   },
@@ -5129,7 +5142,7 @@ window.DATA={
    "n": "Dominique de Villepin",
    "p": "La France humaniste",
    "b": "div",
-   "st": "Déclaré le 20/11/2026 (conférence de presse à Paris)",
+   "st": "Déclaré le 20/11/2026 (conférence de presse à Paris) ; le 27/12/2026, 120 personnalités, dont 29 maires, publient une tribune de soutien à sa candidature (titres de BFMTV et 20 Minutes, articles non lus)",
    "pr": "Pas de programme présidentiel ; texte « Big bang - la règle républicaine » (site du parti, 28/08/2026)",
    "S": {
     "a": [
@@ -7350,6 +7363,21 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-28",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis Toluna Harris Interactive (15-17 décembre), selon PresiTracker2027 et les agrégateurs consultés le 28 décembre. Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix ou des motifs de changement d'avis. Onglet Communication et argumentaire inchangés."
+  },
+  {
+   "d": "2026-12-28",
+   "c": "Candidats",
+   "t": "Teddy Riner : propositions de son meeting des Abymes (26 décembre) ajoutées d'après Ouest-France (plan de l'eau sur cinq ans en partenariat public-privé, indemnisation liée au chlordécone, apprentissages fondamentaux). Dominique de Villepin : tribune de soutien de 120 personnalités, dont 29 maires (27 décembre). Aucune candidature, aucun retrait ni ralliement nouveau. Non lus : BFMTV et franceinfo (Raphaël Glucksmann sur la Russie), 20 Minutes (Jean-Luc Mélenchon et Donald Trump), Le Monde (retraite par capitalisation de Marine Le Pen), BFMTV (Fabien Roussel sur Cuba)."
+  },
+  {
+   "d": "2026-12-28",
+   "c": "Lisnard",
+   "t": "Aucune mesure nouvelle relevée. Articles d'analyse non lus : L'Express (27 décembre) sur ses positions concernant Israël, dont son refus de reconnaître l'État palestinien, déjà recensé ; Le JDD (27 décembre) sur sa stratégie de ralliements ; éditorial BFMTV (28 décembre) sur une hypothétique alliance avec Sarah Knafo. Notes d'axes inchangées."
+  },
   {
    "d": "2026-12-27",
    "c": "Candidats",
