@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "THEMES": [
   {
    "k": "eco",
@@ -550,6 +550,11 @@ window.DATA={
      "Ouest-France, direct « Les dates de l'élection sont avancées »",
      "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-de-l-election-sont-avancees-les-francais-voteront-les-11-et-25-avril-8393151d-a7db-45e3-9e4b-7c72cbc202e8",
      "2026-12-23"
+    ],
+    "of28cu": [
+     "Ouest-France, réactions aux frappes américaines sur Cuba",
+     "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed",
+     "2026-12-28"
     ]
    },
    "src": {
@@ -594,7 +599,8 @@ window.DATA={
      "ely",
      "lcp",
      "qz11m",
-     "of27c"
+     "of27c",
+     "of28cu"
     ],
     "imm": [
      "bs"
@@ -671,7 +677,8 @@ window.DATA={
      "[P] reconnaissance de l'État de Palestine, arrêt des ventes d'armes à Israël (à vérifier)",
      "[P] souveraineté de l'État de Palestine sur les territoires occupés depuis 1967, avec étude d'autres voies dont un État binational ; en Ukraine, cessez-le-feu, retrait russe et garanties collectives",
      "[D] le 11 novembre, demande que la Russie évacue l'Ukraine et juge qu'aucune modification de frontières ne peut se faire sans consulter les populations concernées (AFP, d'après Quartz)",
-     "[D] selon le titre d'un article d'Ouest-France (27 novembre, non lu), ouvrirait « immédiatement » en cas de victoire des discussions avec la Chine, qu'il qualifie d'« alliée » (déplacement à Berlin)"
+     "[D] selon le titre d'un article d'Ouest-France (27 novembre, non lu), ouvrirait « immédiatement » en cas de victoire des discussions avec la Chine, qu'il qualifie d'« alliée » (déplacement à Berlin)",
+     "[D] après les frappes américaines sur Cuba (28 décembre), propose que la France saisisse l'ONU pour faire cesser l'attaque et isoler Donald Trump, et qu'une coalition de pays non alignés soit formée"
     ],
     "imm": [
      "[D] statut légal pour tous les travailleurs sans papiers ; régularisation accélérée des familles"
@@ -786,6 +793,11 @@ window.DATA={
      "BFMTV, F. Roussel : pas de fin aux investissements annoncés dans le nucléaire (titre de vidéo)",
      "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-moi-president-de-la-republique-je-ne-mettrai-pas-fin-aux-investissements-annonces-sur-le-nucleaire_VN-202612200204.html",
      "2026-12-20"
+    ],
+    "of28cu": [
+     "Ouest-France, réactions aux frappes américaines sur Cuba",
+     "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed",
+     "2026-12-28"
     ]
    },
    "src": {
@@ -824,7 +836,8 @@ window.DATA={
      "paix"
     ],
     "etr": [
-     "hu"
+     "hu",
+     "of28cu"
     ],
     "imm": [
      "sud"
@@ -878,7 +891,8 @@ window.DATA={
      "[P] Europe « à géométrie choisie »"
     ],
     "etr": [
-     "[D] cessez-le-feu et dialogue en Ukraine ; sanctions contre le gouvernement israélien"
+     "[D] cessez-le-feu et dialogue en Ukraine ; sanctions contre le gouvernement israélien",
+     "[D] après les frappes américaines sur Cuba (28 décembre), appelle la France à « agir immédiatement » ; le PCF appelle à un rassemblement de solidarité avec le peuple cubain"
     ],
     "imm": [
      "[H] régularisation des travailleurs sans papiers (2023)"
@@ -1533,6 +1547,11 @@ window.DATA={
      "LCP, « Faut-il faire payer davantage les retraités les plus aisés ? »",
      "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
      "2026-12-20"
+    ],
+    "of28cu": [
+     "Ouest-France, réactions aux frappes américaines sur Cuba",
+     "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed",
+     "2026-12-28"
     ]
    },
    "src": {
@@ -1574,7 +1593,8 @@ window.DATA={
     ],
     "etr": [
      "lcp2",
-     "te08"
+     "te08",
+     "of28cu"
     ],
     "imm": [
      "lcp1",
@@ -1647,7 +1667,8 @@ window.DATA={
     ],
     "etr": [
      "[D] aide renforcée à l'Ukraine par la saisie des avoirs russes",
-     "[D] aide militaire et financière à l'Ukraine renforcée, avec un bouclier antiaérien ; saisie de plus de 210 Md€ d'avoirs russes gelés (synthèse de Toute l'Europe, 8 décembre)"
+     "[D] aide militaire et financière à l'Ukraine renforcée, avec un bouclier antiaérien ; saisie de plus de 210 Md€ d'avoirs russes gelés (synthèse de Toute l'Europe, 8 décembre)",
+     "[D] après les frappes américaines sur Cuba (28 décembre), estime que la France et l'Europe doivent rejeter l'attaque « sans réserve » et défendre le droit international"
     ],
     "imm": [
      "[D] convention citoyenne sur l'immigration, propositions votées au Parlement",
@@ -2492,6 +2513,11 @@ window.DATA={
      "Ouest-France, « Édouard Philippe promet de « monter le son » »",
      "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-en-campagne-edouard-philippe-promet-de-monter-le-son-notamment-face-a-la-montee-de-david-lisnard-77c722f2-fc52-11f1-ac39-07ca3283b1bc",
      "2026-12-20"
+    ],
+    "of28cu": [
+     "Ouest-France, réactions aux frappes américaines sur Cuba",
+     "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed",
+     "2026-12-28"
     ]
    },
    "src": {
@@ -2539,7 +2565,8 @@ window.DATA={
     ],
     "etr": [
      "eun",
-     "pv1"
+     "pv1",
+     "of28cu"
     ],
     "imm": [
      "su",
@@ -2627,7 +2654,8 @@ window.DATA={
     ],
     "etr": [
      "[D] soutien à l'Ukraine ; désaccord avec le gouvernement israélien sur Gaza",
-     "[P] programme du 18 novembre : soutien constant à l'Ukraine"
+     "[P] programme du 18 novembre : soutien constant à l'Ukraine",
+     "[D] après les frappes américaines sur Cuba (28 décembre), veut que la France condamne fermement la frappe et saisisse le Conseil de sécurité de l'ONU ; critique un usage de la force sans mandat de l'ONU"
     ],
     "imm": [
      "[P] immigration divisée par deux ; suspension du regroupement familial ; dénonciation de l'accord de 1968",
@@ -3485,6 +3513,16 @@ window.DATA={
      "20 Minutes (Yahoo Actualités), expulsion des HLM",
      "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-david-lisnard-confirme-120334704.html",
      "2026-12-24"
+    ],
+    "of28gc": [
+     "Ouest-France (AFP), entretien au Grand Continent",
+     "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed",
+     "2026-12-28"
+    ],
+    "ox28gc": [
+     "Orange Actualités (6Médias avec L'Express), grandes annonces",
+     "https://actu.orange.fr/politique/presidentielle-2027-septennat-syndicat-de-la-magistrature-demission-les-grandes-annonces-de-david-lisnard-l-express-via-6medias-CNT000002ujrv5.html",
+     "2026-12-28"
     ]
    },
    "src": {
@@ -3600,7 +3638,8 @@ window.DATA={
      "en13",
      "sl13",
      "lcp14",
-     "mn24"
+     "mn24",
+     "of28gc"
     ],
     "ecol": [
      "vt",
@@ -3639,7 +3678,9 @@ window.DATA={
      "lcp14",
      "dat10",
      "rtl15",
-     "bo16"
+     "bo16",
+     "of28gc",
+     "ox28gc"
     ],
     "num": [
      "ba",
@@ -3761,7 +3802,8 @@ window.DATA={
      "[D] redit vouloir rétablir les peines planchers, abaisser la majorité pénale à 16 ans et rendre effective l'exécution des peines de prison ferme (meeting de Lyon, 13 décembre)",
      "[D] selon un agrégateur reprenant LCP et L'Express : référendum sur la justice pénale des mineurs, extension de la déchéance de nationalité aux auteurs de crimes et délits, lutte contre l'incivisme érigée en « grande cause nationale » (meeting de Lyon, 13 décembre)",
      "[D] construction de 20 000 places de prison (30 000 selon un titre de BFMTV du 27 novembre) ; doublement des effectifs des juridictions correctionnelles ; excuse de minorité pouvant être écartée dès 13 ans pour les crimes les plus graves ; vidéo-analyse par IA et drones (meeting de Lyon, 13 décembre, selon LCP)",
-     "[D] confirme vouloir retirer leur logement social aux familles qui hébergent un délinquant (trafiquants, récidivistes, auteurs d'agressions), mesure qu'il présente comme « sociale » ; modalités et portée nationale non précisées dans l'article (direct sur sa chaîne YouTube, 22 décembre, selon 20 Minutes)"
+     "[D] confirme vouloir retirer leur logement social aux familles qui hébergent un délinquant (trafiquants, récidivistes, auteurs d'agressions), mesure qu'il présente comme « sociale » ; modalités et portée nationale non précisées dans l'article (direct sur sa chaîne YouTube, 22 décembre, selon 20 Minutes)",
+     "[D] veut interdire le Syndicat de la magistrature, qu'il accuse de porter atteinte à la neutralité et à l'impartialité de la justice ; se dit favorable à la syndicalisation des magistrats dans d'autres organisations (entretien au Grand Continent, 28 décembre)"
     ],
     "ecol": [
      "[P] réacteurs prolongés, nouveaux EPR, petits réacteurs",
@@ -3800,7 +3842,9 @@ window.DATA={
      "[D] abaissement du seuil du référendum d'initiative partagée ; primauté de la souveraineté populaire sur la CEDH (meeting de Lyon, 13 décembre, selon LCP)",
      "[D] favorable à un changement des dates du scrutin, fixées aux 18 avril et 2 mai 2027 ; seules les 11 et 25 avril pourraient les remplacer (LCP, 10 décembre, arguments non détaillés)",
      "[D] sur RTL le 15 décembre, maintient sa confiance à son porte-parole Étienne Blanc, mis en cause pour des propos de 2021 sur le régime de Vichy, qu'il dit sortis de leur contexte ; condamne le pétainisme, « la honte de la nation française », et situe l'antisémitisme actuel « à l'extrême gauche »",
-     "[D] sur RTL le 15 décembre, dit à propos de Bruno Retailleau : « Nous avons vocation à gouverner ensemble » (AFP, 16 décembre)"
+     "[D] sur RTL le 15 décembre, dit à propos de Bruno Retailleau : « Nous avons vocation à gouverner ensemble » (AFP, 16 décembre)",
+     "[D] précise que le septennat serait renouvelable une fois ; dit qu'il gouvernerait largement par ordonnances dès l'été 2027 ; prévoit une révision de la Constitution par référendum pour que toute loi ordinaire puisse être soumise au référendum ; laisse entendre, sans le confirmer, qu'il pourrait démissionner faute de majorité absolue à l'Assemblée (entretien au Grand Continent, 28 décembre, selon l'AFP)",
+     "[D] écarte une interdiction générale du voile dans la rue mais veut l'interdire aux petites filles dans l'espace public ; en cas de nouveaux attentats islamistes, la loi pourrait interdire certaines tenues « manifestement politiques », comme l'abaya (entretien au Grand Continent, 28 décembre)"
     ],
     "num": [
      "[D] IA centrale pour la performance publique ; « produire l'IA avant de la réguler »",
@@ -4465,6 +4509,11 @@ window.DATA={
      "Ouest-France, direct « Les dates de l'élection sont avancées »",
      "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-de-l-election-sont-avancees-les-francais-voteront-les-11-et-25-avril-8393151d-a7db-45e3-9e4b-7c72cbc202e8",
      "2026-12-23"
+    ],
+    "of28cu": [
+     "Ouest-France, réactions aux frappes américaines sur Cuba",
+     "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed",
+     "2026-12-28"
     ]
    },
    "src": {
@@ -4509,7 +4558,8 @@ window.DATA={
     ],
     "etr": [
      "pm",
-     "lx17"
+     "lx17",
+     "of28cu"
     ],
     "imm": [
      "ha",
@@ -4576,7 +4626,8 @@ window.DATA={
     ],
     "etr": [
      "[D] aide à l'Ukraine maintenue 6 mois puis arrêtée",
-     "[D] communiqué du 16 novembre après une rencontre avec l'ambassadeur d'Ukraine : fin de l'aide financière française, mais maintien des dons de matériel, de l'aide humanitaire et des engagements pris, dont le prêt européen de 90 Md€ ; veut peser dans les négociations de paix"
+     "[D] communiqué du 16 novembre après une rencontre avec l'ambassadeur d'Ukraine : fin de l'aide financière française, mais maintien des dons de matériel, de l'aide humanitaire et des engagements pris, dont le prêt européen de 90 Md€ ; veut peser dans les négociations de paix",
+     "[D] après les frappes américaines sur Cuba (28 décembre), demande que la France les condamne sans attendre et protège les territoires français des Antilles ; ajoute que cette condamnation n'excuse pas le régime cubain"
     ],
     "imm": [
      "[D] référendum : restriction du droit du sol, priorité nationale",
@@ -5159,6 +5210,11 @@ window.DATA={
      "Public Sénat, « Ce qu'il faut retenir du grand oral des candidats sur la liberté d'informer »",
      "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer",
      "2026-12-07"
+    ],
+    "of28cu": [
+     "Ouest-France, réactions aux frappes américaines sur Cuba",
+     "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed",
+     "2026-12-28"
     ]
    },
    "src": {
@@ -5176,6 +5232,9 @@ window.DATA={
      "a",
      "a",
      "go07"
+    ],
+    "etr": [
+     "of28cu"
     ]
    },
    "t": {
@@ -5193,6 +5252,9 @@ window.DATA={
      "[D] veut une présidence « arbitre » et une « démocratie du consentement » (conventions citoyennes, conférences sociales)",
      "[D] écarte toute primaire de la droite et du centre",
      "[D] au grand oral de l'Association de la presse présidentielle (7 décembre), se dit défenseur du service public audiovisuel ; veut sortir de l'« hyperprésidence », rapprocher le bureau de presse de l'Élysée et multiplier les conférences de presse"
+    ],
+    "etr": [
+     "[D] juge les frappes américaines sur Cuba (28 décembre) une attaque unilatérale sans légalité ni légitimité"
     ]
    }
   },
@@ -7029,9 +7091,9 @@ window.DATA={
     "eur": "Rester dans l'UE en obtenant des dérogations sur l'asile et l'immigration, comme le Danemark, en révisant la CEDH et en affirmant la primauté du droit français, permet de reprendre la main sans le risque d'une sortie. Une Commission ramenée à l'exécution sous le contrôle des États, la subsidiarité, l'achèvement du marché unique et la préférence européenne pour l'industrie font de l'Europe un outil de puissance plutôt qu'une source de normes.",
     "etr": "Abroger l'accord franco-algérien de 1968, exiger des laissez-passer consulaires et sanctionner les pays qui refusent de reprendre leurs ressortissants font de la diplomatie un levier concret sur l'immigration. Une diplomatie sobre et réaliste soutient l'Ukraine sans faire de la France un belligérant, laisse aux Ukrainiens la négociation de la paix et exige de la Chine des réciprocités.",
     "imm": "Un plafond vérifiable de 100 000 titres de séjour par an avec une « green card » à la française, la fin du regroupement familial automatique, des prestations non contributives après dix ans de résidence régulière et le retour du délit de séjour irrégulier remplacent l'automaticité par le choix. Remplacer l'AME par une aide d'urgence, pouvoir soumettre l'immigration à référendum et ne sortir de la CEDH qu'en dernier recours tiennent l'objectif dans le cadre de l'État de droit, loin de toute « remigration ».",
-    "sec": "Un code pénal des mineurs, la majorité pénale à 16 ans, une excuse de minorité plafonnée et écartable dès 13 ans pour les crimes les plus graves et les peines planchers apportent une sanction rapide et visible à la délinquance telle qu'elle est aujourd'hui, et le retrait du logement social aux familles qui hébergent un trafiquant ou un récidiviste rappelle que la collectivité n'a pas à subventionner ceux qui s'en prennent aux autres. Le doublement des effectifs des juridictions correctionnelles, 20 000 places de prison, des établissements dédiés aux primo-délinquants et des places louées à l'étranger donnent à la justice les moyens d'appliquer ses peines.",
+    "sec": "Un code pénal des mineurs, la majorité pénale à 16 ans, une excuse de minorité écartable dès 13 ans pour les crimes les plus graves, les peines planchers et le retrait du logement social aux familles qui hébergent un trafiquant ou un récidiviste apportent une sanction rapide et visible, tandis qu'une justice dont la neutralité est garantie, y compris face au Syndicat de la magistrature, retrouve la confiance des Français. Le doublement des effectifs des juridictions correctionnelles, 20 000 places de prison, des établissements dédiés aux primo-délinquants et des places louées à l'étranger donnent à la justice les moyens d'appliquer ses peines.",
     "ecol": "Le nucléaire (réacteurs prolongés plutôt que fermés, nouveaux EPR, petits réacteurs), avec l'hydroélectricité, la géothermie et l'autoconsommation solaire, offre une électricité décarbonée et pilotable sans engager l'argent public dans un nouvel appel d'offres d'éolien en mer. Sortir le principe de précaution de la Constitution, supprimer le DPE, l'ADEME et les DREAL, mettre fin au ZAN et exiger la réciprocité environnementale dans le commerce permet d'innover et de construire au lieu de bloquer.",
-    "inst": "Le référendum sur tous les sujets, y compris pour toute révision de la Constitution, et la subsidiarité inscrite dans celle-ci rendent la décision aux citoyens et au terrain, tandis que le septennat et une cinquantaine de provinces donnent du temps et de la proximité à l'action publique. Un gouvernement commando resserré, jugé sur ses 200 premiers jours, engage les réformes sans attendre, sur une ligne indépendante : ni avec les macronistes, ni avec le RN.",
+    "inst": "Le référendum sur tous les sujets, y compris pour toute loi ordinaire et toute révision de la Constitution, et la subsidiarité inscrite dans celle-ci rendent la décision aux citoyens et au terrain, tandis qu'un septennat renouvelable une fois et une cinquantaine de provinces donnent du temps et de la proximité à l'action publique. Un gouvernement commando resserré, jugé sur ses 200 premiers jours et agissant par ordonnances dès l'été 2027, engage les réformes sans attendre, sur une ligne indépendante : ni avec les macronistes, ni avec le RN.",
     "num": "Produire l'IA en France avant de la réguler, avec une structure franco-européenne d'innovation sur le modèle de la DARPA et des transferts de technologie exigés des fournisseurs étrangers, c'est la voie pour ne pas dépendre des États-Unis et de la Chine. La transparence des algorithmes, l'étiquetage des contenus générés par IA, la réversibilité dans la commande publique et des apprentissages sans machine à l'école gardent l'humain et la souveraineté au centre."
    }
   },
@@ -7363,6 +7425,26 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-29",
+   "c": "Lisnard",
+   "t": "Entretien au Grand Continent (28 décembre, rapporté par l'AFP) : septennat précisé « renouvelable une fois » ; gouvernement par ordonnances dès l'été 2027 ; référendum ouvert à toute loi ordinaire ; démission évoquée, sans confirmation, faute de majorité absolue ; interdiction du voile pour les petites filles dans l'espace public et, en cas de nouveaux attentats, de tenues « manifestement politiques » ; interdiction du Syndicat de la magistrature. Notes d'axes inchangées : ces mesures prolongent des positions déjà recensées. Non lus : analyses de Libération, L'Humanité, RFI, La Croix et L'Opinion (28 décembre)."
+  },
+  {
+   "d": "2026-12-29",
+   "c": "Communication",
+   "t": "Argumentaire réécrit pour les thèmes Institutions et démocratie (septennat renouvelable une fois, ordonnances dès l'été 2027, référendum sur toute loi ordinaire) et Sécurité et justice (neutralité de la justice, Syndicat de la magistrature). Segments, fiches de ralliement, champ « réalité » et vulnérabilités inchangés."
+  },
+  {
+   "d": "2026-12-29",
+   "c": "Candidats",
+   "t": "Frappes américaines sur Cuba (28 décembre) : réactions de Jean-Luc Mélenchon, Raphaël Glucksmann, Marine Le Pen, Édouard Philippe, Fabien Roussel et Dominique de Villepin ajoutées en politique étrangère (Ouest-France). François Hollande dit devoir « prendre part à ce match » sans se déclarer (titres du Monde et de Libération, non lus) : non recensé comme candidat. Aucune candidature, aucun retrait ni ralliement nouveau. Non lus : BFMTV (Mélenchon proposant de déployer la marine nationale, titre seul), Le Monde (retraite par capitalisation de Marine Le Pen), Mediapart (Bruno Retailleau en zone rurale)."
+  },
+  {
+   "d": "2026-12-29",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis Toluna Harris Interactive (15-17 décembre), selon PresiTracker2027 et les agrégateurs consultés le 29 décembre ; l'article de RFI du 28 décembre reprend des enquêtes déjà recensées. Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix ou des motifs de changement d'avis."
+  },
   {
    "d": "2026-12-28",
    "c": "Sondages",
