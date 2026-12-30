@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "THEMES": [
   {
    "k": "eco",
@@ -1408,7 +1408,7 @@ window.DATA={
    "n": "Raphaël Glucksmann",
    "p": "Place publique (PS-PP-GRS)",
    "b": "g",
-   "st": "Désigné par la primaire le 11/10/2026 ; premier grand meeting à Paris le 06/12/2026 (environ 12 000 personnes selon ses équipes, Yahoo Actualités) ; près de 70 élus quittent Les Écologistes pour le parti de Yannick Jadot, qui soutient sa candidature (tribune dans Libération, selon Public Sénat, 14/12/2026) ; Bernard Cazeneuve officialise son soutien le 18/12/2026 lors d'une conférence de presse commune (LCP)",
+   "st": "Désigné par la primaire le 11/10/2026 ; premier grand meeting à Paris le 06/12/2026 (environ 12 000 personnes selon ses équipes, Yahoo Actualités) ; près de 70 élus quittent Les Écologistes pour le parti de Yannick Jadot, qui soutient sa candidature (tribune dans Libération, selon Public Sénat, 14/12/2026) ; Bernard Cazeneuve officialise son soutien le 18/12/2026 lors d'une conférence de presse commune (LCP) ; son équipe de campagne annonce le 29/12/2026 avoir dépassé les 1 000 promesses de parrainage d'élus, à convertir en signatures avant le 5 mars 2027 (Ouest-France, d'après Le Parisien et franceinfo)",
    "pr": "Volet « révolution écologique » présenté le 09/11/2026 ; programme complet annoncé pour janvier 2027 (Euronews, 06/12/2026) ; « premières lignes » (mai 2026)",
    "s": [
     -2,
@@ -1933,7 +1933,7 @@ window.DATA={
    "n": "Gabriel Attal",
    "p": "Renaissance",
    "b": "c",
-   "st": "Déclaré le 22/05/2026 ; candidature maintenue le 14/12/2026, la primaire n'ayant selon lui pas lieu (LCP, d'après Le Figaro)",
+   "st": "Déclaré le 22/05/2026 ; candidature maintenue le 14/12/2026, la primaire n'ayant selon lui pas lieu (LCP, d'après Le Figaro) ; le 29/12/2026 sur CNews, sa porte-parole Prisca Thevenot affirme qu'« il y aura un bulletin Gabriel Attal au premier tour » (Polyfact, agrégateur, à vérifier)",
    "pr": "Livret de 74 propositions présenté le 02/12/2026 (quatre « chantiers capitaux » : école, salaires, frontières, IA ; deux dettes, financière et écologique) ; 6 « chantiers » en ligne, peu chiffrés",
    "s": [
     2.5,
@@ -2097,6 +2097,11 @@ window.DATA={
      "Ouest-France, direct du 18 décembre",
      "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-je-suis-la-pour-vous-aider-dit-bernard-cazeneuve-a-raphael-glucksmann-4cddbe4a-1755-4e1c-977a-b703602b34c5",
      "2026-12-18"
+    ],
+    "pf29": [
+     "Polyfact, synthèse des matinales du 29 décembre (agrégateur, à vérifier)",
+     "https://www.polyfact.com/blog/matinales-detaillees/2026-12-29",
+     "2026-12-29"
     ]
    },
    "src": {
@@ -2132,7 +2137,8 @@ window.DATA={
      "fr"
     ],
     "eur": [
-     "pe"
+     "pe",
+     "pf29"
     ],
     "etr": [
      "fr",
@@ -2199,7 +2205,8 @@ window.DATA={
      "[P] amplification du réarmement ; dissuasion « avancée »"
     ],
     "eur": [
-     "[D] « États-Unis d'Europe », président européen élu au suffrage universel"
+     "[D] « États-Unis d'Europe », président européen élu au suffrage universel",
+     "[D] selon sa porte-parole Prisca Thevenot (CNews, 29 décembre), les « États-Unis d'Europe » commenceraient par un noyau dur de quelques pays, sur la diplomatie, la défense et la technologie"
     ],
     "etr": [
      "[P] soutien à l'Ukraine ; taxes sur les produits chinois vendus à perte",
@@ -3114,7 +3121,7 @@ window.DATA={
    "n": "David Lisnard",
    "p": "Nouvelle Énergie",
    "b": "d",
-   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026) ; meeting de Lyon (Eurexpo, Chassieu) tenu le 13/12/2026 devant environ 15 000 personnes selon les organisateurs, avec une dizaine de sénateurs (Public Sénat) ; Nouvelle Énergie revendique 200 000 adhérents (chiffre du parti, non vérifié) ; Jean-Luc Mélenchon lui adresse un « 0/20 » depuis la Martinique (titres de BFMTV et Ouest-France, 14/12/2026) ; soutien du sénateur LR Alain Houpert annoncé le 09/12/2026 (HuffPost) ; Olivier Galzi, maire d'Avignon, le soutient (Parlons Politique, 08/12/2026) et appelle les candidats qui ne portent pas la dynamique à se retirer (titre de BFMTV, 17/12/2026) ; rattachement financier 2027 : une douzaine de parlementaires qui le soutiennent passent par l'UDECI, Nouvelle Énergie ne remplissant pas les critères, soit environ 448 800 € reversés selon un cadre du parti (Public Sénat, 17/12/2026) ; le sénateur Renaud Muselier, qui quitte Renaissance, salue sa dynamique sans soutenir de candidat (Public Sénat) et demande à Bruno Retailleau et Gabriel Attal de se retirer (titre de BFMTV, 17/12/2026) ; le 18/12/2026 sur Sud Radio, François-Xavier Bellamy, soutien de Bruno Retailleau, affirme que Retailleau et Lisnard ne seront pas concurrents au premier tour, sans dire lequel restera (Entrevue) ; le même jour, des porte-parole du RN, Sébastien Chenu et Charles Alloncle, jugent son programme « pas clair » et doutent d'une alliance (Ouest-France, direct) ; le 19/12/2026, vif échange sur les réseaux sociaux avec François Bayrou, à qui il demande de « partir maintenant » (titre de CNews) ; François Bayrou l'accuse en retour de vouloir donner le « pouvoir » à « l'argent » (titres de BFMTV et franceinfo) ; le 20/12/2026, Hervé Marseille, président de l'UDI, n'exclut pas de le soutenir et évoque une « certaine forme de rupture qui plaît » (titres de Libération et BFMTV, articles non lus) ; François Bayrou dit refuser d'« abandonner le terrain » (titre de Libération, 20/12/2026) ; le 22/12/2026 sur LCI, Bruno Le Maire, qui renonce à se présenter, salue sa candidature et partage son diagnostic (« changer de modèle ») sans le soutenir formellement, tout en critiquant plusieurs propositions (Europe 1, 22/12/2026) ; l'humoriste Patrick Sébastien lui exprime son soutien lors d'un direct sur les réseaux sociaux (Europe 1, 22/12/2026) ; le même jour sur BFMTV, Charles Alloncle (porte-parole de la campagne de Marine Le Pen) lui demande un débat et le détail de ses économies (PolitiqueMatin) ; le 22/12/2026 sur X, répond aux réserves de Bruno Le Maire que le bilan des anciens ministres d'Emmanuel Macron est « l'une des raisons d'être » de son projet (21 News, 23/12/2026) ; le 23/12/2026 sur France Inter, Jean-Noël Barrot lui demande de clarifier sa position vis-à-vis de l'extrême droite et émet des réserves sur ses propositions relatives aux services publics et à l'Europe (PolitiqueMatin, résumé sans citation) ; le même jour, son équipe dénonce des propos jugés sexistes d'un de ses soutiens (titres de Libération et 20 Minutes, articles non lus)",
+   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026) ; meeting de Lyon (Eurexpo, Chassieu) tenu le 13/12/2026 devant environ 15 000 personnes selon les organisateurs, avec une dizaine de sénateurs (Public Sénat) ; Nouvelle Énergie revendique 200 000 adhérents (chiffre du parti, non vérifié) ; Jean-Luc Mélenchon lui adresse un « 0/20 » depuis la Martinique (titres de BFMTV et Ouest-France, 14/12/2026) ; soutien du sénateur LR Alain Houpert annoncé le 09/12/2026 (HuffPost) ; Olivier Galzi, maire d'Avignon, le soutient (Parlons Politique, 08/12/2026) et appelle les candidats qui ne portent pas la dynamique à se retirer (titre de BFMTV, 17/12/2026) ; rattachement financier 2027 : une douzaine de parlementaires qui le soutiennent passent par l'UDECI, Nouvelle Énergie ne remplissant pas les critères, soit environ 448 800 € reversés selon un cadre du parti (Public Sénat, 17/12/2026) ; le sénateur Renaud Muselier, qui quitte Renaissance, salue sa dynamique sans soutenir de candidat (Public Sénat) et demande à Bruno Retailleau et Gabriel Attal de se retirer (titre de BFMTV, 17/12/2026) ; le 18/12/2026 sur Sud Radio, François-Xavier Bellamy, soutien de Bruno Retailleau, affirme que Retailleau et Lisnard ne seront pas concurrents au premier tour, sans dire lequel restera (Entrevue) ; le même jour, des porte-parole du RN, Sébastien Chenu et Charles Alloncle, jugent son programme « pas clair » et doutent d'une alliance (Ouest-France, direct) ; le 19/12/2026, vif échange sur les réseaux sociaux avec François Bayrou, à qui il demande de « partir maintenant » (titre de CNews) ; François Bayrou l'accuse en retour de vouloir donner le « pouvoir » à « l'argent » (titres de BFMTV et franceinfo) ; le 20/12/2026, Hervé Marseille, président de l'UDI, n'exclut pas de le soutenir et évoque une « certaine forme de rupture qui plaît » (titres de Libération et BFMTV, articles non lus) ; François Bayrou dit refuser d'« abandonner le terrain » (titre de Libération, 20/12/2026) ; le 22/12/2026 sur LCI, Bruno Le Maire, qui renonce à se présenter, salue sa candidature et partage son diagnostic (« changer de modèle ») sans le soutenir formellement, tout en critiquant plusieurs propositions (Europe 1, 22/12/2026) ; l'humoriste Patrick Sébastien lui exprime son soutien lors d'un direct sur les réseaux sociaux (Europe 1, 22/12/2026) ; le même jour sur BFMTV, Charles Alloncle (porte-parole de la campagne de Marine Le Pen) lui demande un débat et le détail de ses économies (PolitiqueMatin) ; le 22/12/2026 sur X, répond aux réserves de Bruno Le Maire que le bilan des anciens ministres d'Emmanuel Macron est « l'une des raisons d'être » de son projet (21 News, 23/12/2026) ; le 23/12/2026 sur France Inter, Jean-Noël Barrot lui demande de clarifier sa position vis-à-vis de l'extrême droite et émet des réserves sur ses propositions relatives aux services publics et à l'Europe (PolitiqueMatin, résumé sans citation) ; le même jour, son équipe dénonce des propos jugés sexistes d'un de ses soutiens (titres de Libération et 20 Minutes, articles non lus) ; le 29/12/2026 sur RTL, son soutien Guillaume Kasbarian exclut un rapprochement avec Sarah Knafo, qui siège au Parlement européen dans un groupe comptant des élus de l'AfD (« une ligne rouge », titre de BFMTV ; Polyfact, agrégateur, à vérifier) ; le même jour, Marc Fesneau (MoDem) dit sur TF1 qu'il ne sera pas « au premier rang » d'un meeting de David Lisnard, dont il juge la ligne floue, et espère une solution pour le centre en janvier, sans écarter Xavier Bertrand ni François Hollande (Polyfact ; titre de BFMTV)",
    "pr": "Programme en ligne par thèmes ; discours de Bayeux (17/06/2026) ; programme officiel attendu en janvier 2027 selon son porte-parole (LCP, 10/12/2026)",
    "s": [
     5,
@@ -5075,7 +5082,7 @@ window.DATA={
    "n": "Teddy Riner",
    "p": "Sans étiquette",
    "b": "div",
-   "st": "Déclaré le 09/11/2026 (vidéo sur les réseaux sociaux et entretien au Parisien) ; assure le 29/11/2026 au 20 h de France 2 qu'il ira « au bout » de sa candidature et dit disposer d'une centaine de parrainages (titres de BFMTV et 20 Minutes, articles non lus) ; premier meeting de campagne tenu aux Abymes (Guadeloupe) le 26/12/2026, où il défend sa candidature (Ouest-France, 27/12/2026) ; BFMTV le dit « en baisse dans les sondages » (titre, 26/12/2026, non lu)",
+   "st": "Déclaré le 09/11/2026 (vidéo sur les réseaux sociaux et entretien au Parisien) ; assure le 29/11/2026 au 20 h de France 2 qu'il ira « au bout » de sa candidature et dit disposer d'une centaine de parrainages (titres de BFMTV et 20 Minutes, articles non lus) ; premier meeting de campagne tenu aux Abymes (Guadeloupe) le 26/12/2026, où il défend sa candidature (Ouest-France, 27/12/2026) ; BFMTV le dit « en baisse dans les sondages » (titre, 26/12/2026, non lu) ; poursuit sa campagne en Martinique (titre de RFI, 29/12/2026, « accueil mitigé », article non lu)",
    "pr": "Pas de programme complet ; dix engagements prioritaires sur son site « La France qu'on veut » et « Pacte jeunesse industrie » présenté à Toulouse le 16/12/2026 (RCI, 26/12/2026) ; son conseiller Philippe Veran annonce un programme de 585 propositions, non publié (LCP, 13/11/2026)",
    "S": {
     "yh13": [
@@ -7425,6 +7432,21 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-30",
+   "c": "Lisnard",
+   "t": "Aucune mesure nouvelle. Son soutien Guillaume Kasbarian exclut sur RTL (29 décembre) tout rapprochement avec Sarah Knafo en raison de son groupe européen, qui compte des élus de l'AfD ; Marc Fesneau (MoDem) dit sur TF1 ne pas vouloir être « au premier rang » d'un de ses meetings. Statut mis à jour (Polyfact, agrégateur, à vérifier ; titres de BFMTV). Notes d'axes inchangées. Non lus : Valeurs actuelles (« Ve République bis », 29 décembre), Libération (analyse critique, 29 décembre)."
+  },
+  {
+   "d": "2026-12-30",
+   "c": "Candidats",
+   "t": "Raphaël Glucksmann : plus de 1 000 promesses de parrainage d'élus selon son équipe (Ouest-France, 29 décembre). Gabriel Attal : sa porte-parole confirme un bulletin à son nom au premier tour et précise que les « États-Unis d'Europe » partiraient d'un noyau dur de pays (CNews, 29 décembre, via Polyfact, agrégateur, à vérifier). Teddy Riner en Martinique (titre de RFI). Le MoDem espère choisir un candidat en janvier, sans écarter Xavier Bertrand ni François Hollande (Marc Fesneau). Aucune candidature, aucun retrait ni ralliement nouveau."
+  },
+  {
+   "d": "2026-12-30",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis Toluna Harris Interactive (15-17 décembre) : les notices de la Commission des sondages publiées depuis (Toluna Harris Interactive, CSA, Verian, Ipsos BVA, Ifop) portent sur la confiance, la popularité ou l'image. Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix ou des motifs de changement d'avis. Onglet Communication et argumentaire inchangés."
+  },
   {
    "d": "2026-12-29",
    "c": "Lisnard",
