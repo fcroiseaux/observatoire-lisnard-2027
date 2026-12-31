@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "THEMES": [
   {
    "k": "eco",
@@ -555,6 +555,11 @@ window.DATA={
      "Ouest-France, réactions aux frappes américaines sur Cuba",
      "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed",
      "2026-12-28"
+    ],
+    "yh30cg": [
+     "20 Minutes (repris par Yahoo Actualités), « Mélenchon veut un congé maternité et paternité obligatoire pour les deux parents de 20 semaines »",
+     "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-m%C3%A9lenchon-veut-cong%C3%A9-103416150.html",
+     "2026-12-30"
     ]
    },
    "src": {
@@ -566,7 +571,8 @@ window.DATA={
     ],
     "ent": [
      "inv",
-     "ps"
+     "ps",
+     "yh30cg"
     ],
     "fis": [
      "lcp"
@@ -644,7 +650,8 @@ window.DATA={
     ],
     "ent": [
      "[P] plans d'investissement par filière (BTP-logement, automobile)",
-     "[D] pôle bancaire public et planification écologique"
+     "[D] pôle bancaire public et planification écologique",
+     "[D] remplacer les congés maternité et paternité par un « congé d'accueil de l'enfant » de 20 semaines, obligatoire et identique pour les deux parents ; précisé sur X par Clémence Guetté, responsable du programme de LFI (29 décembre) ; indemnisation non précisée"
     ],
     "fis": [
      "[P] rétablissement de l'ISF avec un volet climatique, suppression de la flat tax, héritage plafonné à 12 millions d'euros, taxe Zucman maintenue"
@@ -3121,7 +3128,7 @@ window.DATA={
    "n": "David Lisnard",
    "p": "Nouvelle Énergie",
    "b": "d",
-   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026) ; meeting de Lyon (Eurexpo, Chassieu) tenu le 13/12/2026 devant environ 15 000 personnes selon les organisateurs, avec une dizaine de sénateurs (Public Sénat) ; Nouvelle Énergie revendique 200 000 adhérents (chiffre du parti, non vérifié) ; Jean-Luc Mélenchon lui adresse un « 0/20 » depuis la Martinique (titres de BFMTV et Ouest-France, 14/12/2026) ; soutien du sénateur LR Alain Houpert annoncé le 09/12/2026 (HuffPost) ; Olivier Galzi, maire d'Avignon, le soutient (Parlons Politique, 08/12/2026) et appelle les candidats qui ne portent pas la dynamique à se retirer (titre de BFMTV, 17/12/2026) ; rattachement financier 2027 : une douzaine de parlementaires qui le soutiennent passent par l'UDECI, Nouvelle Énergie ne remplissant pas les critères, soit environ 448 800 € reversés selon un cadre du parti (Public Sénat, 17/12/2026) ; le sénateur Renaud Muselier, qui quitte Renaissance, salue sa dynamique sans soutenir de candidat (Public Sénat) et demande à Bruno Retailleau et Gabriel Attal de se retirer (titre de BFMTV, 17/12/2026) ; le 18/12/2026 sur Sud Radio, François-Xavier Bellamy, soutien de Bruno Retailleau, affirme que Retailleau et Lisnard ne seront pas concurrents au premier tour, sans dire lequel restera (Entrevue) ; le même jour, des porte-parole du RN, Sébastien Chenu et Charles Alloncle, jugent son programme « pas clair » et doutent d'une alliance (Ouest-France, direct) ; le 19/12/2026, vif échange sur les réseaux sociaux avec François Bayrou, à qui il demande de « partir maintenant » (titre de CNews) ; François Bayrou l'accuse en retour de vouloir donner le « pouvoir » à « l'argent » (titres de BFMTV et franceinfo) ; le 20/12/2026, Hervé Marseille, président de l'UDI, n'exclut pas de le soutenir et évoque une « certaine forme de rupture qui plaît » (titres de Libération et BFMTV, articles non lus) ; François Bayrou dit refuser d'« abandonner le terrain » (titre de Libération, 20/12/2026) ; le 22/12/2026 sur LCI, Bruno Le Maire, qui renonce à se présenter, salue sa candidature et partage son diagnostic (« changer de modèle ») sans le soutenir formellement, tout en critiquant plusieurs propositions (Europe 1, 22/12/2026) ; l'humoriste Patrick Sébastien lui exprime son soutien lors d'un direct sur les réseaux sociaux (Europe 1, 22/12/2026) ; le même jour sur BFMTV, Charles Alloncle (porte-parole de la campagne de Marine Le Pen) lui demande un débat et le détail de ses économies (PolitiqueMatin) ; le 22/12/2026 sur X, répond aux réserves de Bruno Le Maire que le bilan des anciens ministres d'Emmanuel Macron est « l'une des raisons d'être » de son projet (21 News, 23/12/2026) ; le 23/12/2026 sur France Inter, Jean-Noël Barrot lui demande de clarifier sa position vis-à-vis de l'extrême droite et émet des réserves sur ses propositions relatives aux services publics et à l'Europe (PolitiqueMatin, résumé sans citation) ; le même jour, son équipe dénonce des propos jugés sexistes d'un de ses soutiens (titres de Libération et 20 Minutes, articles non lus) ; le 29/12/2026 sur RTL, son soutien Guillaume Kasbarian exclut un rapprochement avec Sarah Knafo, qui siège au Parlement européen dans un groupe comptant des élus de l'AfD (« une ligne rouge », titre de BFMTV ; Polyfact, agrégateur, à vérifier) ; le même jour, Marc Fesneau (MoDem) dit sur TF1 qu'il ne sera pas « au premier rang » d'un meeting de David Lisnard, dont il juge la ligne floue, et espère une solution pour le centre en janvier, sans écarter Xavier Bertrand ni François Hollande (Polyfact ; titre de BFMTV)",
+   "st": "Déclaré le 31/03/2026 ; dit avoir obtenu les 500 parrainages (BFMTV, 03/11/2026, selon Midi Libre) ; soutenu le 26/11/2026 par huit députés LR (tribune dans Paris Match) ; 15 à 20 sénateurs le soutiendraient selon la sénatrice Alexandra Borchio Fontimp (Public Sénat, 27/11/2026, chiffre non vérifié) ; déplacement à Salon-de-Provence le 03/12/2026 ; meeting à Lyon (Eurexpo) annoncé le 13/12/2026 ; invité de « L'Heure de vérité » (France 2) le 10/12/2026, où il se présente comme « l'antidote aux extrêmes » (Sud Radio, AFP) ; le 05/12/2026, 187 parlementaires de droite et du centre lui demandent, ainsi qu'à Édouard Philippe, Bruno Retailleau et Gabriel Attal, de débattre en janvier (tribune dans La Tribune Dimanche) ; ralliement de Nicolas Metzdorf annoncé par Le JDD le 06/12/2026 (titre, article non lu) ; ralliement des maires de Manosque (Camille Galtier) et de Briançon (Arnaud Murgia) annoncé le 07/12/2026 (Sud Radio) ; le député Guillaume Kasbarian, qui soutenait d'abord Gabriel Attal, explique son soutien sur TF1 le 07/12/2026 (PolitiqueMatin) ; absent du grand oral de l'Association de la presse présidentielle le 07/12/2026 (Public Sénat) ; réunit le 08/12/2026 à Paris un « cercle parlementaire » d'environ 30 parlementaires selon des participants, et présente une coordinatrice des porte-voix (Public Sénat, 09/12/2026, témoignages non vérifiés) ; inscriptions au meeting de Lyon du 13/12/2026 rouvertes après extension de la jauge (LyonMag, 08/12/2026) ; meeting de Lyon (Eurexpo, Chassieu) tenu le 13/12/2026 devant environ 15 000 personnes selon les organisateurs, avec une dizaine de sénateurs (Public Sénat) ; Nouvelle Énergie revendique 200 000 adhérents (chiffre du parti, non vérifié) ; Jean-Luc Mélenchon lui adresse un « 0/20 » depuis la Martinique (titres de BFMTV et Ouest-France, 14/12/2026) ; soutien du sénateur LR Alain Houpert annoncé le 09/12/2026 (HuffPost) ; Olivier Galzi, maire d'Avignon, le soutient (Parlons Politique, 08/12/2026) et appelle les candidats qui ne portent pas la dynamique à se retirer (titre de BFMTV, 17/12/2026) ; rattachement financier 2027 : une douzaine de parlementaires qui le soutiennent passent par l'UDECI, Nouvelle Énergie ne remplissant pas les critères, soit environ 448 800 € reversés selon un cadre du parti (Public Sénat, 17/12/2026) ; le sénateur Renaud Muselier, qui quitte Renaissance, salue sa dynamique sans soutenir de candidat (Public Sénat) et demande à Bruno Retailleau et Gabriel Attal de se retirer (titre de BFMTV, 17/12/2026) ; le 18/12/2026 sur Sud Radio, François-Xavier Bellamy, soutien de Bruno Retailleau, affirme que Retailleau et Lisnard ne seront pas concurrents au premier tour, sans dire lequel restera (Entrevue) ; le même jour, des porte-parole du RN, Sébastien Chenu et Charles Alloncle, jugent son programme « pas clair » et doutent d'une alliance (Ouest-France, direct) ; le 19/12/2026, vif échange sur les réseaux sociaux avec François Bayrou, à qui il demande de « partir maintenant » (titre de CNews) ; François Bayrou l'accuse en retour de vouloir donner le « pouvoir » à « l'argent » (titres de BFMTV et franceinfo) ; le 20/12/2026, Hervé Marseille, président de l'UDI, n'exclut pas de le soutenir et évoque une « certaine forme de rupture qui plaît » (titres de Libération et BFMTV, articles non lus) ; François Bayrou dit refuser d'« abandonner le terrain » (titre de Libération, 20/12/2026) ; le 22/12/2026 sur LCI, Bruno Le Maire, qui renonce à se présenter, salue sa candidature et partage son diagnostic (« changer de modèle ») sans le soutenir formellement, tout en critiquant plusieurs propositions (Europe 1, 22/12/2026) ; l'humoriste Patrick Sébastien lui exprime son soutien lors d'un direct sur les réseaux sociaux (Europe 1, 22/12/2026) ; le même jour sur BFMTV, Charles Alloncle (porte-parole de la campagne de Marine Le Pen) lui demande un débat et le détail de ses économies (PolitiqueMatin) ; le 22/12/2026 sur X, répond aux réserves de Bruno Le Maire que le bilan des anciens ministres d'Emmanuel Macron est « l'une des raisons d'être » de son projet (21 News, 23/12/2026) ; le 23/12/2026 sur France Inter, Jean-Noël Barrot lui demande de clarifier sa position vis-à-vis de l'extrême droite et émet des réserves sur ses propositions relatives aux services publics et à l'Europe (PolitiqueMatin, résumé sans citation) ; le même jour, son équipe dénonce des propos jugés sexistes d'un de ses soutiens (titres de Libération et 20 Minutes, articles non lus) ; le 29/12/2026 sur RTL, son soutien Guillaume Kasbarian exclut un rapprochement avec Sarah Knafo, qui siège au Parlement européen dans un groupe comptant des élus de l'AfD (« une ligne rouge », titre de BFMTV ; Polyfact, agrégateur, à vérifier) ; le même jour, Marc Fesneau (MoDem) dit sur TF1 qu'il ne sera pas « au premier rang » d'un meeting de David Lisnard, dont il juge la ligne floue, et espère une solution pour le centre en janvier, sans écarter Xavier Bertrand ni François Hollande (Polyfact ; titre de BFMTV) ; le 30/12/2026, Guillaume Kasbarian nuance sa position (« Je ne fixe pas de frontière », titre de BFMTV, article non lu) après une passe d'armes avec Sarah Knafo, qui dit réserver ses « lignes rouges » à Jean-Luc Mélenchon et à la gauche (titre du JDD, article non lu)",
    "pr": "Programme en ligne par thèmes ; discours de Bayeux (17/06/2026) ; programme officiel attendu en janvier 2027 selon son porte-parole (LCP, 10/12/2026)",
    "s": [
     5,
@@ -4521,6 +4528,11 @@ window.DATA={
      "Ouest-France, réactions aux frappes américaines sur Cuba",
      "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed",
      "2026-12-28"
+    ],
+    "jdd30te": [
+     "Le JDD, « Marine Le Pen promet de supprimer la taxe émeutes » (titre seul, article non lu) ; Capital via Head Topics (agrégateur, à vérifier)",
+     "https://fr.headtopics.com/news/ils-cassent-vous-payez-ils-recommencent-marine-le-pen-91126424",
+     "2026-12-30"
     ]
    },
    "src": {
@@ -4536,7 +4548,8 @@ window.DATA={
     ],
     "fis": [
      "cb",
-     "zi15"
+     "zi15",
+     "jdd30te"
     ],
     "fin": [
      "ps6"
@@ -4604,7 +4617,8 @@ window.DATA={
     ],
     "fis": [
      "[P] −16 Md€ d'impôts de production ; impôt sur la fortune financière (2025)",
-     "[D] à La Réunion (14 décembre) : baisse de 20 Md€ des impôts de production (CVAE, C3S, CFE), contre 16 Md€ dans son contre-budget 2025 ; suramortissement de 150 % pour la robotique, le numérique et les logiciels ; défiscalisation de 50 % pour les particuliers investissant outre-mer"
+     "[D] à La Réunion (14 décembre) : baisse de 20 Md€ des impôts de production (CVAE, C3S, CFE), contre 16 Md€ dans son contre-budget 2025 ; suramortissement de 150 % pour la robotique, le numérique et les logiciels ; défiscalisation de 50 % pour les particuliers investissant outre-mer",
+     "[D] supprimer, en cas de victoire, la contribution dite « taxe émeutes » prélevée sur les primes d'assurance dommages pour alimenter un fonds géré par la Caisse centrale de réassurance, prévue au 1er janvier 2027 ; annonce sur X (29 décembre)"
     ],
     "fin": [
      "[D] 140 Md€ d'économies d'ici 2032 ; règle d'or par référendum"
@@ -7432,6 +7446,21 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2026-12-31",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis Toluna Harris Interactive (15-17 décembre), selon PresiTracker2027, Sondax et Wikipédia (en anglais) consultés le 31 décembre. Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix ou des motifs de changement d'avis. Onglet Communication et argumentaire inchangés."
+  },
+  {
+   "d": "2026-12-31",
+   "c": "Candidats",
+   "t": "Jean-Luc Mélenchon : congé d'accueil de l'enfant de 20 semaines, obligatoire pour les deux parents, en remplacement des congés maternité et paternité (20 Minutes via Yahoo Actualités, 30 décembre), ajouté en Entreprises, travail et emploi. Marine Le Pen : suppression de la « taxe émeutes » sur les assurances prévue au 1er janvier 2027 (titre du JDD ; Capital via Head Topics, agrégateur, à vérifier), ajoutée en Fiscalité. Aucune candidature, aucun retrait ni ralliement nouveau. Non lus : Teddy Riner sur Cuba (JDD), proposition du RN de raccourcir le délai de passation de pouvoir (franceinfo)."
+  },
+  {
+   "d": "2026-12-31",
+   "c": "Lisnard",
+   "t": "Aucune mesure nouvelle. Guillaume Kasbarian nuance le 30 décembre sa position sur un rapprochement avec Sarah Knafo (« Je ne fixe pas de frontière », titre de BFMTV) ; statut mis à jour. Notes d'axes inchangées. Non lus : franceinfo (analyse de sa « mauvaise passe médiatique », 30 décembre), L'Express (politique migratoire canadienne qui l'inspirerait, 30 décembre), éditorial BFMTV sur un second tour face à Jean-Luc Mélenchon."
+  },
   {
    "d": "2026-12-30",
    "c": "Lisnard",
