@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "THEMES": [
   {
    "k": "eco",
@@ -726,7 +726,7 @@ window.DATA={
    "n": "Fabien Roussel",
    "p": "PCF",
    "b": "g",
-   "st": "Déclaré le 06/09/2026 ; premier grand meeting à Avion le 06/12/2026, où il maintient sa candidature (Horizon Actu)",
+   "st": "Déclaré le 06/09/2026 ; premier grand meeting à Avion le 06/12/2026, où il maintient sa candidature (Horizon Actu) ; son directeur de campagne Ian Brossat assure le 31/12/2026 qu'« il y aura bien un bulletin » Fabien Roussel au premier tour (titre de franceinfo, article non lu)",
    "pr": "Projet « VIVRE ! » en 5 axes, sans mesures détaillées",
    "s": [
     -4.5,
@@ -3537,6 +3537,11 @@ window.DATA={
      "Orange Actualités (6Médias avec L'Express), grandes annonces",
      "https://actu.orange.fr/politique/presidentielle-2027-septennat-syndicat-de-la-magistrature-demission-les-grandes-annonces-de-david-lisnard-l-express-via-6medias-CNT000002ujrv5.html",
      "2026-12-28"
+    ],
+    "hd30": [
+     "La Dépêche du Midi (Head Topics), provinces (agrégateur, à vérifier)",
+     "https://fr.headtopics.com/news/presidentielle-2027-lisnard-propose-40-a-50-provinces-91138028",
+     "2026-12-30"
     ]
    },
    "src": {
@@ -3694,7 +3699,8 @@ window.DATA={
      "rtl15",
      "bo16",
      "of28gc",
-     "ox28gc"
+     "ox28gc",
+     "hd30"
     ],
     "num": [
      "ba",
@@ -3858,7 +3864,8 @@ window.DATA={
      "[D] sur RTL le 15 décembre, maintient sa confiance à son porte-parole Étienne Blanc, mis en cause pour des propos de 2021 sur le régime de Vichy, qu'il dit sortis de leur contexte ; condamne le pétainisme, « la honte de la nation française », et situe l'antisémitisme actuel « à l'extrême gauche »",
      "[D] sur RTL le 15 décembre, dit à propos de Bruno Retailleau : « Nous avons vocation à gouverner ensemble » (AFP, 16 décembre)",
      "[D] précise que le septennat serait renouvelable une fois ; dit qu'il gouvernerait largement par ordonnances dès l'été 2027 ; prévoit une révision de la Constitution par référendum pour que toute loi ordinaire puisse être soumise au référendum ; laisse entendre, sans le confirmer, qu'il pourrait démissionner faute de majorité absolue à l'Assemblée (entretien au Grand Continent, 28 décembre, selon l'AFP)",
-     "[D] écarte une interdiction générale du voile dans la rue mais veut l'interdire aux petites filles dans l'espace public ; en cas de nouveaux attentats islamistes, la loi pourrait interdire certaines tenues « manifestement politiques », comme l'abaya (entretien au Grand Continent, 28 décembre)"
+     "[D] écarte une interdiction générale du voile dans la rue mais veut l'interdire aux petites filles dans l'espace public ; en cas de nouveaux attentats islamistes, la loi pourrait interdire certaines tenues « manifestement politiques », comme l'abaya (entretien au Grand Continent, 28 décembre)",
+     "[D] remplacerait les départements et les régions par 40 à 50 provinces, en s'inspirant d'un projet de 1947 (La Dépêche du Midi, 30 décembre, via Head Topics, agrégateur, à vérifier)"
     ],
     "num": [
      "[D] IA centrale pour la performance publique ; « produire l'IA avant de la réguler »",
@@ -4369,7 +4376,7 @@ window.DATA={
    "n": "Marine Le Pen",
    "p": "Rassemblement national",
    "b": "ed",
-   "st": "Déclarée le 07/07/2026 (pourvoi en cassation) ; déclare le 05/12/2026 sur LCI qu'elle ne se représentera pas si elle est battue en 2027 (La Gazette France, AFP) ; le 16/12/2026, la Cour de cassation refuse de transmettre au Conseil constitutionnel ses questions prioritaires de constitutionnalité ; pourvoi examiné le 04/03/2027, décision attendue environ un mois plus tard, quelques jours avant le premier tour ; elle dit qu'elle fera campagne « avec un boulet au pied » (Boursorama, 16/12/2026) ; le 18/12/2026, son porte-parole Sébastien Chenu affirme qu'elle sera candidate quelle que soit la décision (Ouest-France, direct)",
+   "st": "Déclarée le 07/07/2026 (pourvoi en cassation) ; déclare le 05/12/2026 sur LCI qu'elle ne se représentera pas si elle est battue en 2027 (La Gazette France, AFP) ; le 16/12/2026, la Cour de cassation refuse de transmettre au Conseil constitutionnel ses questions prioritaires de constitutionnalité ; pourvoi examiné le 04/03/2027, décision attendue environ un mois plus tard, quelques jours avant le premier tour ; elle dit qu'elle fera campagne « avec un boulet au pied » (Boursorama, 16/12/2026) ; le 18/12/2026, son porte-parole Sébastien Chenu affirme qu'elle sera candidate quelle que soit la décision (Ouest-France, direct) ; n'a toujours pas obtenu d'emprunt bancaire pour financer sa campagne au 31/12/2026 (titres du Monde et de 20 Minutes, articles non lus)",
    "pr": "Pas de programme ; plan de finances publiques le 06/10/2026 ; réforme des retraites présentée le 17/11/2026 ; programme outre-mer présenté le 27/11/2026",
    "s": [
     -0.5,
@@ -7446,6 +7453,21 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2027-01-01",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis Toluna Harris Interactive (15-17 décembre), selon PresiTracker2027 et Wikipédia (en anglais) consultés le 1er janvier. Le JDD (31 décembre) rapporte un sondage où Marine Le Pen et David Lisnard sont jugés les plus aptes à redresser la France : article non lu, institut et terrain non vérifiés, question non suivie par l'onglet Opinion ; non intégré. Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix ou des motifs de changement d'avis. Onglet Communication et argumentaire inchangés."
+  },
+  {
+   "d": "2027-01-01",
+   "c": "Candidats",
+   "t": "Fabien Roussel : son directeur de campagne Ian Brossat assure qu'il y aura un bulletin à son nom au premier tour (titre de franceinfo, 31 décembre). Marine Le Pen : toujours pas d'emprunt bancaire pour financer sa campagne (titres du Monde et de 20 Minutes, 31 décembre). Vœux des candidats (Édouard Philippe, Marine Le Pen, Jean-Luc Mélenchon, Fabien Roussel) sans mesure nouvelle (Sud Radio). Aucune candidature, aucun retrait ni ralliement nouveau. Non lus : Valeurs actuelles (relation Retailleau-Lisnard, 31 décembre), Mediapart (Teddy Riner), BFMTV (Patrick Vignal, conseiller de Gabriel Attal, 31 décembre)."
+  },
+  {
+   "d": "2027-01-01",
+   "c": "Lisnard",
+   "t": "Précision en Institutions : les 40 à 50 provinces remplaceraient départements et régions, sur le modèle d'un projet de 1947 (La Dépêche du Midi via Head Topics, agrégateur, à vérifier). Notes d'axes et argumentaire inchangés. Non lus : Valeurs actuelles (« les lenteurs d'un mariage de raison » avec Bruno Retailleau, 31 décembre)."
+  },
   {
    "d": "2026-12-31",
    "c": "Sondages",
