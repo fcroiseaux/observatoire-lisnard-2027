@@ -1,5 +1,5 @@
 window.DATA={
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "THEMES": [
   {
    "k": "eco",
@@ -3542,6 +3542,11 @@ window.DATA={
      "La Dépêche du Midi (Head Topics), provinces (agrégateur, à vérifier)",
      "https://fr.headtopics.com/news/presidentielle-2027-lisnard-propose-40-a-50-provinces-91138028",
      "2026-12-30"
+    ],
+    "lcp28": [
+     "LCP, exercice du pouvoir",
+     "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+     "2026-12-28"
     ]
    },
    "src": {
@@ -3700,7 +3705,8 @@ window.DATA={
      "bo16",
      "of28gc",
      "ox28gc",
-     "hd30"
+     "hd30",
+     "lcp28"
     ],
     "num": [
      "ba",
@@ -3865,7 +3871,8 @@ window.DATA={
      "[D] sur RTL le 15 décembre, dit à propos de Bruno Retailleau : « Nous avons vocation à gouverner ensemble » (AFP, 16 décembre)",
      "[D] précise que le septennat serait renouvelable une fois ; dit qu'il gouvernerait largement par ordonnances dès l'été 2027 ; prévoit une révision de la Constitution par référendum pour que toute loi ordinaire puisse être soumise au référendum ; laisse entendre, sans le confirmer, qu'il pourrait démissionner faute de majorité absolue à l'Assemblée (entretien au Grand Continent, 28 décembre, selon l'AFP)",
      "[D] écarte une interdiction générale du voile dans la rue mais veut l'interdire aux petites filles dans l'espace public ; en cas de nouveaux attentats islamistes, la loi pourrait interdire certaines tenues « manifestement politiques », comme l'abaya (entretien au Grand Continent, 28 décembre)",
-     "[D] remplacerait les départements et les régions par 40 à 50 provinces, en s'inspirant d'un projet de 1947 (La Dépêche du Midi, 30 décembre, via Head Topics, agrégateur, à vérifier)"
+     "[D] remplacerait les départements et les régions par 40 à 50 provinces, en s'inspirant d'un projet de 1947 (La Dépêche du Midi, 30 décembre, via Head Topics, agrégateur, à vérifier)",
+     "[D] veut « moins de lois, et de meilleures lois », limitées aux objectifs et principes généraux ; confierait aux collectivités le pouvoir réglementaire d'application de la loi dans les domaines non régaliens ; écarte la cohabitation et ne s'interdit aucun outil constitutionnel, y compris le 49.3 ; recourrait au référendum si le Parlement bloquait les grandes réformes (LCP, 28 décembre)"
     ],
     "num": [
      "[D] IA centrale pour la performance publique ; « produire l'IA avant de la réguler »",
@@ -5443,6 +5450,23 @@ window.DATA={
    "b": "div",
    "st": "Déclaré",
    "pr": "Aucune information",
+   "t": {}
+  },
+  {
+   "id": "cheve",
+   "n": "Joël Chevé",
+   "p": "Sans étiquette",
+   "b": "div",
+   "st": "Déclaré ; masseur-kinésithérapeute à Granville, se dit apolitique et dit avoir écrit aux maires et aux députés pour solliciter leurs parrainages (Ouest-France, 01/01/2027)",
+   "pr": "Projet « la France adulte », non détaillé",
+   "S": {
+    "a": [
+     "Ouest-France, portrait",
+     "https://www.ouest-france.fr/elections/presidentielle/jai-ecrit-a-27-915-maires-ainsi-quaux-577-deputes-ce-kinesitherapeute-normand-de-35-ans-est-candidat-a-lelection-presidentielle-4a81bcec-053c-11f2-afe2-cc6bee96f170",
+     "2027-01-01"
+    ]
+   },
+   "src": {},
    "t": {}
   }
  ],
@@ -7453,6 +7477,21 @@ window.DATA={
   ]
  },
  "JOURNAL": [
+  {
+   "d": "2027-01-02",
+   "c": "Sondages",
+   "t": "Aucune nouvelle enquête d'intentions de vote depuis Toluna Harris Interactive (15-17 décembre), selon PresiTracker2027 et Sondax consultés le 2 janvier. L'enquête citée par Valeurs actuelles (1er janvier) sur la confiance pour redresser le pays, où Marine Le Pen et David Lisnard arrivent en tête selon le titre, reste non intégrée : article non lisible, institut et terrain non vérifiés, question non suivie par l'onglet Opinion. Aucune nouvelle mesure des thèmes du vote, des critères, de la solidité du choix ou des motifs de changement d'avis. Onglet Communication et argumentaire inchangés."
+  },
+  {
+   "d": "2027-01-02",
+   "c": "Candidats",
+   "t": "Nouveau candidat recensé : Joël Chevé, masseur-kinésithérapeute à Granville, sans étiquette (Ouest-France, 1er janvier) ; aucune position détaillée. Jean-Luc Mélenchon tient une réunion publique au Havre (titre de BFMTV, 1er janvier). Thierry Breton, non candidat, se dit convaincu qu'il y aura des discussions sur un candidat de la droite et du centre (titre de BFMTV). Aucun retrait ni ralliement nouveau."
+  },
+  {
+   "d": "2027-01-02",
+   "c": "Lisnard",
+   "t": "Précisions en Institutions (LCP, 28 décembre) : moins de lois, limitées aux principes ; pouvoir réglementaire d'application confié aux collectivités dans les domaines non régaliens ; cohabitation écartée ; 49.3 non exclu ; référendum en cas de blocage parlementaire. Notes d'axes, onglet Communication et argumentaire inchangés. Non lus : portrait de BFMTV (« Ligne rouge », 1er janvier) et analyse de Rémi Lefebvre dans L'Humanité."
+  },
   {
    "d": "2027-01-01",
    "c": "Sondages",
